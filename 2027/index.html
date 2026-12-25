@@ -46,29 +46,32 @@
   /* hero */
   .hero{margin-top:32px}
   .hero .row{display:flex;align-items:flex-end;gap:12px}
-  .hero .n{font-family:var(--serif);font-size:5.6rem;line-height:.8;letter-spacing:-.025em}
+  .hero .n{font-family:var(--serif);font-size:4.7rem;line-height:.82;letter-spacing:-.025em}
   .hero .u{font-family:var(--serif);font-size:1.05rem;color:var(--dim);padding-bottom:.5rem}
   .hero .what{font-family:var(--serif);font-size:1.22rem;margin-top:.65rem;line-height:1.3}
   .hero .when{font-size:.83rem;color:var(--dim);margin-top:.2rem}
 
   /* three live counters */
   .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);
-         border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:26px}
-  .strip div{background:var(--ink);padding:13px 2px 12px}
-  .strip b{display:block;font-family:var(--serif);font-weight:400;font-size:1.65rem;line-height:1}
-  .strip span{display:block;font-size:.7rem;color:var(--dim);margin-top:.35rem}
+         border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:28px}
+  .strip div{background:var(--ink);padding:16px 4px 15px}
+  .strip b{display:block;font-family:var(--serif);font-weight:400;font-size:2.15rem;line-height:.95;color:var(--gold)}
+  .strip span{display:block;font-size:.72rem;color:var(--paper);margin-top:.4rem;line-height:1.25}
+  .strip u{display:block;text-decoration:none;font-size:.63rem;color:var(--faint);margin-top:.2rem;line-height:1.3}
 
   /* year rail */
   .rail{margin-top:24px}
   .rail .track{position:relative;height:40px}
   .rail .base{position:absolute;top:19px;left:0;right:0;height:1px;background:var(--rule)}
-  .rail .ram{position:absolute;top:13px;height:13px;background:var(--sage);opacity:.32;border-radius:1px}
-  .rail .seg{position:absolute;top:19px;height:3px;background:var(--faint)}
+  .rail .ram{position:absolute;top:11px;height:18px;background:var(--sage);opacity:.42;border-radius:2px}
+  .rail .seg{position:absolute;top:18px;height:4px;background:rgba(242,239,230,.34);border-radius:2px}
   .rail .tk{position:absolute;top:12px;width:1px;height:15px;background:var(--dim)}
   .rail .tk.key{background:var(--gold);width:2px;height:21px;top:9px}
   .rail .now{position:absolute;top:0;width:1px;height:30px;background:var(--brick)}
   .rail .now::before{content:'';position:absolute;top:0;left:-3px;width:7px;height:7px;background:var(--brick);border-radius:50%}
   .rail .mo{display:flex;justify-content:space-between;font-size:.6rem;color:var(--faint);letter-spacing:.06em}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:.68rem;color:var(--dim)}
+  .legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
 
   section{margin-top:36px}
   .sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;
@@ -124,14 +127,19 @@
 </div>
 
 <div class="strip">
-  <div><b class="tab" id="c1">—</b><span>to comps</span></div>
-  <div><b class="tab" id="c2">—</b><span>to the defence</span></div>
-  <div><b class="tab" id="c3">—</b><span>to commencement</span></div>
+  <div><b class="tab" id="c1">&mdash;</b><span>days to commencement</span><u id="s1"></u></div>
+  <div><b class="tab" id="c2">&mdash;</b><span>days to write the dissertation</span><u id="s2"></u></div>
+  <div><b class="tab" id="c3">&mdash;</b><span>days to prepare for comps</span><u id="s3"></u></div>
 </div>
 
 <div class="rail">
   <div class="track" id="track"><div class="base"></div></div>
   <div class="mo"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+  <div class="legend">
+    <span><i style="background:rgba(242,239,230,.34)"></i>the three terms</span>
+    <span><i style="background:#7FA08A;opacity:.6"></i>Ramadan</span>
+    <span><i style="background:#E8B33D;height:9px;width:2px"></i>the dates that bind</span>
+  </div>
 </div>
 
 <section>
@@ -224,11 +232,23 @@
   }
   document.getElementById('stamp').textContent=ld(T);
 
-  function show(id,d){
-    var n=gap(d,T);
-    document.getElementById(id).textContent = n>0 ? n : (n===0?'today':'done');
-  }
-  show('c1',XA); show('c2',DEF); show('c3',COMM);
+  function set(id,v){document.getElementById(id).innerHTML=v;}
+  function num(n){return n>0 ? n : (n===0 ? 'today' : 'done');}
+
+  // 1. commencement
+  set('c1',num(gap(COMM,T)));
+  set('s1','Dec 18');
+
+  // 2. the writing window: comps day through manuscript submission
+  var span=gap(MS,XA);
+  if(T<=XA){ set('c2',span); set('s2','May 9 to Oct 1, once comps are done'); }
+  else if(T<MS){ set('c2',num(gap(MS,T))); set('s2','of '+span+', to Oct 1'); }
+  else { set('c2','done'); set('s2','manuscript was due Oct 1'); }
+
+  // 3. comps preparation
+  var prep=gap(XA,T);
+  set('c3',num(prep));
+  set('s3', prep>0 ? 'exam week opens May 9' : 'exam week May 9 to 15');
 
   var Y0=D(1,1), Y1=D(12,31), tr=document.getElementById('track');
   function p(d){return Math.max(0,Math.min(1,gap(d,Y0)/gap(Y1,Y0)))*100;}
@@ -239,7 +259,7 @@
   put('seg','left:'+p(FALL)+'%;width:'+(p(COMM)-p(FALL))+'%');
   [XA,MS,DEF,COMM].forEach(function(d){put('tk key','left:'+p(d)+'%');});
   [CS,DIS1,SA,FALL,APPLY,CMTE,OHIO1,OHIO2].forEach(function(d){put('tk','left:'+p(d)+'%');});
-  if(T>=Y0&&T<=Y1) put('now','left:'+p(T)+'%');
+  if(T<=Y1) put('now','left:'+p(T)+'%');
 
   var PH=[
     [CS,XB,'Spring 2027','Jan 19','Three courses, Tuesday through Thursday. Ramadan from Feb 8. Break Mar 14 to 20. Exam week May 9 to 15 carries the comps and every assignment.'],
@@ -266,7 +286,7 @@
     [DEFENSIBLE,'Committee rules it defensible','Two weeks before the defence',0,1],
     [DEF,'Defence','Last allowed date for the oral examination',1,2],
     [OHIO1,'First OhioLINK submission','First attempt, corrections expected',0,2],
-    [OHIO2,'Dissertation and forms filed with the college','Includes the final OhioLINK upload',1,2],
+    [OHIO2,'Everything filed with the college','Includes the final OhioLINK upload',1,2],
     [COMM,'Commencement','December graduation',1,2]
   ];
   document.getElementById('de').textContent=DL.filter(function(x){return x[0]>=T;}).length+' still ahead';
