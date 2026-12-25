@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kent 2027</title>
+<meta name="claude:search" content="A countdown dashboard for the final year of a PhD at Kent State. It shows days remaining to the comprehensive exams, the dissertation defence and commencement, how many class meetings are left in each of three spring courses, and every fixed date across the spring, summer and fall 2027 terms. A ruled year bar marks where today sits. Also called a degree countdown, graduation tracker or academic year planner.">
+<meta name="description" content="The last year: Spring courses, comps, the dissertation, and the walk to commencement.">
+<meta name="theme-color" content="#0E2038">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kent 27">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --ink:#0E2038;
+    --paper:#F2EFE6;
+    --dim:rgba(242,239,230,.62);
+    --faint:rgba(242,239,230,.26);
+    --rule:rgba(242,239,230,.15);
+    --gold:#E8B33D;
+    --brick:#D9693F;
+    --sage:#7FA08A;
+    --serif:'Iowan Old Style','Charter','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{background:var(--ink)}
+  body{
+    margin:0 auto;max-width:620px;background:var(--ink);color:var(--paper);
+    font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+    padding:calc(env(safe-area-inset-top) + 24px) calc(env(safe-area-inset-right) + 22px)
+            calc(env(safe-area-inset-bottom) + 46px) calc(env(safe-area-inset-left) + 22px);
+  }
+  h1,h2{font-family:var(--serif);font-weight:400;margin:0}
+  .tab{font-variant-numeric:tabular-nums}
+
+  header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+  header h1{font-size:1.4rem;line-height:1.2}
+  header .date{font-size:.8rem;color:var(--dim);margin-top:.25rem}
+  header .yr{font-family:var(--serif);font-size:2.9rem;line-height:.85;color:var(--gold)}
+
+  /* hero */
+  .hero{margin-top:32px}
+  .hero .row{display:flex;align-items:flex-end;gap:12px}
+  .hero .n{font-family:var(--serif);font-size:5.6rem;line-height:.8;letter-spacing:-.025em}
+  .hero .u{font-family:var(--serif);font-size:1.05rem;color:var(--dim);padding-bottom:.5rem}
+  .hero .what{font-family:var(--serif);font-size:1.22rem;margin-top:.65rem;line-height:1.3}
+  .hero .when{font-size:.83rem;color:var(--dim);margin-top:.2rem}
+
+  /* three live counters */
+  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);
+         border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-top:26px}
+  .strip div{background:var(--ink);padding:13px 2px 12px}
+  .strip b{display:block;font-family:var(--serif);font-weight:400;font-size:1.65rem;line-height:1}
+  .strip span{display:block;font-size:.7rem;color:var(--dim);margin-top:.35rem}
+
+  /* year rail */
+  .rail{margin-top:24px}
+  .rail .track{position:relative;height:40px}
+  .rail .base{position:absolute;top:19px;left:0;right:0;height:1px;background:var(--rule)}
+  .rail .ram{position:absolute;top:13px;height:13px;background:var(--sage);opacity:.32;border-radius:1px}
+  .rail .seg{position:absolute;top:19px;height:3px;background:var(--faint)}
+  .rail .tk{position:absolute;top:12px;width:1px;height:15px;background:var(--dim)}
+  .rail .tk.key{background:var(--gold);width:2px;height:21px;top:9px}
+  .rail .now{position:absolute;top:0;width:1px;height:30px;background:var(--brick)}
+  .rail .now::before{content:'';position:absolute;top:0;left:-3px;width:7px;height:7px;background:var(--brick);border-radius:50%}
+  .rail .mo{display:flex;justify-content:space-between;font-size:.6rem;color:var(--faint);letter-spacing:.06em}
+
+  section{margin-top:36px}
+  .sh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+      border-bottom:1px solid var(--rule);padding-bottom:8px}
+  .sh h2{font-size:1.05rem}
+  .sh em{font-style:normal;font-size:.75rem;color:var(--dim)}
+
+  .course{padding:16px 0;border-bottom:1px solid var(--rule)}
+  .course .t{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .course .nm{font-family:var(--serif);font-size:1.1rem}
+  .course .mt{font-size:.78rem;color:var(--dim);margin-top:.18rem}
+  .course .lf{font-family:var(--serif);font-size:1.55rem;line-height:1;color:var(--gold);white-space:nowrap}
+  .course .lf s{text-decoration:none;font-family:var(--sans);font-size:.64rem;color:var(--dim);margin-left:4px}
+  .ticks{display:flex;gap:3px;height:13px;margin-top:12px}
+  .ticks i{flex:1;background:var(--faint);border-radius:1px}
+  .ticks i.done{background:rgba(242,239,230,.13)}
+  .ticks i.next{background:var(--gold)}
+
+  .ph{display:grid;grid-template-columns:58px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule)}
+  .ph .d{font-family:var(--serif);font-size:.82rem;color:var(--dim);padding-top:.15rem}
+  .ph .ti{font-family:var(--serif);font-size:1.06rem}
+  .ph .bd{font-size:.83rem;color:var(--dim);margin-top:.2rem}
+  .ph.live .ti,.ph.live .d{color:var(--gold)}
+  .ph.past{opacity:.4}
+
+  .dl{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  .dl .l{font-family:var(--serif);font-size:1rem}
+  .dl .s{font-size:.76rem;color:var(--dim);margin-top:.12rem}
+  .dl .n{font-family:var(--serif);font-size:1.35rem;line-height:1;white-space:nowrap}
+  .dl .n s{text-decoration:none;font-family:var(--sans);font-size:.62rem;color:var(--dim);margin-left:2px}
+  .dl.hard .n{color:var(--brick)}
+  .dl.gone{opacity:.38}
+  .dl.gone .n{font-size:.9rem;color:var(--dim)}
+  .q{color:var(--sage);font-size:.7rem;margin-left:5px}
+
+  footer{margin-top:32px;font-size:.73rem;color:var(--faint);line-height:1.65}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Last year in Kent</h1>
+    <div class="date" id="stamp"></div>
+  </div>
+  <div class="yr tab">27</div>
+</header>
+
+<div class="hero">
+  <div class="row"><span class="n tab" id="hn">—</span><span class="u" id="hu">days</span></div>
+  <div class="what" id="hw"></div>
+  <div class="when" id="hd"></div>
+</div>
+
+<div class="strip">
+  <div><b class="tab" id="c1">—</b><span>to comps</span></div>
+  <div><b class="tab" id="c2">—</b><span>to the defence</span></div>
+  <div><b class="tab" id="c3">—</b><span>to commencement</span></div>
+</div>
+
+<div class="rail">
+  <div class="track" id="track"><div class="base"></div></div>
+  <div class="mo"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+</div>
+
+<section>
+  <div class="sh"><h2>Spring courses</h2><em id="se"></em></div>
+  <div id="courses"></div>
+</section>
+
+<section>
+  <div class="sh"><h2>The three terms</h2><em>Jan 19 to December</em></div>
+  <div id="phases"></div>
+</section>
+
+<section>
+  <div class="sh"><h2>Every fixed date</h2><em id="de"></em></div>
+  <div id="dls"></div>
+</section>
+
+<footer id="foot"></footer>
+
+<script>
+(function(){
+  var MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DW=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function D(m,d){return new Date(2027,m-1,d);}
+  function nowDay(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate());}
+  function gap(a,b){return Math.round((a-b)/86400000);}
+  function sd(d){return MO[d.getMonth()]+' '+d.getDate();}
+  function ld(d){return DW[d.getDay()]+', '+MO[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();}
+  var T=nowDay();
+
+  var CS=D(1,19), CE=D(5,8);
+  var BA=D(3,14), BB=D(3,20);
+  var RA=D(2,8), RB=D(3,10), EID=D(3,11);
+  var XA=D(5,9), XB=D(5,15);
+  var DIS1=D(5,17), SA=D(8,15), SB=D(8,21);
+  var FALL=D(8,23), APPLY=D(8,27), CMTE=D(9,24);
+  var MS=D(10,1), DEFENSIBLE=D(10,11), DEF=D(10,25);
+  var OHIO1=D(11,9), OHIO2=D(11,17), COMM=D(12,18);
+
+  function meets(dow){
+    var o=[],d=new Date(CS);
+    while(d<=CE){ if(d.getDay()===dow&&!(d>=BA&&d<=BB)) o.push(new Date(d)); d.setDate(d.getDate()+1); }
+    return o;
+  }
+
+  var CO=[{n:'Corpora',w:2},{n:'Translation Histories',w:3},{n:'Empirical Methods',w:4}];
+  var left=0, all=0, html='';
+  CO.forEach(function(c){
+    var m=meets(c.w), rem=m.filter(function(d){return d>=T;}), nx=rem[0];
+    left+=rem.length; all+=m.length;
+    var mt = nx ? DW[c.w]+'s, next on '+sd(nx)+' in '+gap(nx,T)+' days'
+                : DW[c.w]+'s, last met '+sd(m[m.length-1]);
+    var tk=m.map(function(d){
+      return '<i class="'+(d<T?'done':(nx&&+d===+nx?'next':''))+'"></i>';
+    }).join('');
+    html+='<div class="course"><div class="t"><div><div class="nm">'+c.n+'</div><div class="mt">'+mt+
+          '</div></div><div class="lf tab">'+rem.length+'<s>of '+m.length+'</s></div></div>'+
+          '<div class="ticks">'+tk+'</div></div>';
+  });
+  document.getElementById('courses').innerHTML=html;
+  document.getElementById('se').textContent=left+' of '+all+' meetings still to sit';
+
+  var HERO=[
+    [CS,'Spring classes begin','Corpora, Histories, Empirical Methods'],
+    [RA,'Ramadan begins','Through Mar 10, Eid on Mar 11'],
+    [BA,'Spring break','Mar 14 to 20, no classes'],
+    [XA,'Comps, in exam week','May 9 to 15, and every assignment due'],
+    [DIS1,'Dissertation I begins','15 credit hours, prospectus this term'],
+    [SA,'Summer exam week','Aug 15 to 21'],
+    [FALL,'Fall begins, Dissertation II','The last stretch'],
+    [APPLY,'Apply to graduate','The college deadline for a December degree'],
+    [CMTE,'Request your Graduate Faculty Representative','The outside reader on the defence'],
+    [MS,'Full manuscript to the committee','Agreed with Dr Baer'],
+    [DEFENSIBLE,'Committee rules it defensible','Two weeks before the defence'],
+    [DEF,'Defence','Also the last allowed date for the oral examination'],
+    [OHIO1,'First OhioLINK submission','First attempt, corrections expected'],
+    [OHIO2,'Dissertation and forms filed','The hard wall for a December degree'],
+    [COMM,'Commencement','You walk']
+  ];
+  var nx=HERO.filter(function(h){return h[0]>=T;})[0];
+  if(nx){
+    var n=gap(nx[0],T);
+    document.getElementById('hn').textContent=n;
+    document.getElementById('hu').textContent=n===1?'day':'days';
+    document.getElementById('hw').textContent=nx[1];
+    document.getElementById('hd').textContent=ld(nx[0])+' \u2014 '+nx[2];
+  }else{
+    document.getElementById('hn').textContent='0';
+    document.getElementById('hw').textContent='All of it, behind you';
+  }
+  document.getElementById('stamp').textContent=ld(T);
+
+  function show(id,d){
+    var n=gap(d,T);
+    document.getElementById(id).textContent = n>0 ? n : (n===0?'today':'done');
+  }
+  show('c1',XA); show('c2',DEF); show('c3',COMM);
+
+  var Y0=D(1,1), Y1=D(12,31), tr=document.getElementById('track');
+  function p(d){return Math.max(0,Math.min(1,gap(d,Y0)/gap(Y1,Y0)))*100;}
+  function put(c,s){var e=document.createElement('div');e.className=c;e.setAttribute('style',s);tr.appendChild(e);}
+  put('ram','left:'+p(RA)+'%;width:'+(p(RB)-p(RA))+'%');
+  put('seg','left:'+p(CS)+'%;width:'+(p(XB)-p(CS))+'%');
+  put('seg','left:'+p(DIS1)+'%;width:'+(p(SB)-p(DIS1))+'%');
+  put('seg','left:'+p(FALL)+'%;width:'+(p(COMM)-p(FALL))+'%');
+  [XA,MS,DEF,COMM].forEach(function(d){put('tk key','left:'+p(d)+'%');});
+  [CS,DIS1,SA,FALL,APPLY,CMTE,OHIO1,OHIO2].forEach(function(d){put('tk','left:'+p(d)+'%');});
+  if(T>=Y0&&T<=Y1) put('now','left:'+p(T)+'%');
+
+  var PH=[
+    [CS,XB,'Spring 2027','Jan 19','Three courses, Tuesday through Thursday. Ramadan from Feb 8. Break Mar 14 to 20. Exam week May 9 to 15 carries the comps and every assignment.'],
+    [DIS1,SB,'Summer 2027','May 17','Dissertation I, 15 credit hours. The prospectus goes in this term. Closes with exam week, Aug 15 to 21.'],
+    [FALL,D(12,31),'Fall 2027','Aug 23','Dissertation II. Apply to graduate Aug 27, faculty representative Sep 24. Manuscript Oct 1, defence by Oct 25, OhioLINK Nov 9, everything filed by Nov 17. Commencement Dec 18.']
+  ];
+  document.getElementById('phases').innerHTML=PH.map(function(x){
+    var c = T>x[1] ? 'past' : (T>=x[0] ? 'live' : '');
+    return '<div class="ph '+c+'"><div class="d tab">'+x[3]+'</div><div><div class="ti">'+x[2]+
+           '</div><div class="bd">'+x[4]+'</div></div></div>';
+  }).join('');
+
+  var DL=[
+    [CS,'Spring classes begin','First one is Corpora',0,0],
+    [RA,'Ramadan begins','Runs to Mar 10, Eid on Mar 11',0,0],
+    [BA,'Spring break','Mar 14 to 20',0,0],
+    [XA,'Comps','Exam week May 9 to 15, assignments due too',1,0],
+    [DIS1,'Dissertation I begins','15 credit hours',0,0],
+    [SA,'Summer exam week','Aug 15 to 21',0,0],
+    [FALL,'Fall classes begin','Dissertation II',0,0],
+    [APPLY,'Apply to graduate','College deadline for a December degree',0,2],
+    [CMTE,'Request Graduate Faculty Representative','The outside reader on your defence',0,2],
+    [MS,'Full manuscript submitted','To the committee, per Dr Baer',1,0],
+    [DEFENSIBLE,'Committee rules it defensible','Two weeks before the defence',0,1],
+    [DEF,'Defence','Last allowed date for the oral examination',1,2],
+    [OHIO1,'First OhioLINK submission','First attempt, corrections expected',0,2],
+    [OHIO2,'Dissertation and forms filed with the college','Includes the final OhioLINK upload',1,2],
+    [COMM,'Commencement','December graduation',1,2]
+  ];
+  document.getElementById('de').textContent=DL.filter(function(x){return x[0]>=T;}).length+' still ahead';
+  document.getElementById('dls').innerHTML=DL.map(function(x){
+    var n=gap(x[0],T);
+    var cls=(n<0?'gone ':'')+(x[3]&&n>=0?'hard':'');
+    var v = n<0 ? 'passed' : (n===0 ? 'today' : n+'<s>d</s>');
+    return '<div class="dl '+cls+'"><div><div class="l">'+x[1]+(x[4]===2?'<span class="q">from 2026</span>':(x[4]?'<span class="q">to confirm</span>':''))+
+           '</div><div class="s">'+x[2]+'</div></div><div class="n tab">'+v+'</div></div>';
+  }).join('');
+
+  var g=gap(COMM,T);
+  document.getElementById('foot').innerHTML=
+    (g>0? g+' days from today to commencement. ':'')+
+    'Everything recounts each time you open this. Kent has not published its Fall 2027 graduate deadlines, so the dates marked <span class="q" style="margin:0">from 2026</span> are the published Fall 2026 deadlines shifted 364 days, which keeps the weekday and the position in the semester.';
+})();
+</script>
+</body>
+</html>
