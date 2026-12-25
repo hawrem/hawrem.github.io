@@ -107,6 +107,31 @@
   .dl.gone .n{font-size:.9rem;color:var(--dim)}
   .q{color:var(--sage);font-size:.7rem;margin-left:5px}
 
+  /* wall calendar */
+  .cal{display:grid;grid-template-columns:1fr;gap:30px;margin-top:4px}
+  @media(min-width:540px){.cal{grid-template-columns:1fr 1fr;gap:28px 26px}}
+  .month{padding-top:16px;border-top:1px solid var(--rule)}
+  .month h3{font-family:var(--serif);font-weight:400;font-size:1.08rem;margin:0 0 10px}
+  .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+  .mg b{font-weight:400;font-size:.58rem;color:var(--faint);text-align:center;padding-bottom:3px}
+  .mg span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+           font-size:.74rem;border-radius:4px;font-variant-numeric:tabular-nums;color:var(--dim);position:relative}
+  .mg span.pad{visibility:hidden}
+  .mg span.ram{background:rgba(127,160,138,.2)}
+  .mg span.exam{background:rgba(217,105,63,.18)}
+  .mg span.brk{color:var(--faint)}
+  .mg span.cls::after{content:'';position:absolute;bottom:3px;left:50%;width:3px;height:3px;
+                      margin-left:-1.5px;border-radius:50%;background:var(--paper);opacity:.5}
+  .mg span.key{background:var(--gold);color:var(--ink);font-weight:600}
+  .mg span.key.cls::after{background:var(--ink);opacity:.55}
+  .mg span.now{box-shadow:inset 0 0 0 1.5px var(--brick);color:var(--paper)}
+  .mg span[data-go]{cursor:pointer}
+  .mg span[data-go]:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+  .dl.flash{background:rgba(232,179,61,.13);box-shadow:-12px 0 0 rgba(232,179,61,.13),12px 0 0 rgba(232,179,61,.13)}
+  @media (prefers-reduced-motion:no-preference){.dl{transition:background .35s ease,box-shadow .35s ease}}
+  .ml{list-style:none;margin:11px 0 0;padding:0;font-size:.76rem;color:var(--dim);line-height:1.45}
+  .ml li{display:flex;gap:9px;padding:2px 0}
+  .ml li b{font-weight:400;color:var(--gold);min-width:1.3em;text-align:right;font-variant-numeric:tabular-nums}
   footer{margin-top:32px;font-size:.73rem;color:var(--faint);line-height:1.65}
 </style>
 </head>
@@ -145,6 +170,18 @@
 <section>
   <div class="sh"><h2>Spring courses</h2><em id="se"></em></div>
   <div id="courses"></div>
+</section>
+
+<section>
+  <div class="sh"><h2>The year on a wall</h2><em>2027, every day</em></div>
+  <div class="legend" style="margin-top:12px;margin-bottom:4px">
+    <span><i style="background:#E8B33D;height:9px;width:9px;border-radius:2px"></i>a date that binds</span>
+    <span><i style="background:rgba(127,160,138,.5);height:9px;width:9px;border-radius:2px"></i>Ramadan</span>
+    <span><i style="background:rgba(217,105,63,.45);height:9px;width:9px;border-radius:2px"></i>exam week</span>
+    <span><i style="background:rgba(242,239,230,.5);height:4px;width:4px;border-radius:50%"></i>a class day</span>
+  </div>
+  <p style="font-size:.74rem;color:var(--dim);margin:10px 0 0">Tap any gold day to jump to what it is and how far off.</p>
+  <div class="cal" id="cal"></div>
 </section>
 
 <section>
@@ -300,12 +337,69 @@
     var n=gap(x[0],T);
     var cls=(n<0?'gone ':'')+(x[3]&&n>=0?'hard':'');
     var v = n<0 ? 'passed' : (n===0 ? 'today' : n+'<s>d</s>');
-    return '<div class="dl '+cls+'"><div><div class="l">'+x[1]+(x[4]===2?'<span class="q">from 2026</span>':(x[4]?'<span class="q">to confirm</span>':''))+
+    return '<div class="dl '+cls+'" data-k="'+key(x[0])+'"><div><div class="l">'+x[1]+(x[4]===2?'<span class="q">from 2026</span>':(x[4]?'<span class="q">to confirm</span>':''))+
            '</div><div class="s">'+x[2]+'</div></div><div class="n tab">'+v+'</div></div>';
   }).join('');
 
+  // ---- the year on a wall: twelve months, everything marked ----
+  var FULLMO=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var EV={}, CLS={};
+  function key(d){return (d.getMonth()+1)+'-'+d.getDate();}
+  DL.forEach(function(x){ var k=key(x[0]); (EV[k]=EV[k]||[]).push(x[1]); });
+  CO.forEach(function(c){ meets(c.w).forEach(function(d){ var k=key(d); (CLS[k]=CLS[k]||[]).push(c.n); }); });
+  function within(d,a,b){ return d>=a && d<=b; }
+  var cal='';
+  for(var m=1;m<=12;m++){
+    var first=new Date(2027,m-1,1), total=new Date(2027,m,0).getDate();
+    var cells='<b>S</b><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b>';
+    for(var i=0;i<first.getDay();i++) cells+='<span class="pad"></span>';
+    for(var dd=1;dd<=total;dd++){
+      var dt=new Date(2027,m-1,dd), k=m+'-'+dd, c=[];
+      if(CLS[k]) c.push('cls');
+      if(within(dt,RA,RB)) c.push('ram');
+      if(within(dt,BA,BB)) c.push('brk');
+      if(within(dt,XA,XB)||within(dt,SA,SB)) c.push('exam');
+      if(EV[k]) c.push('key');
+      if(+dt===+T) c.push('now');
+      cells+='<span class="'+c.join(' ')+'"'+(EV[k]?' data-go="'+k+'" role="button" tabindex="0" aria-label="'+dd+', '+EV[k].join(', ').replace(/"/g,'')+'"':'')+'>'+dd+'</span>';
+    }
+    var lab='';
+    for(var dd2=1;dd2<=total;dd2++){
+      var k2=m+'-'+dd2;
+      if(EV[k2]) lab+='<li><b>'+dd2+'</b><span>'+EV[k2].join(' &middot; ')+'</span></li>';
+    }
+    if(m===2) lab='<li><b>8</b><span>Ramadan begins</span></li>'+lab.replace('<li><b>8</b><span>Ramadan begins</span></li>','');
+    if(m===3&&!/Eid/.test(lab)) lab+='<li><b>11</b><span>Eid al-Fitr</span></li>';
+    cal+='<div class="month"><h3>'+FULLMO[m-1]+'</h3><div class="mg">'+cells+'</div>'+
+         (lab?'<ul class="ml">'+lab+'</ul>':'')+'</div>';
+  }
+  document.getElementById('cal').innerHTML=cal;
+
+  var flashTimer;
+  function jumpTo(k){
+    var rows=document.querySelectorAll('.dl[data-k="'+k+'"]');
+    if(!rows.length) return;
+    rows[0].scrollIntoView({behavior:'smooth',block:'center'});
+    clearTimeout(flashTimer);
+    Array.prototype.forEach.call(document.querySelectorAll('.dl.flash'),function(r){r.classList.remove('flash');});
+    Array.prototype.forEach.call(rows,function(r){r.classList.add('flash');});
+    flashTimer=setTimeout(function(){
+      Array.prototype.forEach.call(rows,function(r){r.classList.remove('flash');});
+    },2600);
+  }
+  var calEl=document.getElementById('cal');
+  calEl.addEventListener('click',function(e){
+    var t=e.target.closest && e.target.closest('[data-go]');
+    if(t) jumpTo(t.getAttribute('data-go'));
+  });
+  calEl.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    var t=e.target.closest && e.target.closest('[data-go]');
+    if(t){ e.preventDefault(); jumpTo(t.getAttribute('data-go')); }
+  });
+
   var g=gap(COMM,T);
-  document.getElementById('foot').innerHTML='<b style="color:rgba(242,239,230,.62);font-weight:400">Version 4 \u2014 20 dates listed</b><br>'+
+  document.getElementById('foot').innerHTML='<b style="color:rgba(242,239,230,.62);font-weight:400">Version 7 \u2014 tap a gold day on the calendar</b><br>'+
     (g>0? g+' days from today to commencement. ':'')+
     'Everything recounts each time you open this. Kent has not published its Fall 2027 graduate deadlines, so the dates marked <span class="q" style="margin:0">from 2026</span> are the published Fall 2026 deadlines shifted 364 days, which keeps the weekday and the position in the semester.';
 })();
