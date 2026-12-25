@@ -64,6 +64,7 @@
   .rail .track{position:relative;height:40px}
   .rail .base{position:absolute;top:19px;left:0;right:0;height:1px;background:var(--rule)}
   .rail .ram{position:absolute;top:11px;height:18px;background:var(--sage);opacity:.42;border-radius:2px}
+  .rail .brkband{position:absolute;top:11px;height:18px;border-radius:2px;background:repeating-linear-gradient(135deg,rgba(242,239,230,.14) 0 3px,rgba(242,239,230,0) 3px 7px);box-shadow:inset 0 0 0 1px rgba(242,239,230,.18)}
   .rail .seg{position:absolute;top:18px;height:4px;background:rgba(242,239,230,.34);border-radius:2px}
   .rail .tk{position:absolute;top:12px;width:1px;height:15px;background:var(--dim)}
   .rail .tk.key{background:var(--gold);width:2px;height:21px;top:9px}
@@ -119,7 +120,7 @@
   .mg span.pad{visibility:hidden}
   .mg span.ram{background:rgba(127,160,138,.2)}
   .mg span.exam{background:rgba(217,105,63,.18)}
-  .mg span.brk{color:var(--faint)}
+  .mg span.brk{background:repeating-linear-gradient(135deg,rgba(242,239,230,.14) 0 3px,rgba(242,239,230,0) 3px 7px);color:var(--dim)}
   .mg span.cls::after{content:'';position:absolute;bottom:3px;left:50%;width:3px;height:3px;
                       margin-left:-1.5px;border-radius:50%;background:var(--paper);opacity:.5}
   .mg span.key{background:var(--gold);color:var(--ink);font-weight:600}
@@ -163,6 +164,7 @@
   <div class="legend">
     <span><i style="background:rgba(242,239,230,.34)"></i>the three terms</span>
     <span><i style="background:#7FA08A;opacity:.6"></i>Ramadan</span>
+    <span><i style="background:repeating-linear-gradient(135deg,rgba(242,239,230,.55) 0 2px,rgba(242,239,230,0) 2px 4px);box-shadow:inset 0 0 0 1px rgba(242,239,230,.3)"></i>spring break</span>
     <span><i style="background:#E8B33D;height:9px;width:2px"></i>the dates that bind</span>
   </div>
 </div>
@@ -177,6 +179,7 @@
   <div class="legend" style="margin-top:12px;margin-bottom:4px">
     <span><i style="background:#E8B33D;height:9px;width:9px;border-radius:2px"></i>a date that binds</span>
     <span><i style="background:rgba(127,160,138,.5);height:9px;width:9px;border-radius:2px"></i>Ramadan</span>
+    <span><i style="background:repeating-linear-gradient(135deg,rgba(242,239,230,.55) 0 2px,rgba(242,239,230,0) 2px 4px);height:9px;width:9px;border-radius:2px;box-shadow:inset 0 0 0 1px rgba(242,239,230,.3)"></i>spring break</span>
     <span><i style="background:rgba(217,105,63,.45);height:9px;width:9px;border-radius:2px"></i>exam week</span>
     <span><i style="background:rgba(242,239,230,.5);height:4px;width:4px;border-radius:50%"></i>a class day</span>
   </div>
@@ -292,6 +295,7 @@
   function p(d){return Math.max(0,Math.min(1,gap(d,Y0)/gap(Y1,Y0)))*100;}
   function put(c,s){var e=document.createElement('div');e.className=c;e.setAttribute('style',s);tr.appendChild(e);}
   put('ram','left:'+p(RA)+'%;width:'+(p(RB)-p(RA))+'%');
+  put('brkband','left:'+p(BA)+'%;width:'+Math.max(1.2,(p(BB)-p(BA)))+'%');
   put('seg','left:'+p(CS)+'%;width:'+(p(XB)-p(CS))+'%');
   put('seg','left:'+p(DIS1)+'%;width:'+(p(SB)-p(DIS1))+'%');
   put('seg','left:'+p(FALL)+'%;width:'+(p(COMM)-p(FALL))+'%');
@@ -313,7 +317,8 @@
   var DL=[
     [CS,'Spring classes begin','First one is Corpora',0,0],
     [DROP,'Last day to drop without a W','Spring courses',0,0],
-    [RA,'Ramadan begins','Runs to Mar 10, Eid on Mar 11',0,0],
+    [RA,'Ramadan begins','Runs to Mar 10',0,0],
+    [EID,'Eid al-Fitr','The day after Ramadan ends',0,0],
     [BA,'Spring break','Mar 14 to 20, Kent lists Mar 15 to 21',0,0],
     [WDRAW,'Last day to withdraw','Spring courses',0,0],
     [REMEM,'Remembrance Day','No class noon to 2, your last Corpora meeting',0,0],
@@ -368,8 +373,6 @@
       var k2=m+'-'+dd2;
       if(EV[k2]) lab+='<li><b>'+dd2+'</b><span>'+EV[k2].join(' &middot; ')+'</span></li>';
     }
-    if(m===2) lab='<li><b>8</b><span>Ramadan begins</span></li>'+lab.replace('<li><b>8</b><span>Ramadan begins</span></li>','');
-    if(m===3&&!/Eid/.test(lab)) lab+='<li><b>11</b><span>Eid al-Fitr</span></li>';
     cal+='<div class="month"><h3>'+FULLMO[m-1]+'</h3><div class="mg">'+cells+'</div>'+
          (lab?'<ul class="ml">'+lab+'</ul>':'')+'</div>';
   }
@@ -399,7 +402,7 @@
   });
 
   var g=gap(COMM,T);
-  document.getElementById('foot').innerHTML='<b style="color:rgba(242,239,230,.62);font-weight:400">Version 7 \u2014 tap a gold day on the calendar</b><br>'+
+  document.getElementById('foot').innerHTML='<b style="color:rgba(242,239,230,.62);font-weight:400">Version 9 \u2014 spring break shaded, Eid listed</b><br>'+
     (g>0? g+' days from today to commencement. ':'')+
     'Everything recounts each time you open this. Kent has not published its Fall 2027 graduate deadlines, so the dates marked <span class="q" style="margin:0">from 2026</span> are the published Fall 2026 deadlines shifted 364 days, which keeps the weekday and the position in the semester.';
 })();
