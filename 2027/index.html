@@ -178,6 +178,7 @@
   var FALL=D(8,23), APPLY=D(8,27), CMTE=D(9,24);
   var MS=D(10,1), DEFENSIBLE=D(10,11), DEF=D(10,25);
   var OHIO1=D(11,9), OHIO2=D(11,17), COMM=D(12,18);
+  var DROP=D(2,1), WDRAW=D(4,5), REMEM=D(5,4), PAPERS=D(10,26);
 
   function meets(dow){
     var o=[],d=new Date(CS);
@@ -210,7 +211,7 @@
     [DIS1,'Dissertation I begins','15 credit hours, prospectus this term'],
     [SA,'Summer exam week','Aug 15 to 21'],
     [FALL,'Fall begins, Dissertation II','The last stretch'],
-    [APPLY,'Apply to graduate','The college deadline for a December degree'],
+    [APPLY,'Apply to graduate','Also the wall for having your proposal on file'],
     [CMTE,'Request your Graduate Faculty Representative','The outside reader on the defence'],
     [MS,'Full manuscript to the committee','Agreed with Dr Baer'],
     [DEFENSIBLE,'Committee rules it defensible','Two weeks before the defence'],
@@ -264,7 +265,7 @@
   var PH=[
     [CS,XB,'Spring 2027','Jan 19','Three courses, Tuesday through Thursday. Ramadan from Feb 8. Break Mar 14 to 20. Exam week May 9 to 15 carries the comps and every assignment.'],
     [DIS1,SB,'Summer 2027','May 17','Dissertation I, 15 credit hours. The prospectus goes in this term. Closes with exam week, Aug 15 to 21.'],
-    [FALL,D(12,31),'Fall 2027','Aug 23','Dissertation II. Apply to graduate Aug 27, faculty representative Sep 24. Manuscript Oct 1, defence by Oct 25, OhioLINK Nov 9, everything filed by Nov 17. Commencement Dec 18.']
+    [FALL,D(12,31),'Fall 2027','Aug 23','Dissertation II. Proposal on file and apply to graduate by Aug 27, faculty representative Sep 24. Manuscript Oct 1, defence by Oct 25, OhioLINK Nov 9, everything filed by Nov 17. Commencement Dec 18.']
   ];
   document.getElementById('phases').innerHTML=PH.map(function(x){
     var c = T>x[1] ? 'past' : (T>=x[0] ? 'live' : '');
@@ -274,19 +275,24 @@
 
   var DL=[
     [CS,'Spring classes begin','First one is Corpora',0,0],
+    [DROP,'Last day to drop without a W','Spring courses',0,0],
     [RA,'Ramadan begins','Runs to Mar 10, Eid on Mar 11',0,0],
-    [BA,'Spring break','Mar 14 to 20',0,0],
-    [XA,'Comps','Exam week May 9 to 15, assignments due too',1,0],
+    [BA,'Spring break','Mar 14 to 20, Kent lists Mar 15 to 21',0,0],
+    [WDRAW,'Last day to withdraw','Spring courses',0,0],
+    [REMEM,'Remembrance Day','No class noon to 2, your last Corpora meeting',0,0],
+    [XA,'Comps','Exam week, and every assignment due',1,0],
     [DIS1,'Dissertation I begins','15 credit hours',0,0],
-    [SA,'Summer exam week','Aug 15 to 21',0,0],
+    [SA,'Summer term ends','Kent lists Aug 15',0,0],
     [FALL,'Fall classes begin','Dissertation II',0,0],
     [APPLY,'Apply to graduate','College deadline for a December degree',0,2],
+    [APPLY,'Dissertation proposal on file','Approved topic, before the final semester opens',1,1],
     [CMTE,'Request Graduate Faculty Representative','The outside reader on your defence',0,2],
     [MS,'Full manuscript submitted','To the committee, per Dr Baer',1,0],
     [DEFENSIBLE,'Committee rules it defensible','Two weeks before the defence',0,1],
     [DEF,'Defence','Last allowed date for the oral examination',1,2],
+    [PAPERS,'Signature pages and exam report','Start them the day you pass',0,1],
     [OHIO1,'First OhioLINK submission','First attempt, corrections expected',0,2],
-    [OHIO2,'Everything filed with the college','Includes the final OhioLINK upload',1,2],
+    [OHIO2,'Everything filed with the college','OhioLINK upload and all IP grades cleared',1,2],
     [COMM,'Commencement','December graduation',1,2]
   ];
   document.getElementById('de').textContent=DL.filter(function(x){return x[0]>=T;}).length+' still ahead';
