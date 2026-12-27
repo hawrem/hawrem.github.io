@@ -1,0 +1,37 @@
+{
+ "_comment": "Corrections applied on top of the Google Sheet rows when building data.json. Entry 50 is rewritten from the Gelawej Corpus (hawrem/Galawezh, Zenodo v1.0.0), which supersedes the secondary-source counts in the sheet.",
+ "50": {
+  "ku": "[translated items in Gelawej: 860 of 2,766 items in the corpus]",
+  "en": "Translations in Gelawej (Baghdad, 1939-1949)",
+  "date": "Dec 1939 - Aug 1949",
+  "basis": "periodical run, 99 booklets (116 numbered issues) in 10 volumes",
+  "conf": "firm range",
+  "src": "Tolstoy, Chekhov, Gorky, Oscar Wilde, Hugo, Andersen, Shelley, Villon; Tawfiq al-Hakim, Gibran; Claudius James Rich",
+  "srclang": "Arabic, Russian, English, French",
+  "relay": "Arabic magazines (al-Hilal, al-Risala, al-Thaqafa, al-Fusul) and English ones (Parade, Reader's Digest, Science) are the named sources where a source is given",
+  "route": "Mixed (aggregate entry)",
+  "routewhy": "From the corpus itself: 119 translated items name their source publication and 144 name a source author. Russian and French authors reach Kurdish mainly through Arabic magazines; the English-language items are taken directly from English magazines.",
+  "translator": "141 named translators (390 of the 860 translated items), incl. Ibrahim Ahmad, Naji Abbas, Faiq Hoshyar, Jamal Khafaf; the other 470 are unsigned or signed 'Gelawej'",
+  "type": "AGGREGATE periodical run",
+  "ev": "STRONG",
+  "bestsrc": "Majeed, H. A., Gelawej Corpus (1939-1949), v1.0.0, Zenodo, CC BY 4.0, concept DOI 10.5281/zenodo.25643282",
+  "notes": "Counts are from the compiler's own transcription of the complete run, not from secondary literature: 860 items marked as translations and 17 more as probable translations, out of 2,766 items. By genre the translations are 261 articles, 150 short stories, 144 short pieces, 135 proverbs and sayings, 94 poems, 79 documents. Translations appear in every year, rising from 11 in 1939 to a peak of 121 in 1948. This supersedes the earlier figure of 82 of 114 short stories taken from 'The Modern Kurdish Short Story' (DiVA, Uppsala), which counted short stories only.",
+  "link": "https://doi.org/10.5281/zenodo.25643282",
+  "linktext": "Gelawej Corpus on Zenodo",
+  "form": "Periodical: Gelawej, Baghdad; monthly, 99 booklets in 10 volumes"
+ },
+ "64": {
+  "notes_append": "Research pass, Dec 2026: a second edition is reported for Tehran, 1980, and one account has Hejar working from the Persian text in M. Abbasi's Tehran edition (1955) with an Arabic translation alongside - which conflicts with the Cairo copy-text reported above and is not settled."
+ },
+ "68": {
+  "srclang": "Russian (author writes in Russian)",
+  "relay": "English (per Dastan Galali)",
+  "route": "Indirect - intermediary stated",
+  "routewhy": "Galali's account of Gardi's career has this first book translated through English.",
+  "ev": "MEDIUM",
+  "notes_append": "Research pass, Dec 2026: route now recorded as a relay through English, on Galali's account."
+ },
+ "70": {
+  "notes_append": "Research pass, Dec 2026: a later complete edition is described as 6 volumes, 3,360 pp. (some sets 7 volumes), prepared by Muhammad Ali Qaradaghi."
+ }
+}
