@@ -389,6 +389,116 @@ R("R-A09", "into", 2003, "2003-2021", "firm", "English fiction translated into K
   best="Mahmood & Ahmed, 'Word Equivalence: An Investigation of Fiction Translation from English to Kurdish between 2003 and 2021'",
   notes="The study's appendix lists the 20 titles; they have not been entered individually yet.")
 
+
+# ============================================================================
+# SWEEP 2 (27 Dec 2026): catalogue pass for the post-1991 period
+# ============================================================================
+HENAR = "Henar Press Kurdish Literary Database (henarpress.org/database), entry tagged Kurdish Sorani"
+HL = dict(link="https://henarpress.org/database", linktext="Henar Press database")
+
+def E(n, year, en, author, translator, form, typ, *, ev="MEDIUM", notes="", sub="", pub="Book",
+      route="Direct", conf="firm", date=None, dialect=SOR):
+    R(n, "out", year, date or str(year), conf, en, translator, "English", src=author, route=route,
+      sub=sub, script="Latin", pub=pub, form=form, typ=typ, ev=ev, best=HENAR, notes=notes,
+      dialect=dialect, **HL)
+
+MIX = "Mixed anthology; the Sorani share is not stated"
+E("S-O01", 1991, "Voices from Kurdistan", "ed. Rachel Warner; various authors", "Sami Shoresh and others",
+  "In an anthology, London: Minority Rights Group, ISBN 0-946690-81-2", "Anthology", pub="In a collection",
+  sub=MIX, route=UNK, notes="Originals in English, Kurmanji, Sorani and Turkish.")
+E("S-O02", 1993, "Kurdish Folktales", "Mam and Aferyn (folktales)", "Najia Kader and Edward Korel",
+  "Book, London: Hackney PACT", "Folk tales")
+E("S-O03", 1994, "Anthology of Contemporary Kurdish Poetry",
+  "Sherko Bekas, Latif Halmat, Abdulla Pashew, Rafiq Sabir, Kamal Mirawdeli, Ferhad Shakely and others",
+  "Andrew Penny, Baran Rizgar, Kamal Mirawdeli, Mohammed Khaki, Sara Macdonald",
+  "In an anthology, London: Kurdistan Solidarity Committee and Yashar Ismail, ISBN 978-0952499107", "Poetry",
+  pub="In a collection", sub=MIX, notes="Originals in Sorani, Kurmanji and Arabic. An early English anthology of living Sorani poets.")
+E("S-O04", 1997, "The Rainstone", "Traditional folktale", "Edward Korel, Saman Jeff, Kagan Guner, Roger Hancock",
+  "Book, London: Hackney PACT, ISBN 978-1873928103", "Folk tale")
+E("S-O05", 1999, "Kurdish Folktales", "Collected and transcribed by Mohammed Tofiq", "Wheeler Thackston",
+  "Book, The Kurdish Library", "Folk tales", notes="A full text is held by Kurdipedia.")
+E("S-O06", 2005, "Kurdish Poems of Love and Liberty",
+  "Classical and modern poets incl. Nali, Salim, Piremerd, Goran, Hejar, Hemin, Sherko Bekas, Pashew",
+  "Desmond O'Grady", "In an anthology, London: Agenda Editions, ISBN 978-0902400757", "Poetry",
+  pub="In a collection", sub=MIX, route=UNK,
+  notes="Described as an English verse rendering; also holds Kurmanji and older poets (Baba Tahir, Jaziri, Khani). How O'Grady worked from the Kurdish is not recorded.")
+E("S-O07", 2006, "The Fleeing Garden: Kurdish Exiled Voices", "ed. Choman Hardi; various poets", "various",
+  "In an anthology, London: Exiled Writers Ink", "Poetry", pub="In a collection")
+E("S-O08", 2006, "Modern Kurdish Poetry: An Anthology and Introduction",
+  "eds Refiq Sabir, Kemal Mirawdeli, Stephen Watts", "various",
+  "In an anthology, Uppsala University, Centre for Multiethnic Research, ISBN 978-9186624842", "Poetry",
+  pub="In a collection")
+E("S-O09", 2011, "The Man in Blue Pyjamas: A Prison Memoir", "Jalal Barzanji", "Sabah A. Salih",
+  "Book, University of Alberta Press, ISBN 978-0888645364", "Memoir", sub="Hewleri",
+  notes="The database names the publisher as University of Calgary Press; the ISBN prefix is the University of Alberta Press's, which is followed here.")
+E("S-O10", 2017, "Trying Again to Stop Time", "Jalal Barzanji, selected poems", "Sabah A. Salih",
+  "Book, University of Alberta Press, ISBN 978-1772120431", "Poetry", sub="Hewleri",
+  notes="Publisher given as Calgary in the database; the ISBN prefix is Alberta's.")
+E("S-O11", 2018, "Butterfly Valley", "Sherko Bekas, long poem", "Choman Hardi",
+  "Book, Todmorden: Arc Publications, ISBN 978-1911469070", "Poetry", sub="Sulaimani", ev="STRONG")
+E("S-O12", 2021, "'Jamshid Khan', in Elemental", "Bachtyar Ali", "Basir Borhani and Shirzad Alipour",
+  "In an anthology, San Francisco: Two Lines Press, ISBN 978-1949641110", "Fiction (excerpt)",
+  pub="In a collection", sub="Sulaimani")
+E("S-O13", 2021, "Songs at a Suitable Frequency from a 53Hz Whale", "Anwar Abasi", "Tara Korkmaz",
+  "Book, Sweden: Lagrange Edition, ISBN 979-8740319018", "Poetry")
+E("S-O14", 2021, "Chords in Tembur (Diwan): Notation of Ten Kurdish Songs with Their Chords", "Yade Shakeri",
+  "Chiya Parvizpur", "Book, London: Transnational Press London, ISBN 978-1801350389", "Music book")
+E("S-O15", 2022, "Bleeding Rose: Modern Kurdish Poetry", "Abdulla Goran", "Feryad Fazil Omar and Mitch Cohen",
+  "Book, Berlin: Institut fuer Kurdische Studien, ISBN 978-3932574337", "Poetry", sub="Sulaimani",
+  notes="A book-length Goran in English.")
+E("S-O16", 2022, "Sijin", "Anwar Abasi", "Tara Korkmaz", "Book, independently published, ISBN 979-8844446054", "Novel")
+E("S-O17", 2023, "Kurdistan +100: Stories from a Future State", "eds Orsola Casagrande and Mustafa Gundogdu",
+  "various", "In an anthology, Manchester: Comma Press, ISBN 978-1912697366", "Short stories",
+  pub="In a collection", sub=MIX, notes="Originals in Sorani, Kurmanji, Turkish and English.")
+E("S-O18", 2024, "My Country's Hair Turned White", "Dilawar Karadaghi", "Jiyar Homer and Mike Baynham",
+  "Book, Todmorden: Arc Publications, ISBN 978-1911469742", "Poetry", sub="Sulaimani", ev="STRONG")
+E("S-O19", 2024, "Rojava: A Novel of Kurdish Freedom", "Sharam Qawami", "Kiyoumars Zamani",
+  "Book, New York: Common Notions, ISBN 978-1945335105", "Novel", sub="Iranian Sorani")
+E("S-O20", 2024, "The Food of the Mosque Servant", "Hejar (Abdurrahman Sharafkandi), memoir", "Shene Muhammed",
+  "Book, Kurdistan Center for Arts and Culture", "Memoir", sub="Mukri",
+  notes="Hejar's autobiography in English.")
+E("S-O21", 2024, "Love and War: Contemporary Kurdish Women Poets", "eds Maram al-Masri and Alan Dent",
+  "Maram al-Masri and Alan Dent", "In an anthology, Ripon: Smokestack Books, ISBN 978-1739473426", "Poetry",
+  pub="In a collection", sub=MIX, route=UNK,
+  notes="Originals in Kurmanji, Sorani, Arabic, Turkish, Persian and French; whether the Sorani poems were translated directly is not recorded.")
+E("S-O22", 2026, "Hero of the Kurdistan Republic", "Hamad Mawludi and Wirya Mamle",
+  "Hewa S. Khalid and Nasim T. Stone", "Book, Jefferson NC: McFarland, ISBN 9781476659565", "Memoir",
+  sub="Mukri (probable)")
+
+R("S-O23", "out", 2022, "announced for autumn 2022", "approximate",
+  "German edition of Dwa Shewi Dabezini Isa (German title not recorded)", UV, "German",
+  ku="Dwa Sewi Dabezini Isa", src="Sherzad Hassan, The Last Night of Jesus's Descent (2016)", route="Direct",
+  sub="Hewleri", script="Latin", form="Book, Austria: Klingenberg Verlag", typ="Novel",
+  best="Rudaw (Sorani), 10 May 2022", link="https://rudaw.net/sorani/culture/100520225", linktext="Rudaw, 10 May 2022",
+  notes="Reported as forthcoming by the author; publication itself not confirmed here.")
+
+R("S-O24", "out", 2010, "27 Feb 2010 (8 Esfand 1388)", "firm", "Akharin anar-e donya (The Last Pomegranate of the World)",
+  "Arash Sanjabi", "Persian", ku="دواهەمین هەناری دونیا", src="Bakhtiyar Ali, The Last Pomegranate of the World (2002)",
+  route="Direct", sub="Sulaimani", script="Persian", form="Book, Tehran: Afraz", typ="Novel",
+  best="Taaghche catalogue record (print publication date); Miraki, Moinzadeh & Ketabi, Critical Literary Studies",
+  notes="One of two Persian translations of this novel; the other is Marivan Halabchayee's for Sales. Dated from the print date in the bookseller's record.")
+
+R("S-I01", "into", 2016, "mid-2016", "firm", "Manuscripts Don't Burn", "Behzad Kurdistani", "Russian",
+  ku="دەستنووسەکان ناسووتێن / Destnusekan Nasuten",
+  src="Mikhail Bulgakov: diaries, letters and manuscripts, c. 1917-1940", sub="Sulaimani",
+  routewhy="The review does not say whether the translation was made from Russian or through another language.",
+  form="Book, Sulaimani: Sardam Printing and Publishing, 660 pp.", typ="Diaries and letters",
+  best="Kamaran Subhan, Rudaw (Sorani), 4 Oct 2016",
+  link="https://rudaw.net/sorani/opinion/culture_and_literature/04102016", linktext="Rudaw, 4 Oct 2016")
+
+R("S-I02", "into", 2016, "2016 (first printing)", "firm", "The Bells of Rome", "Sebah Ismail",
+  "not stated (the author writes in Kurmanji and Arabic)", ku="زەنگەکانی ڕۆما / Zengekani Roma",
+  src="Jan Dost, novel", form="Book, Sulaimani: Ghazalnus", typ="Novel", ev="WEAK",
+  best="Goodreads record of the Kurdish edition",
+  notes="A Kurdish author from Syria brought into Sorani; whether from his Kurmanji or his Arabic is not recorded.")
+
+R("S-A01", "into", UNDATED, "undated (count reported 2022)", "approximate",
+  "Sherzad Hassan's translations from English (more than 20 books)", "Sherzad Hassan", "English",
+  src="Poetry, fiction, drama, psychology, art, media, sociology and politics", route="Direct", sub="Hewleri",
+  form="Book: more than 20 titles, presses not stated", typ="AGGREGATE: one translator's output",
+  best="Rudaw (Sorani), 10 May 2022", link="https://rudaw.net/sorani/culture/100520225", linktext="Rudaw, 10 May 2022",
+  notes="No titles are named in the source.")
+
 (HERE / "research.json").write_text(json.dumps(ROWS, ensure_ascii=False, indent=1))
 dated = sum(r["year"] != UNDATED for r in ROWS)
 print(len(ROWS), "research rows;", dated, "dated,", len(ROWS) - dated, "undated;",

@@ -33,5 +33,68 @@
  },
  "70": {
   "notes_append": "Research pass, Dec 2026: a later complete edition is described as 6 volumes, 3,360 pp. (some sets 7 volumes), prepared by Muhammad Ali Qaradaghi."
+ },
+ "R-O46": {
+  "year": "2025",
+  "date": "2025",
+  "conf": "firm",
+  "translator": "Chiya Parvizpur and Hourieh Maleki Qouzloo",
+  "form": "Book, New York: Common Notions, ISBN 978-1945335457",
+  "ev": "MEDIUM",
+  "bestsrc": "Henar Press Kurdish Literary Database",
+  "notes": "Publication now confirmed for 2025 with Common Notions (earlier recorded as unconfirmed).",
+  "link": "https://henarpress.org/database",
+  "linktext": "Henar Press database"
+ },
+ "R-O48": {
+  "dialect": "Sorani (Central)",
+  "form": "Book, Columbus OH: Henar Press, ISBN 9781968327002",
+  "notes": "Henar Press's first title. The publisher's own database records the original as Sorani."
+ },
+ "R-O45": {
+  "year": "2025",
+  "date": "2025",
+  "conf": "firm",
+  "form": "In an anthology, Fayetteville: University of Arkansas Press, ISBN 978-1682262733",
+  "notes": "Originals in English and Sorani."
+ },
+ "R-O34": {
+  "en": "My Moon is the Only Moon (Nali)",
+  "form": "Book, Sulaimani: Kashkul (American University of Iraq, Sulaimani), ISBN 978-9922925738",
+  "notes_append": "Title taken from the Henar Press database."
+ },
+ "R-O19": {
+  "form": "Book, Zurich: Unionsverlag, 95 pp., ISBN 3-293-00187-4",
+  "notes": "The earliest Sorani poetry book in German found."
+ },
+ "R-O20": {
+  "form": "Book, Paris: L'Harmattan, 95 pp., ISBN 2-7384-2059-1"
+ },
+ "R-O23": {
+  "form": "Book (chapbook), London: Enitharmon Press / Poetry Translation Centre, ISBN 978-1904634720"
+ },
+ "R-O40": {
+  "form": "Book, Dallas: Deep Vellum, ISBN 978-1646052714",
+  "ev": "STRONG"
+ },
+ "R-O38": {
+  "notes_append": "The Henar database dates this edition 2021; the publisher's release was 2023."
+ },
+ "R-A07": {
+  "en": "Bakhtiyar Ali's novels in Persian (16 translations of 13 novels)",
+  "date": "by 2024",
+  "conf": "approximate",
+  "translator": "Marivan Halabchayee (6), Reza Karim Mojaver (3), Sardar Mohammadi (2), Arash Sanjabi, Elaheh Ghasem Zadeh, Mehri Berhoon, Arako Mahmoudi (1 each), one anonymous",
+  "form": "Book: 16 titles - Afraz (8), Sales (3), Nimazh (2), Morvarid, Dat, Negah (1 each); Tehran, one in Isfahan",
+  "bestsrc": "Miraki, Moinzadeh & Ketabi, 'Translation Agents and Networks: A Case Study of the Persian Translations of Bakhtiar Ali's Novels in Iran', Critical Literary Studies (University of Kurdistan), Table 1",
+  "ev": "STRONG",
+  "notes": "Thirteen novels, three of them translated twice (The Last Pomegranate of the World, The City of the White Musicians, Uncle Jamshid Khan). The study counts only translations made directly from Kurdish, and calls the source language Central Kurdish. Its table gives a year for each row, but those years match the Kurdish originals, not the Persian editions, so the individual translations are not dated here; the one dated separately is Sanjabi's Last Pomegranate (2010)."
+ },
+ "R-A03": {
+  "dialect": "Sorani (Central)",
+  "subvar": "Predominantly Central Kurdish; the study itself gives no breakdown by variety",
+  "translator": "Reza Karim Mojaver (63 titles), Marivan Halabchayee (24), Arash Sanjabi (13), Faryad Shiri (10); others 50",
+  "type": "AGGREGATE: bibliography count",
+  "notes": "87 poetry titles and 73 prose, rising from 3 in the first years of the period to about 50 in the last. Four translators account for 110 of the 160. The article never names the Kurdish variety. It is filed under Central Kurdish because those four are documented translating Sorani writers of Iraqi Kurdistan (Sherko Bekas, Bakhtiyar Ali) - but Kurmanji, Hawrami or Southern Kurdish titles among the 160 cannot be ruled out."
  }
 }
