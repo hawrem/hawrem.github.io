@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Holmes Map Reading List</title>
+<meta name="claude:search" content="A reading list for a translation studies comprehensive exam, drawn as James Holmes's map of the field. Each circle is a source; open a subfield to see its sources, filter by comps, dissertation or left out, and mark what has been read.">
 <style>
 :root{--ink:#1b1a18;--soft:#4a4742;--faint:#6d685f;--paper:#fcfbf8;--card:#fff;--rule:#cfc9bd;--accent:#1f4e52;--tint:#e7efee;--high:#b4431f;--later:#1f4e52;--low:#a8a297;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 @media(prefers-color-scheme:dark){:root{--ink:#e9e5de;--soft:#b5afa5;--faint:#9a948a;--paper:#15171a;--card:#1b1e22;--rule:#3b4046;--accent:#7fb3b6;--tint:#1d2629;--high:#e98a63;--later:#7fb3b6;--low:#6c6860}}
+:root[data-theme=dark]{--ink:#e9e5de;--soft:#b5afa5;--faint:#9a948a;--paper:#15171a;--card:#1b1e22;--rule:#3b4046;--accent:#7fb3b6;--tint:#1d2629;--high:#e98a63;--later:#7fb3b6;--low:#6c6860}:root[data-theme=light]{--ink:#1b1a18;--soft:#4a4742;--faint:#6d685f;--paper:#fcfbf8;--card:#fff;--rule:#cfc9bd;--accent:#1f4e52;--tint:#e7efee;--high:#b4431f;--later:#1f4e52;--low:#a8a297;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 main{max-width:1180px;margin:0 auto;padding:36px 20px 90px}
 h1{font-size:2rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}.sub{color:var(--soft);margin:0 0 20px;max-width:62ch}
@@ -70,6 +72,6 @@ if(b.dataset.c){C=b.dataset.c;panel();D.showModal();D.scrollTop=0}
 else if(b.dataset.f){F=b.dataset.f;draw()}
 else if('x' in b.dataset)D.close();
 else if(b.dataset.v){var s=S.find(function(q){return q.n==b.dataset.n});if(b.dataset.v==s.status)delete L[s.n];else L[s.n]=b.dataset.v;try{localStorage.setItem(K,JSON.stringify(L))}catch(z){}var t=D.scrollTop,q='[data-n="'+b.dataset.n+'"][data-v="'+b.dataset.v+'"]';panel();draw();D.scrollTop=t;D.querySelector(q).focus()}
-else if(b.id=='cp'){var m=Object.keys(L).map(function(k){return k+': '+L[k]}).join(', ');if(navigator.clipboard)navigator.clipboard.writeText(m).then(function(){cp.textContent='Copied'},function(){prompt('Copy:',m)});else prompt('Copy:',m)}});
+else if(b.id=='cp'){var m=Object.keys(L).map(function(k){return k+': '+L[k]}).join(', ');if(navigator.clipboard)navigator.clipboard.writeText(m).then(function(){cp.textContent='Copied'},function(){cp.textContent=m});else cp.textContent=m}});
 draw();
 </script></body></html>

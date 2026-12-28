@@ -12,6 +12,7 @@ Harem Abdalla Majeed.
   - `sheet_into.json`, `sheet_out.json` — exports of the two chronology tabs
   - `research_rows.py` → `research.json` — rows added from the December 2026
     research pass on Central Kurdish
+  - `zheen_rows.py`, `verify2.py` — titles added and records corrected from the Zheen Foundation index and Edmonds 1945
   - `nariman2_rows.py` — about 270 rows from the remaining sections of Nariman's bibliography
     (1787–1986), located by machine reading of the scan and then read from the page images
   - `nariman_textbooks.txt` — the 199 school textbooks that carry a translator credit in Nariman's
