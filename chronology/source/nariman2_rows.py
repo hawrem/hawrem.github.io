@@ -131,7 +131,8 @@ M(566, 1956, "حکایەتی چل طوطی", "The Tale of the Forty Parrots", "A
   src="Tutinama tradition", notes="Second edition Baghdad, Zaman press, 1982.")
 M(574, 1975, "قەڵای دمدم", "The Castle of Dimdim", "Shukur Mustafa", "Baghdad: Kurdish Academy, 366 pp.", "Novel",
   src="Erebe Semo, Dimdim", orig="Kurmanji", frm="Kurmanji", notes="Nariman: 'brought into Kurdish spelling and Lower Kurmanji', that is, Sorani in Arabic script. Second edition 1984.")
-M(576, 1986, "لە دەمی شمشێر دڵت نەلەرزێ", "Let Your Heart Not Tremble at the Sword's Edge", "Kamal Ghambar", "Baghdad: Dar al-Jahiz press, 93 pp., General Secretariat", "Fiction", frm=AR)
+M(576, 1986, "لە دەمی شمشێر دڵت نەلەرزێ", "Let Your Heart Not Tremble at the Sword's Edge", "Kamal Ghambar", "Baghdad: Dar al-Jahiz press, 93 pp., General Secretariat", "Play", frm=AR,
+  notes="Listed a second time among the plays (no. 1610), there dated 1985.")
 
 # ---- children's books (nos 1421-1529)
 CH = "Children's book"
@@ -309,7 +310,6 @@ M(2226, 1934, "دەرهەقا خوەیکرنا پێزدا", "On Sheep-Rearing", 
 M(2230, 1960, "ڕاپۆرتێک دەربارەی ئیسلاحی زراعی", "A Report on Agrarian Reform", "Maruf Barzinji", "Baghdad: Wafa' press, 107 pp., published by Azadi", "Politics")
 M(2244, 1960, "ئومەمیەت و نەتەوایەتی", "Internationalism and Nationalism", "Goran", "Sulaimani: Zhin press, 64 pp.", "Politics")
 M(2246, 1946, "ئیمپریالیزم", "Imperialism", "Shekha Shal (Sheikh Muhammad)", "Baghdad: Dar al-Hikma press, 32 pp., published by the Erbil bookshop", "Politics", frm=AR)
-M(2247, 1975, "با سیستەمی سۆشیالیستی جێگیر بکرێ", "Let the Socialist System Be Consolidated", "Embassy of Korea", "Baghdad: al-Intisar press, 78 pp.", "Politics")
 
 # ---- script conversions that Nariman lists with the translator mark
 def TL(no, year, ku, en, who, place, src, note):
@@ -322,3 +322,92 @@ TL(1966, 1978, "چریکەی خەج و سیامەند", "The Ballad of Khaj and 
 TL(2004, 1978, "سترانێ زارگوتنا کوردیە تاریقی", "Kurdish Historical Folk Songs", "Shukur Mustafa and Anwar Qadir", "Baghdad: Kurdish Academy, 517 pp.", "Ordixane Celil", "")
 TL(2007, 1980, "سیابەند و خەجێ", "Siyabend and Xece", "Shukur Mustafa", "Baghdad: Kurdish Academy, 192 pp.", "Semend Siyabendov", "Nariman: 'brought into Kurdish spelling'.")
 TL(2034, 1976, "کۆمەڵە تێکستی فۆلکلۆری کوردی", "A Collection of Kurdish Folklore Texts", "Shukur Mustafa and Anwar Qadir", "Baghdad: Kurdish Academy, 274 pp.", "Qanate Kurdo", "Nariman: 'brought into Kurdish spelling'.")
+
+# ---- entries completed from the page edges
+M(561, 1976, "ئەفسانەی کاوەی ئاسنگەر", "The Legend of Kawa the Blacksmith", "Sabir Hamad Gird-Azaban", "Sulaimani: Raparin press, 88 pp.", "Verse tale")
+M(586, 1978, "دایک", "Mother", "Karimi Husami", "Baghdad: Kurdish Academy, 502 pp.", "Novel", src="Maxim Gorky", orig=RUS, frm=FA)
+M(1412, 1986, "ئاوازەکان", "The Melodies", "Omar Hasan Dawlat", "Kamaran press, 15 pp., published by the newspaper Hawsar", CH)
+M(1492, 1979, "قەندیلۆکە", "The Little Lantern", "Abbas Muhammad Husen and Tariq Jambaz", "Baghdad: Hawadith press, 29 pp.", CH, src="Ghassan Kanafani", orig=AR)
+M(1556, 1985, "پیرەمێرد", "The Old Man", "Abdulwahab Talabani", "98 pp., Cultural Institution", PL, src="Maxim Gorky", orig=RUS, frm=AR)
+M(1813, 1967, "زەردەشت", "Zoroaster", SF, "Baghdad: Salman al-A'zami press, 83 pp.", BIO, frm=AR, notes="A second Kurdish 'Zoroaster' from Arabic in the same year as Ibrahim Omar's.")
+M(1837, 1978, "گیڤارای شۆڕشگێڕ", "Guevara the Revolutionary", "Abubakr Khoshnaw", "Baghdad: As'ad press, 40 pp., for a bookshop in Erbil", BIO, frm=AR)
+M(1847, 1981, "مۆزار", "Mozart", SF, "Hawadith press, 45 pp.", BIO, frm=AR, notes="One of Shakir Fattah's series of short lives, all given as translated from Arabic.")
+M(2227, 1977, "ڕابەری ڕۆشنبیری جوتیاران", "The Farmers' Cultural Guide, part 1", "Jamal Khaznadar", "Survey Directorate press, 36 pp.", AG, frm=AR)
+M(2154, 1984, "تیۆری نیسبی چییە؟", "What Is the Theory of Relativity?", "Rauf Hasan", "place and press not read", SCI)
+M(1760, UNDATED, "مێژووی جولانەوەی مامۆستایان", "History of the Teachers' Movement", "Osman Uzeri", "Sulaimani: Zhin press, 40 pp.", HI, frm=AR, date="undated", conf="weak", notes="Nariman prints no year.")
+M(1833, UNDATED, "کورتەی ژیان و کردەوەکانی لینین", "A Short Account of the Life and Work of Lenin", "Kamal Karim", "Baghdad: Ruwwad press, 248 pp.", BIO, date="undated", conf="weak", notes="Nariman prints no year.")
+M(1869, UNDATED, "یادداشتەکانی مێجەر نوئیل", "The Diary of Major Noel", "Husen Jaf and Husen Nergisajari", "details not printed", HI, src="E. W. C. Noel", orig=ENG, frm=ENG, date="undated", conf="weak",
+  notes="The entry breaks off at the foot of the page with no year.")
+M(1915, UNDATED, "ژیانی کوردەواری", "Kurdish Life", "Hama Saeed Hama Karim", "Sulaimani: University press, 290 pp., Cultural Institution", "Ethnography",
+  src="Thomas Bois; Arabic version by Awaz Zangana", orig="French", frm=AR, date="undated", conf="weak", notes="Nariman prints no year.")
+M(1851, 1960, "میر کچان", "Title read as 'Mir Kichan'", "Initials only (read as M. Ch. H.)", "Baghdad: Najah press, 30 pp.", BIO, ev="MEDIUM")
+
+# ---- politics (nos 2265-2348)
+PO = "Politics"
+M(2265, 1958, "پیلانێک لە زدی گەلی چین", "A Plot against the Chinese People", "Muhammadi Mala Karim", "Kirkuk: Shimal press, 30 pp.", PO)
+M(2266, 1933, "تەمێی لینین", "Lenin's Behest", "R. Drambyan", "Yerevan, 20 pp.", PO, **YER)
+M(2268, 1960, "چارەکردنی ناکۆکیەکانی ناو گەل", "On the Handling of Contradictions among the People", "Muhammadi Mala Karim", "Sulaimani: Zhin press, 90 pp.", PO,
+  src="Probably Mao Zedong (author not named by Nariman)", ev="MEDIUM")
+M(2269, 1972, "چەپکێک لە قسەکانی ماو", "A Selection of Mao's Sayings", "Biri Nwe bookshop", "Baghdad: al-Iraq press, 358 pp.", PO, src="Mao Zedong", orig="Chinese")
+M(2271, 1960, "چەند تیۆرێکی زانیاری", "Some Scientific Theories", "Initials only (read as M. Ch. H.)", "Baghdad: Najah press, 48 pp.", SCI, ev="MEDIUM")
+M(2275, 1934, "خەبەردانا هەڤ", "Talking Together (title translated here)", "R. Drambyan", "Yerevan, 31 pp.", PO, ev="MEDIUM", **YER)
+M(2277, 1942, "دوانێک لە بابەت پەیڕەوی میللییەوە", "A Talk on the National Programme", "A. W. Nuri", "Baghdad: Ma'arif press, 20 pp.", PO, frm=AR)
+M(2278, 1959, "دۆست و دوژمنمان کێن", "Who Are Our Friends and Our Enemies?", "Amini Mirza Karim", "Sulaimani: Kamaran press, 24 pp.", PO, frm=AR)
+M(2283, 1972, "دەربارەی کادیر", "On Cadres", "Jalal Dabbagh", "Baghdad: al-Jahiz press, 16 pp.", PO)
+M(2284, 1974, "دەسەڵاتی سۆڤیەت و باری ئافرەت", "Soviet Power and the Status of Women", "Samiya Shakir Chawishli", "Baghdad: Ruwwad press, 16 pp.", PO,
+  src="Probably V. I. Lenin (author not named by Nariman)", ev="MEDIUM")
+M(2286, 1936, "دەرهەقا خەڤاتا گونددا", "On Work in the Village", "R. Drambyan", "Yerevan, 26 pp.", PO, **YER)
+M(2292, 1930, "زندانی و سرگونیدا", "In Prison and Exile", "Aleksanyan", "Yerevan, 22 pp.", PO, frm=RUS, **YER)
+M(2293, 1977, "زێدەبایی", "Surplus Value", "Kardo Gallali", "Erbil: Sharawani press, 48 pp.", PO)
+M(2295, 1971, "سەرکەوتنی جەنگی گەل", "The Victory of People's War", "Dara Nuri", "Sulaimani: Raparin press, 112 pp.", PO)
+M(2300, 1972, "شەڕی پارتیزانی", "Guerrilla Warfare", "Rizgar", "69 pp., Peshawa centre", PO, src="Che Guevara", orig="Spanish")
+M(2303, 1937, "قانون نەما بژارتێد شێورا", "Statute on Elections to the Soviets", "Casime Celil", "Yerevan, 24 pp.", PO, ev="MEDIUM", notes="Entry number unclear in the scan.", **YER)
+M(2304, 1935, "قانون نەما بژارەیا مالهەبونا ئارتیلا", "Model Statute of the Farm Artel", "R. Drambyan and C. Genco", "Yerevan, 34 pp.", PO, **YER)
+M(2307, 1972, "قۆناغەکانی گۆڕانی کۆمەڵ", "The Stages of Social Change", "Jalal Dabbagh", "Sulaimani: Raparin press, 66 pp.", PO)
+M(2310, 1979, "کورتە باسێکی ماتیریالیزمی دیالەکتیک", "A Short Account of Dialectical Materialism", "Jalal Dabbagh", "Baghdad: Ruwwad press, 134 pp.", "Philosophy")
+M(2313, 1936, "کونستوسیا", "The Constitution", "R. Drambyan", "Yerevan, 31 pp.", PO, **YER)
+M(2317, 1978, "لە بارەی هەندێ مەسەلەی تایبەتی شێوە", "On Some Particular Questions of Method", "Jalal Dabbagh", "Baghdad: Ruwwad press, 42 pp.", PO)
+M(2318, 1960, "لە بنچینەکانی لەنینیەت", "The Foundations of Leninism", "Husen Arif", "Sulaimani: Zhin press, 32 pp.", PO, src="Probably J. V. Stalin (author not named by Nariman)", ev="MEDIUM")
+M(2323, 1943, "لە ڕێگای سەرکەوتنی ئینسانا", "On the Road of Man's Victory", "A. W. Nuri", "Baghdad: Ma'arif press, 21 pp.", "Prose", frm=TU)
+M(2325, 1956, "لەنینزم", "Leninism", "Initials only (N. T.)", "Damascus: Karam press, 50 pp.", PO, dialect=KMJ, script="Latin", ev="MEDIUM")
+M(2326, 1957, "لینین و عەلی", "Lenin and Ali", "Mikaile Resid", "Yerevan, 20 pp.", PO, dialect=KMJ, script="Cyrillic")
+M(2327, 1972, "مافی بڕینەوەی دواڕۆژ", "The Right of Self-Determination", "Muharram Muhammad Amin", "Sulaimani: Kakay Fallah press, 62 pp.", PO,
+  src="Probably V. I. Lenin (author not named by Nariman)", ev="MEDIUM")
+M(2328, 1934, "مانیفیستا کومونیستا", "The Communist Manifesto", "R. Drambyan", "Yerevan, 71 pp.", PO, src="Marx and Engels (authors not named by Nariman)", orig="German", **YER)
+M(2329, 1970, "مانیفێستی حیزبی کومۆنیست", "Manifesto of the Communist Party", "M. A. Rawand", "Baghdad: Dar al-Salam press, 126 pp.", PO,
+  src="Marx and Engels (authors not named by Nariman)", orig="German", notes="The first Sorani Manifesto found in this list; the Kurmanji one printed at Yerevan dates from 1934.")
+M(2332, 1960, "مەبدەئە بنەڕەتەکانی فەلسەفە", "Elementary Principles of Philosophy", "Muharram Muhammad Amin", "Sulaimani: Kamaran press, 104 pp.", "Philosophy",
+  src="Probably Georges Politzer (author not named by Nariman)", ev="MEDIUM")
+M(2338, 1960, "مەسەلەی نیشتمانی", "The National Question", "Nafi Yunis", "Baghdad: Wafa' press, 32 pp., published by the newspaper Azadi", PO)
+M(2339, 1946, "نیشتمان و نیشتمان پەروەری چییە؟", "What Are Homeland and Patriotism?", "Muhammad Qudsi", "Baghdad: Dar al-Hikma press, 16 pp., published by the Peshkawtin bookshop, Rawanduz", PO)
+M(2341, 1973, "هاوبەشێتی بورژوازی بچوک و پرولیتاریا", "The Alliance of the Petty Bourgeoisie and the Proletariat", "Ahmad Hamid and Rauf Zuhdi", "Sulaimani: Raparin press, 48 pp.", PO)
+M(2343, 1961, "هەندێ سرنجی ڕەخنەگرانە", "Some Critical Remarks", "Goran", "Wafa' press, 89 pp.", PO, src="Probably V. I. Lenin, Critical Remarks on the National Question (author not named)", ev="MEDIUM")
+M(2348, 1958, "یەکگرتنی عەرەب", "Arab Unity", "Directorate of Guidance and Broadcasting", "Baghdad: Dar al-Salam press, 82 pp.", PO)
+
+# ---- three bulk groups, each entered once
+def AGG(no, year, date, ku, en, who, src, lang, form, typ, notes):
+    R("N-%s" % no, "into", year, date, "approximate", en, who, lang, ku=ku, src=src, relay="", route=UNK,
+      routewhy="Nariman marks these as translated without naming the source language.", script="Arabic", form=form, typ=typ,
+      ev="STRONG", best=NB(no), notes=notes, dialect=SOR, basis="printing dates, as listed by Nariman", pub="Book")
+AGG("2349", 1969, "1969-1986", "وتارەکانی هەڤاڵ صەددام حسێن", "Speeches and writings of Saddam Hussein in Kurdish (about 99 booklets)",
+    "Kurdish Cultural and Publishing House; translators not named", "Saddam Hussein; one booklet by Ahmad Hasan al-Bakr", "Arabic",
+    "Booklets, Baghdad: mostly Dar al-Hurriya press", "State political literature",
+    "Nariman's section 8, nos 2349-2447. He notes that no translator is named on any of them and that the Cultural Institution answers for the Kurdish. "
+    "Most date from 1976 to 1986; a few are in Badini. Entered as one item; only a sample was read title by title.")
+AGG("2250", 1977, "1977-1985", "بەڵگەنامەکانی حیزبی بەعس و دەوڵەت", "Ba'th Party and Iraqi state documents in Kurdish (about a dozen titles)",
+    "Kurdish Cultural and Publishing House; translators not named", "Congress reports, statements and laws", "Arabic",
+    "Booklets, Baghdad: Dar al-Hurriya press", "State political literature",
+    "Nos 2250, 2253, 2254, 2257, 2260, 2261, 2264, 2285, 2289, 2290, 2346 and 2347, among them the reports of the regional congresses and the autonomy laws. Entered as one item.")
+AGG("2279", 1973, "1973-1984", "دەربارەی بیروباوەڕی زوچە", "North Korean pamphlets in Kurdish (five titles)",
+    "Embassy of Korea in Baghdad; Biri Nwe bookshop", "Probably Kim Il Sung (author not named by Nariman)", "Korean",
+    "Booklets, Baghdad: al-Intisar and Zaman presses", "Foreign state political literature",
+    "Nos 2247, 2279, 2280, 2281 and 2316: on the Juche idea, on consolidating the socialist system, on youth. Entered as one item.")
+R("N-2448", "into", 1970, "mostly 1970-1986; the earliest are from the 1920s and 1930s", "approximate",
+  "School textbooks translated for Kurdish schools (about 140 titles)", "Ministry of Education committees; several named translators per book", "Arabic",
+  ku="کتێبی قوتابخانە (وەرگێڕانی لیژنە)", src="Iraqi school textbooks", relay="", route="Not verified",
+  routewhy="Nariman credits each to translators ('wergerrani') without naming the source language; Arabic ministry textbooks are the likely source.",
+  script="Arabic", form="Books, mostly Baghdad", typ="School textbooks", ev="MEDIUM", best=NB("2448 onward"),
+  notes="Nariman's textbook section. The count comes from machine reading of the scan (137 entries with a translator credit, out of roughly 400), "
+        "not from reading each entry; the years could be read for only about half. The credited translators include Shakir Fattah, Ahmad Hardi and Kawis Qaftan. "
+        "Entered as one item until the section is read title by title.",
+  dialect=SOR, basis="printing dates, as listed by Nariman", pub="Book")

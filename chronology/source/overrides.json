@@ -141,5 +141,41 @@
  },
  "14": {
   "notes_append": "Printed in Arabic script at Duhok in 2007 (Bwar Nureddin's bibliography, vol. 1, no. 362)."
+ },
+ "R-I15": {
+  "notes_append": "Nariman's bibliography (no. 569) lists it as translated from English: volume 1, Baghdad, Ala' press, 1979, for the Kurdish Writers' Union; second edition 1984, 266 pp.",
+  "year": "1979",
+  "date": "1979",
+  "conf": "firm",
+  "relay": "English",
+  "route": "Indirect - intermediary stated",
+  "routewhy": "Nariman: translated from English; the original is Russian (written first in Avar).",
+  "form": "Book, Baghdad: Ala' press; second edition 1984, 266 pp."
+ },
+ "R-I12": {
+  "notes_append": "Nariman's bibliography (no. 1888) lists 'The Kurdish Woman in Turkey', translated from English by Aziz Gardi, 1983, 48 pp.",
+  "year": "1983",
+  "date": "1983",
+  "conf": "firm",
+  "form": "Book, 48 pp.; place and press not stated"
+ },
+ "72": {
+  "notes_append": "Nariman's bibliography (no. 1914) lists it as translated from English by Aziz Gardi, 1980, Kurdish Academy, 436 pp. - three years earlier than the catalogue date used here."
+ },
+ "B-046": {
+  "notes_append": "Nariman's bibliography (no. 377) gives the full title, 'Some Mistaken Views on the Language and History of the Kurds', and the same translator.",
+  "en": "Some Mistaken Views on the Language and History of the Kurds"
+ },
+ "B-037": {
+  "notes_append": "Nariman's bibliography (no. 1774) dates it 1970 (Sulaimani, Kamaran press, 112 pp.) and says it was translated from Persian."
+ },
+ "B-562": {
+  "notes_append": "Nariman's bibliography (no. 1752) gives Baghdad, Ma'arif press, 36 pp., published by Dengi Geti Taze, and prints the year as 1957. That bulletin belongs to the 1940s and the translator died in 1947, so 1947 looks more likely; left undated."
+ },
+ "58": {
+  "notes_append": "Nariman's bibliography (no. 1605) gives Baghdad, Ma'arif press, 1955, 150 pp., translated from English."
+ },
+ "74": {
+  "notes_append": "Nariman's bibliography (no. 1584) lists 'Three Tragedies of Lorca', translated from English, Baghdad, 1984, 197 pp."
  }
 }

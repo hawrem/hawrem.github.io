@@ -12,6 +12,8 @@ Harem Abdalla Majeed.
   - `sheet_into.json`, `sheet_out.json` — exports of the two chronology tabs
   - `research_rows.py` → `research.json` — rows added from the December 2026
     research pass on Central Kurdish
+  - `nariman2_rows.py` — about 270 rows from the remaining sections of Nariman's bibliography
+    (1787–1986), located by machine reading of the scan and then read from the page images
   - `bwar_rows.py`, `bwar_parsed.json` — 206 rows from Bwar Nureddin's bibliography of
     Kurdish books, vol. 1 (history and geography, 1925–2010); `bwar_decode.py` is the
     glyph map used to read that PDF's legacy-font text layer
@@ -23,6 +25,8 @@ Harem Abdalla Majeed.
 To rebuild: in `source/`, run `python3 research_rows.py`, `python3 make_data.py`,
 `python3 build.py`, then copy `index.html` and `data.json` up one level.
 
-Post-1990 coverage is uneven: history and geography books are listed in full to
-2010 (from Bwar Nureddin's bibliography); for other subjects the bulk of the
-post-1991 Sulaimani and Erbil output is not yet in.
+Coverage: books of every subject to 1986 come from Nariman's bibliography (entries whose
+translator mark the machine reading missed are not in; school textbooks and state political
+booklets are entered as groups). History and geography books are listed in full to 2010,
+from Bwar Nureddin's bibliography. For other subjects after 1986 the bulk of the Sulaimani
+and Erbil output is not yet in.
