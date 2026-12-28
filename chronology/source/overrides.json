@@ -105,7 +105,11 @@
   "notes": "A Kurdish author from Syria brought into Sorani. The translator works from Arabic, so the Arabic text is the likely source; not stated outright."
  },
  "52": {
-  "notes_append": "Nariman's bibliography (nos 1392-93) lists it as translated from Turkish, Sulaimani, Zhiyan press, 1942, in two volumes of 127 and 86 pp., with a second edition in Baghdad in 1979 - independent support for the 1942 date."
+  "notes_append": "Nariman's bibliography (nos 1392-93) lists it as translated from Turkish, Sulaimani, Zhiyan press, 1942, in two volumes of 127 and 86 pp., with a second edition in Baghdad in 1979 - independent support for the 1942 date. Checked: Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945), V.4-5, dates volume 1 to 1938 (127 pp.) and volume 2 to 1942 (86 pp.), both Jiyan press, 'from a Turkish version of the German'. Zheen (nos 149, 152) and Nariman date both to 1942.",
+  "date": "1938 (vol. 1) and 1942 (vol. 2) per Edmonds; 1942 for both per Nariman and Zheen",
+  "year": "1938",
+  "conf": "disputed",
+  "ev": "MEDIUM"
  },
  "59": {
   "notes_append": "Nariman (no. 1359) records it as translated from English, Baghdad, Liwa' press, 80 pp.",
@@ -163,7 +167,7 @@
   "notes_append": "Nariman's bibliography (no. 1914) lists it as translated from English by Aziz Gardi, 1980, Kurdish Academy, 436 pp. - three years earlier than the catalogue date used here."
  },
  "B-046": {
-  "notes_append": "Nariman's bibliography (no. 377) gives the full title, 'Some Mistaken Views on the Language and History of the Kurds', and the same translator.",
+  "notes_append": "Nariman's bibliography (no. 377) gives the full title, 'Some Mistaken Views on the Language and History of the Kurds', and the same translator. The Zheen Foundation library index of Kurdish books 1787-1975, no. 929, dates it 1974 (167 pp.).",
   "en": "Some Mistaken Views on the Language and History of the Kurds"
  },
  "B-037": {
@@ -199,7 +203,10 @@
   "form": "Book, Sulaimani: Jiyan press, 24 pp."
  },
  "N-1378": {
-  "notes_append": "Checked: Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945) lists it under 1939 (Jiyan press), 'translated by J. SH.'; Nariman dates it 1942."
+  "notes_append": "Checked: Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945) lists it under 1939 (Jiyan press), 'translated by J. SH.'; Nariman dates it 1942. The Zheen Foundation library index of Kurdish books 1787-1975, no. 137, also dates it 1939 and expands the initials J. Sh. to Jamal Khaffaf, 35 pp.",
+  "date": "1939 (Edmonds, Zheen); 1942 in Nariman",
+  "year": "1939",
+  "conf": "disputed"
  },
  "N-2318": {
   "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 444, names Stalin and Arabic.",
@@ -307,5 +314,41 @@
  "40": {
   "notes_append": "Matched to Nariman's bibliography by page count: no. 2472 (88 pp.).",
   "translator": "Nuri Barzinji, Fattah Barzinji and Saeed Sidqi"
+ },
+ "28": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 16, lists Fossum's catechism in Mukri, 1919, 34 pp.",
+  "date": "1919",
+  "conf": "firm",
+  "form": "Book, 34 pp.",
+  "basis": "printing, as listed in the Zheen index"
+ },
+ "62": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 699, says Jalal Taqi translated it from Russian, Sulaimani: Raparin press, 1970, 224 pp.; the other source dates it 1971.",
+  "date": "1970 (Zheen); 1971 in Menbari and Farahzad",
+  "year": "1970",
+  "conf": "disputed",
+  "relay": "",
+  "route": "Direct",
+  "routewhy": "Zheen index: translated from Russian."
+ },
+ "N-2464": {
+  "notes_append": "The Zheen Foundation library index of Kurdish books 1787-1975, no. 171, has an earlier printing (Baghdad, 1947, 195 pp.) and names the authors.",
+  "date": "1947 (earliest printing found); 1950 in Nariman",
+  "year": "1947",
+  "src": "Muhammad Bahjat al-Athari, Abdulhamid Kazim and Rashid Salbi"
+ },
+ "N-2477": {
+  "notes_append": "The Zheen Foundation library index of Kurdish books 1787-1975, no. 166, has a second printing dated 1946 (224 pp.) and names the authors, so the first is earlier still.",
+  "date": "by 1946 (second printing); 1952 in Nariman",
+  "year": "1946",
+  "src": "Muhammad Bahjat al-Athari and Abdulhamid Nazim (as printed in the Zheen index)"
+ },
+ "N-2457": {
+  "notes_append": "The Zheen Foundation library index of Kurdish books 1787-1975, no. 242 (1955 printing, 138 pp.), names the authors.",
+  "src": "Matta Akrawi and Muhammad Nasir"
+ },
+ "N-2474": {
+  "notes_append": "The Zheen Foundation library index of Kurdish books 1787-1975, no. 246 (second printing, 1955, 100 pp.), names the author.",
+  "src": "Ahmad Abdulbaqi"
  }
 }
