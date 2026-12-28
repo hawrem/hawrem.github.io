@@ -21,7 +21,7 @@
   "form": "Periodical: Gelawej, Baghdad; monthly, 99 booklets in 10 volumes"
  },
  "64": {
-  "notes_append": "Research pass, Dec 2026: a second edition is reported for Tehran, 1980, and one account has Hejar working from the Persian text in M. Abbasi's Tehran edition (1955) with an Arabic translation alongside - which conflicts with the Cairo copy-text reported above and is not settled."
+  "notes_append": "Research pass, Dec 2026: a second edition is reported for Tehran, 1980, and one account has Hejar working from the Persian text in M. Abbasi's Tehran edition (1955) with an Arabic translation alongside - which conflicts with the Cairo copy-text reported above and is not settled. Bwar Nureddin's bibliography (vol. 1, nos 44, 53 and 522) lists the first edition as Najaf, Nu'man press, 1972, 176 + 875 pp., a second in 1981 and an Iranian edition in 2010, all as translated from Persian."
  },
  "68": {
   "srclang": "Russian (author writes in Russian)",
@@ -138,5 +138,8 @@
  "L-002": {
   "notes_append": "This is a reissue: Nariman (no. 1388) lists Aziz Gardi's translation from English, Baghdad 1979.",
   "translator": "Aziz Gardi (per Nariman)"
+ },
+ "14": {
+  "notes_append": "Printed in Arabic script at Duhok in 2007 (Bwar Nureddin's bibliography, vol. 1, no. 362)."
  }
 }

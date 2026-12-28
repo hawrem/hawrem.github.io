@@ -347,7 +347,7 @@ __CARDS__
   <p class="empty hidden" id="empty">No entries match these filters.</p>
 </main>
 <footer>
-  <p>Entries after 1990 cover Central Kurdish only and come from a first research pass (December 2026): the landmark titles are in, but the post-1991 publishing boom in Sulaimani and Erbil is far from fully listed. Entries with no attested date are gathered under &#8220;Undated&#8221; at the foot of the line rather than given a guessed year. Dates given as ranges are placed at the earliest year. Where several pieces appeared in the same magazine, newspaper or journal, the run is shown as one stop on the line; open it to see each piece.</p>
+  <p>Entries after 1990 cover Central Kurdish only. History and geography books are listed in full to 2010, from Bwar Nureddin&#8217;s bibliography; for every other subject the post-1991 publishing boom in Sulaimani and Erbil is far from fully listed. Entries with no attested date are gathered under &#8220;Undated&#8221; at the foot of the line rather than given a guessed year. Dates given as ranges are placed at the earliest year. Where several pieces appeared in the same magazine, newspaper or journal, the run is shown as one stop on the line; open it to see each piece.</p>
 </footer>
 <script id="records" type="application/json">__RECORDS__</script>
 <script>

@@ -75,6 +75,8 @@ if ov_path.exists():
 PUBLIC = [
     ("at the user's instruction", "by the compiler's decision"),
     ("the user's own", "the compiler's own"),
+    ("the user's", "the compiler's"),
+    ("the user", "the compiler"),
     ("Carried from baseline", "Carried over from an earlier version of this list"),
     ("Baseline called", "An earlier version of this list called"),
     ("baseline (prior round)", "earlier version of this list"),
