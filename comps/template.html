@@ -16,7 +16,7 @@ h1{font-size:2rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}.sub{color:va
 button:focus-visible{outline:2px solid var(--high);outline-offset:2px}
 .key{display:flex;flex-wrap:wrap;gap:6px 18px;font:13px var(--sans);color:var(--soft);margin:12px 0 28px}.key span{display:flex;align-items:center;gap:6px}
 .d{width:12px;height:12px;border-radius:50%;border:2px solid var(--c);display:inline-block;flex:none}.d.read{background:var(--c)}.d.reading{background:linear-gradient(90deg,var(--c) 50%,transparent 50%)}
-.d.ru{outline:2px solid var(--later);outline-offset:2px;margin:0 3px}.high{--c:var(--high)}.later{--c:var(--later)}.low{--c:var(--low)}.spec{--c:var(--spec)}
+.d.ru{outline:2px solid var(--later);outline-offset:2px;margin:0 3px}.d.low{background:var(--c)}.d.low.read{position:relative}.d.low.read:after{content:"";position:absolute;left:2px;top:-1px;width:4px;height:7px;border:solid var(--paper);border-width:0 2px 2px 0;transform:rotate(45deg)}.high{--c:var(--high)}.later{--c:var(--later)}.low{--c:var(--low)}.spec{--c:var(--spec)}
 .node{display:block;width:max-content;margin:0 auto;padding:8px 18px;border:1px solid var(--accent);background:var(--tint);font-weight:600;border-radius:4px;text-align:center}
 .v{width:1px;height:20px;background:var(--rule);margin:0 auto}
 .top{display:grid;grid-template-columns:2fr 1fr;gap:0 26px;position:relative}
@@ -45,7 +45,7 @@ dialog{width:min(640px,94vw);max-height:88vh;border:1px solid var(--rule);border
 <p class="sub">The comprehensive-exam sources placed on James Holmes's map of translation studies. Each circle is one source. Open a subfield to see its sources and mark what has been read.</p>
 <div class="bar"><div class="prog h"><b id="ph"></b> comps sources read</div><div class="prog"><b id="pa"></b> of the general list read</div>
 <div class="seg" role="group" aria-label="Show"><button data-f="all">All</button><button data-f="high">Comps</button><button data-f="reuse">Reusable for dissertation</button><button data-f="later">Dissertation</button><button data-f="low">Left out</button></div></div>
-<div class="key"><span><i class="d high"></i>Comps</span><span><i class="d high ru"></i>Comps, reusable for the dissertation</span><span><i class="d later"></i>Dissertation, after comps</span><span><i class="d low"></i>Left out</span><span><i class="d high"></i>Not read</span><span><i class="d high reading"></i>Reading</span><span><i class="d high read"></i>Read</span></div>
+<div class="key"><span><i class="d high"></i>Comps</span><span><i class="d high ru"></i>Comps, reusable for the dissertation</span><span><i class="d later"></i>Dissertation, after comps</span><span><i class="d low"></i>Left out</span><span><i class="d high"></i>Not read</span><span><i class="d high reading"></i>Reading</span><span><i class="d high read"></i>Read</span><span><i class="d low read"></i>Left out, but read</span></div>
 <div id="map"></div>
 <section class="sh"><h2>The specific-question list</h2><p class="sub">Twenty more sources for the second part of the exam, on indirect translation and minoritized literatures. None of them is on the map above.</p>
 <div class="bar"><div class="prog s"><b id="ps"></b> read</div></div><div id="spec"></div></section>

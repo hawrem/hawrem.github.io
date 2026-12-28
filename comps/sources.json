@@ -115,7 +115,7 @@
   "year": "2017",
   "title": "An Anthology of Chinese Discourse on Translation, vol. 2",
   "theme": "gen",
-  "priority": "later",
+  "priority": "low",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -225,7 +225,7 @@
   "year": "1927",
   "title": "Problems of Verse Translation",
   "theme": "lit",
-  "priority": "later",
+  "priority": "low",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -258,7 +258,7 @@
   "year": "2006",
   "title": "The Translator as Writer",
   "theme": "lit",
-  "priority": "later",
+  "priority": "low",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -291,7 +291,7 @@
   "year": "2014",
   "title": "The Paradoxical Invisibility of Translation in the Highly Multilingual Context of News Agencies",
   "theme": "news",
-  "priority": "later",
+  "priority": "low",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -786,7 +786,7 @@
   "year": "2012",
   "title": "Translation-Driven Corpora",
   "theme": "product",
-  "priority": "low",
+  "priority": "later",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -1028,7 +1028,7 @@
   "year": "2002",
   "title": "Computer-Aided Translation Technology: A Practical Introduction",
   "theme": "cat",
-  "priority": "low",
+  "priority": "later",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -1039,7 +1039,7 @@
   "year": "2017",
   "title": "Making Sense of Neural Machine Translation",
   "theme": "mt",
-  "priority": "low",
+  "priority": "later",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -1050,7 +1050,7 @@
   "year": "2011",
   "title": "On the Role of Translations in State-of-the-Art Statistical Machine Translation",
   "theme": "mt",
-  "priority": "low",
+  "priority": "later",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -1061,7 +1061,7 @@
   "year": "2018",
   "title": "The History and Promise of Machine Translation",
   "theme": "mt",
-  "priority": "low",
+  "priority": "later",
   "status": "unread",
   "note": "",
   "reusable": false
@@ -1094,7 +1094,7 @@
   "year": "1995",
   "title": "Toward a Translation Criticism",
   "theme": "crit",
-  "priority": "later",
+  "priority": "low",
   "status": "unread",
   "note": "",
   "reusable": false
