@@ -96,5 +96,10 @@
   "translator": "Reza Karim Mojaver (63 titles), Marivan Halabchayee (24), Arash Sanjabi (13), Faryad Shiri (10); others 50",
   "type": "AGGREGATE: bibliography count",
   "notes": "87 poetry titles and 73 prose, rising from 3 in the first years of the period to about 50 in the last. Four translators account for 110 of the 160. The article never names the Kurdish variety. It is filed under Central Kurdish because those four are documented translating Sorani writers of Iraqi Kurdistan (Sherko Bekas, Bakhtiyar Ali) - but Kurmanji, Hawrami or Southern Kurdish titles among the 160 cannot be ruled out."
+ },
+ "S-I02": {
+  "srclang": "Arabic (probable)",
+  "ev": "MEDIUM",
+  "notes": "A Kurdish author from Syria brought into Sorani. The translator works from Arabic, so the Arabic text is the likely source; not stated outright."
  }
 }

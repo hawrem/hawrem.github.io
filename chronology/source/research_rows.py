@@ -499,6 +499,231 @@ R("S-A01", "into", UNDATED, "undated (count reported 2022)", "approximate",
   best="Rudaw (Sorani), 10 May 2022", link="https://rudaw.net/sorani/culture/100520225", linktext="Rudaw, 10 May 2022",
   notes="No titles are named in the source.")
 
+
+# ============================================================================
+# SWEEP 3 (27 Dec 2026): Libris, the Swedish national library catalogue.
+# Query: Kurdish-language books flagged as translations (212 records). Kept here:
+# Central Kurdish titles by non-Kurdish authors. Left out: Kurmanji titles,
+# Kurdish originals, dictionaries, and rows already in the chronology.
+# The catalogue fields used give author, title, year, publisher - not translator
+# or source language, so those are left open unless the record states them.
+# ============================================================================
+LIBRIS = "Libris (Swedish national library catalogue), Kurdish-language translations"
+LL = dict(link="http://libris.kb.se/hitlist?d=libris&q=spr%3Akur+mat%3Abok+%C3%B6vers%C3%A4ttning",
+          linktext="Libris search")
+NOTR = "not stated in the catalogue record"
+
+def L(n, year, ku, en, author, lang, form, typ="", *, translator=NOTR, notes="", sub="", route=UNK,
+      relay="", ev="STRONG"):
+    R(n, "into", year, str(year), "firm", en, translator, lang, ku=ku, src=author, route=route, relay=relay,
+      sub=sub, form="Book, " + form, typ=typ, ev=ev, best=LIBRIS, basis="catalogue record",
+      notes=("English title identified from the author and the Kurdish title. " + notes).strip(), **LL)
+
+# --- before 1991
+L("L-001", 1982, "Chirokakan-i Ayzop: yan la-naw giyandaran-da", "Aesop's Fables", "Aesop", "Greek",
+  "Baghdad: al-Hawarith", "Fables", relay="relay certain, language not stated", route="Indirect - intermediary probable")
+L("L-002", 1988, "Quring", "A tale by Hans Christian Andersen (title not identified)", "Hans Christian Andersen", "Danish",
+  "Stockholm: Sara, ISBN 9187662035", "Children's book")
+# --- 1991-2000
+L("L-003", 1991, "Pipi, Kicha-y Gorawidirezh", "Pippi Longstocking", "Astrid Lindgren", "Swedish",
+  "Stockholm: Kurdiska kulturforlaget, ISBN 918614636X", "Children's book")
+L("L-004", 1991, "Mejuy Siwed", "The History of Sweden", "Swedish schoolbook (Svensk historia)", "Swedish",
+  "Stockholm: Invandrartidningen, ISBN 9197158925", "History", translator="Hamasaeid Hassan", route="Direct",
+  notes="The record states it was put into Kurdish from Swedish.")
+L("L-005", 1992, "Cugrafyay Swed", "The Geography of Sweden", "Swedish schoolbook (Svenskgeografi)", "Swedish",
+  "Katrineholm: Apec, ISBN 9163010208", "Geography", translator="Karim Hamsaeid Hassan", route="Direct",
+  notes="Labelled in the record as South Kurdish (Sorani).")
+L("L-006", 1993, "Tolstoy-u chirok bo mindalan", "Tolstoy: Stories for Children", "Leo Tolstoy", "Russian",
+  "Sweden: R. Ahmed, ISBN 9163021994", "Children's stories", translator="Riwas Ahmed")
+L("L-007", 1994, "Dan piyananek-i piyawana", "A story by Nawal El Saadawi (title not identified)", "Nawal El Saadawi", "Arabic",
+  "Skinnskatteberg: M. Qaradaghi, ISBN 9163024802", "Fiction")
+L("L-008", 1994, "", "Waiting for Godot", "Samuel Beckett", "French / English",
+  "Spanga: Kurdiska konstforeningen / Baran, ISBN 9197220744", "Play",
+  notes="Catalogued under its Swedish title, I vantan pa Godot, as a Kurdish-language book.")
+L("L-009", 1995, "Filipok", "Filipok", "Leo Tolstoy", "Russian", "Falkoping: Nawroz, ISBN 9197249165", "Children's story")
+L("L-010", 1995, "Ashayar-i kurdi Eran: khel-u tayafakani", "The Kurdish Tribes of Iran", "Sayyid Ali Mirniya", "Persian",
+  "place not stated: Haftanama-y Gulan", "History / ethnography", route="Direct", ev="MEDIUM")
+L("L-011", 1996, "Gogol", "Gogol", "Mohamed Youns", "not stated", "Stockholm: M. Youns", "Literary study",
+  translator="Abdullah Hamalau")
+L("L-012", 1999, "Sad sal tanyayi", "One Hundred Years of Solitude", "Gabriel Garcia Marquez", "Spanish",
+  "Stockholm: Kawa, ISBN 9163089157", "Novel",
+  notes="A 1999 diaspora edition - the earliest dated Sorani Garcia Marquez found so far.")
+L("L-013", 1999, "Chak-u chiya", "Mountains and Arms", "James Aldridge", "English", "Erbil: Govar-i Raman", "Novel")
+L("L-014", 1999, "Miyo jigargushakam", "Mio, My Son", "Astrid Lindgren", "Swedish",
+  "Stockholm: Kurdiska konstforeningen, ISBN 9197220787", "Children's novel")
+L("L-015", 2000, "Manga Sur gisikdadat", "Mamma Moo Cleans Up", "Jujja Wieslander", "Swedish",
+  "Spanga: Apec, ISBN 9189014669", "Children's book")
+L("L-016", 2000, "Afsana kurdiyakan", "Kurdish Tales, collected by M. B. Rudenko", "M. B. Rudenko (ed.)", "Russian",
+  "Stockholm, ISBN 9789163092176", "Folk tales",
+  notes="Kurdish tales coming back into Kurdish from a Russian collection.")
+L("L-017", 2000, "Gundu sharochka kurdiyakani Iraqi esta", "Kurdish villages and small towns of Iraq today", "Leszek Dziegiel", "Polish / English",
+  "Erbil: Bizav-i Roshinbirani Niwekhwaz", "Ethnography")
+L("L-018", 2000, "Pariya", "Pariah", "August Strindberg", "Swedish", "Malmo: Rosengard, ISBN 918948911X", "Play")
+# --- 2001-2005
+L("L-019", 2001, "Manga Sur dilane dakat", "Mamma Moo on a Swing", "Jujja Wieslander", "Swedish",
+  "Spanga: Apec, ISBN 9189014685", "Children's book")
+L("L-020", 2001, "Galawezh-i Kurdistan: Kalila-w Dimna ba-kurdi", "Kalila and Dimna in Kurdish", "Kalila wa Dimna", "Arabic / Persian",
+  "Erbil: Aras", "Fables")
+L("L-021", 2001, "Damamka sama-y marg-i sur", "The Masque of the Red Death: a collection of translated world stories", "various",
+  "various", "Erbil", "Short stories")
+L("L-022", 2001, "Biri rakhnayi hawcharkh", "Contemporary Critical Thought: translated essays", "various", "various",
+  "Erbil: Mukriyani", "Essays")
+L("L-023", 2001, "Gulbizherek la-sherakan-i Sohrab-i Sipehri", "Selected Poems of Sohrab Sepehri", "Sohrab Sepehri", "Persian",
+  "Tehran: Tavakkoli, ISBN 9789645821072", "Poetry", route="Direct", sub="Iranian Sorani")
+L("L-024", 2002, "Pekanin-u birchunawa", "Laughter and Forgetting: essays and interviews of Milan Kundera", "Milan Kundera", "French / Czech",
+  "Sulaimani: Sardam", "Essays")
+L("L-025", 2002, "Balamaka-y Bonadeya", "A Bonadea book (title not identified)", "Irmelin Sandman Lilius", "Swedish",
+  "Orebro: Sirwan Karvani, ISBN 919716187X", "Children's book")
+L("L-026", 2002, "Rakhna-y adabi-w qutabkhanakani", "Literary Criticism: An Introduction to Theory and Practice", "Charles E. Bressler", "English",
+  "Erbil: Aras", "Literary theory")
+L("L-027", 2002, "Balganamakani Ingliz la-bara-y kesha-y kurdi Turkyawa (1924-1938)", "British Documents on the Kurdish Question in Turkey, 1924-1938", "Bilal N. Simsir", "Turkish / English",
+  "Sulaimani: Ministry of Culture, Translation House", "Documents",
+  notes="An early title of the Ministry of Culture's Translation House (Khana-y Wergeran).")
+L("L-028", 2002, "Mamlakat-i tishkakan", "A story collection by Jalil al-Qaysi (title not identified)", "Jalil al-Qaysi", "Arabic",
+  "Sulaimani: Sardam", "Short stories", route="Direct")
+L("L-029", 2002, "Nusin-u pakhshan-u wargerawakani Goran", "Goran's Writings, Prose and Translations", "Abdulla Goran (as translator)", "various",
+  "Erbil: Aras", "Collected edition", translator="Abdulla Goran",
+  notes="A collected edition that gathers Goran's own translations.")
+L("L-030", 2003, "Alber Kamo: roman-i Namo", "Albert Camus: The Stranger, with The Misunderstanding and The Just Assassins", "Albert Camus", "French",
+  "Erbil: Aras", "Novel and plays", notes="The Stranger with a study, plus two plays.")
+L("L-031", 2003, "Sendrela", "Cinderella", "Charles Perrault", "French", "Erbil: Ministry of Culture", "Children's book")
+L("L-032", 2003, "Pippi Langstrump", "Pippi Longstocking (2003 edition)", "Astrid Lindgren", "Swedish",
+  "Spanga: Apec, ISBN 9189675169", "Children's book", notes="Labelled South Kurdish in the record.")
+L("L-033", 2003, "Wasta Mulla firokayak dirust dakat", "Mulle Meck Builds an Aeroplane", "George Johansson", "Swedish",
+  "Spanga: Apec, ISBN 9189675134", "Children's book")
+L("L-034", 2003, "Giyanlabaran chon dabinin", "How Animals See", "Vitus B. Droscher", "German",
+  "Erbil: Ministry of Culture", "Popular science")
+L("L-035", 2003, "Mondo-w chirokakani tir", "Mondo and Other Stories", "J. M. G. Le Clezio", "French", "Sulaimani: Sardam", "Short stories")
+L("L-036", 2004, "Gul-i Jakaranda", "The Jacaranda Flower: Norwegian short stories", "various", "Norwegian", "Sulaimani: Sardam", "Short stories")
+L("L-037", 2004, "Chirokakani Samad-i Bihrangi", "The Stories of Samad Behrangi", "Samad Behrangi", "Persian",
+  "Sulaimani: Soran bookshop", "Children's stories", route="Direct")
+L("L-038", 2004, "Kaseti taki Iraqi", "The Personality of the Iraqi Individual", "Ali al-Wardi", "Arabic", "Erbil: Kitebkhana-y Zanko",
+  "Sociology", route="Direct")
+L("L-039", 2004, "Balakani frishta", "Angels' Wings: a selection of foreign poetry", "various", "various", "Sulaimani: Sardam", "Poetry")
+L("L-040", 2004, "Mirov la-newan riwalat-u jawharda", "To Have or to Be?", "Erich Fromm", "German / English",
+  "Sulaimani: Kitebkhana-y Soran", "Psychology")
+L("L-041", 2004, "Basarhati daykek", "The Story of a Mother", "Hans Christian Andersen", "Danish", "Erbil: Ministry of Culture", "Children's story")
+L("L-042", 2004, "Shikirdinawa-y daruni", "Psychoanalysis (from Literary Theory)", "Terry Eagleton", "English", "Sulaimani: Sardam", "Literary theory")
+L("L-043", 2004, "Mal-i runakan", "The House of Lights: new Persian short stories", "various", "Persian", "Erbil: Aras", "Short stories", route="Direct")
+L("L-044", 2004, "Akhlaqi rozhnamanusi", "The Messenger's Motives: Ethical Problems of the News Media", "John L. Hulteng", "English",
+  "Sulaimani", "Journalism")
+L("L-045", 2005, "Falsafay kochari", "Nomadic Philosophy: currents in French thought", "Esbern Krause-Jensen", "Danish",
+  "Stockholm, ISBN 9789197741934", "Philosophy")
+L("L-046", 2005, "Mindali akhirzaman", "A book by Aziz Nesin (title not identified)", "Aziz Nesin", "Turkish", "Erbil: Mukriyani", "Fiction")
+L("L-047", 2005, "Du bewazhanaka", "A book by Aziz Nesin (title not identified)", "Aziz Nesin", "Turkish", "Erbil: Soran", "Fiction")
+L("L-048", 2005, "Mishk-u pishila: se chiroki Izop", "The Mouse and the Cat: three fables of Aesop", "Aesop", "Greek", "Sulaimani: Sardam", "Fables")
+L("L-049", 2005, "Giftugoyak lagal Haydigar da", "A Conversation with Heidegger", "Martin Heidegger", "German", "Sulaimani: Sardam", "Philosophy")
+L("L-050", 2005, "Rawchi", "A novel by Yasar Kemal (title not identified)", "Yasar Kemal", "Turkish",
+  "Sulaimani: Ministry of Culture, Translation House", "Fiction")
+L("L-051", 2005, "Dastnuseki kon", "An Old Manuscript: foreign short stories", "various", "various", "Sulaimani: Sardam", "Short stories")
+L("L-052", 2005, "Tomari shetek", "Diary of a Madman", "Nikolai Gogol", "Russian", "Sulaimani: Ministry of Culture, Translation House", "Short story")
+L("L-053", 2005, "Regawban", "A book by Nikolai Haitov (title not identified)", "Nikolai Haitov", "Bulgarian", "Erbil: Mukriyani", "Fiction")
+# --- 2006-2010
+L("L-054", 2006, "Zhan", "La Douleur", "Marguerite Duras", "French", "Erbil: Mukriyani", "Novel")
+L("L-055", 2006, "Gishti amaya", "That's All (C'est tout)", "Marguerite Duras", "French", "Aras / Hanar, ISBN 9789197741965", "Prose")
+L("L-056", 2006, "Taplî awir", "A collection of foreign short stories", "various", "various", "Erbil: Aras", "Short stories",
+  translator="Fakhradin Amedyan (named on the record)")
+L("L-057", 2006, "Raparini Kurdan sali 1925", "The Kurdish Uprising of 1925", "M. A. Gasratyan", "Russian",
+  "Lund: Kurdiska demokratiska foreningen, ISBN 9197343773", "History")
+L("L-058", 2006, "Bargirikirdin la-mafakani zhin", "A Vindication of the Rights of Woman", "Mary Wollstonecraft", "English", "Sulaimani: Sardam", "Political philosophy")
+L("L-059", 2006, "Diwan leser mir Emgiyun", "Diwan over the Prince of Emgion", "Gunnar Ekelof", "Swedish",
+  "Stockholm: Ruin, ISBN 9185191183", "Poetry")
+L("L-060", 2006, "Hawre nigarkeshakam", "My Friend the Painter", "Lygia Bojunga", "Portuguese", "Skarholmen: Rahand, ISBN 9163172097", "Children's novel")
+L("L-061", 2006, "Karma", "Karma", "Sergey N. Lazarev", "Russian", "Lund: Kurdiska demokratiska foreningen, ISBN 9197343765", "Popular psychology")
+L("L-062", 2006, "Wanawsha-y shazhin", "Contemporary Persian short stories", "various", "Persian", "Erbil: Aras", "Short stories", route="Direct")
+L("L-063", 2006, "Dwa waswasay Kirist", "The Last Temptation of Christ", "Nikos Kazantzakis", "Greek", "Erbil: Mukriyani", "Novel",
+  relay="relay almost certain, language not stated", route="Indirect - intermediary probable")
+L("L-064", 2006, "Chirokakan-i Don", "Tales of the Don", "Mikhail Sholokhov", "Russian", "Sulaimani: Ministry of Culture", "Short stories")
+L("L-065", 2007, "Mosiqa-y bedang", "A play by Lars Noren (title not identified)", "Lars Noren", "Swedish", "Erbil: Aras", "Play")
+L("L-066", 2008, "Kiltur-i kurdi la-danrawi italiyakanda", "Kurdish Culture in Italian Writings, 13th-19th centuries", "Mirella Galletti", "Italian",
+  "Erbil: Mukriyani", "History")
+L("L-067", 2008, "Roman chiya?", "What Is the Novel?", "M. H. Abrams", "English", "Erbil: Mukriyani", "Literary theory")
+L("L-068", 2008, "Afsana-y aspi ashiq", "The Tale of the Horse in Love: from Turkish folk tales", "Turkish folk tales", "Turkish", "Erbil: Mukriyani", "Folk tales")
+L("L-069", 2008, "Masako u Diyana", "Princess Masako", "Ben Hills", "English", "Erbil: Aras", "Biography")
+L("L-070", 2009, "Dastani piyanojani zarya", "Novecento (The Legend of the Pianist on the Ocean)", "Alessandro Baricco", "Italian", "Spanga: Apec", "Monologue")
+L("L-071", 2009, "Danpedanekani haci Pawlo", "Paulo Coelho: Confessions of a Pilgrim", "Juan Arias", "Spanish", "Erbil: Awer", "Interview")
+L("L-072", 2009, "Min casus nim, min rojnamenusim", "Camelia: Save Yourself by Telling the Truth", "Camelia Entekhabifard", "English",
+  "Sulaimani: Translation House", "Memoir")
+L("L-073", 2009, "Biradere ciwaneke", "A book by Michael Darmon (title not identified)", "Michael Darmon", "French", "Erbil: Aras", "Non-fiction")
+L("L-074", 2010, "Renimayi khabati nafarmani madani", "Path of Resistance: The Practice of Civil Disobedience", "Per Herngren", "Swedish",
+  "Spanga: Apec, ISBN 9789186139438", "Political handbook")
+L("L-075", 2010, "", "The Diwan Trilogy", "Gunnar Ekelof", "Swedish", "Erbil: Aras", "Poetry",
+  notes="The full trilogy, four years after the first volume appeared in Stockholm.")
+L("L-076", 2010, "Hemu stek leser piyaw", "A book on men by Allan Pease (title not identified)", "Allan Pease", "English",
+  "Kurdiska demokratiska foreningen / Translation House, ISBN 9789197893107", "Popular psychology")
+L("L-077", 2010, "Gestek berew Ewrupay nwe", "A book by Francois Hutter (title not identified)", "Francois Hutter", "French", "Erbil: Aras", "Non-fiction")
+# --- 2011-2020
+L("L-078", 2011, "Segekan le Riga", "The Dogs of Riga", "Henning Mankell", "Swedish", "Erbil: Awer", "Crime novel")
+L("L-079", 2011, "La sar sharafi Fadima", "In Honor of Fadime: Murder and Shame", "Unni Wikan", "Norwegian",
+  "Skarholmen: Ahmad Eskandari, ISBN 9789163392887", "Anthropology")
+L("L-080", 2011, "Derbazbun", "Escape", "Carolyn Jessop", "English", "Erbil: Aras", "Memoir")
+L("L-081", 2012, "Nusini sanaryo bo film", "Writing for Film", "Kjell Sundstedt", "Swedish", "Goteborg: Bokarthus, ISBN 9789185995240", "Handbook")
+L("L-082", 2015, "Entolojiyay shi'ri swedi, bergi yekem", "Anthology of Swedish Poetry, vol. 1", "Swedish poets", "Swedish",
+  "Erbil (?): Mali Wefayi", "Poetry", translator="Rizgar Shekhani", route="Direct")
+L("L-083", 2015, "Bizutnewey jinan: feminizm", "Feminism", "Andree Michel", "French", "Sulaimani: Govari Koch", "Social science")
+L("L-084", 2015, "Nexoshiy merg", "The Malady of Death", "Marguerite Duras", "French", "Sulaimani: Ghazalnus", "Novella")
+L("L-085", 2015, "Hafiz-i Herish", "The Ghazals of Hafez in Kurdish", "Hafez", "Persian", "Kista: Kitab-i Arzan, ISBN 9789188005113", "Poetry", route="Direct")
+L("L-086", 2015, "Hewt xani wergeran", "Seven Lectures on Translation", "Kourosh Safavi", "Persian", "Sanandaj: Kani Kitab, ISBN 9786009477302",
+  "Translation studies", route="Direct", sub="Iranian Sorani",
+  notes="A Persian textbook of translation theory in Sorani - relevant to the history of translation studies in Kurdish.")
+L("L-087", 2016, "Name bo Milina", "Letters to Milena", "Franz Kafka", "German", "Sulaimani: Ghazalnus", "Letters",
+  translator="Rauf Bigerd", notes="The translator is named in the title statement.")
+L("L-088", 2016, "Bafir", "Snow", "Orhan Pamuk", "Turkish", "Erbil: Endeshe", "Novel")
+L("L-089", 2016, "Mergi min rojek", "My Death, One Day: poems", "Forugh Farrokhzad", "Persian", "Sulaimani: Ghazalnus", "Poetry", route="Direct")
+L("L-090", 2016, "Pasayetiy mad", "The Median Kingdom", "Igrar Aliyev", "Russian / Azerbaijani", "Sulaimani", "History",
+  notes="The record carries a deposit number from the General Directorate of Public Libraries.")
+L("L-091", 2017, "Piyawi naw hewrekan", "The Man in the Clouds", "Koos Meinderts", "Dutch", "Erbil: Ghazalnus", "Children's book")
+L("L-092", 2017, "Pinokyo", "Pinocchio", "Carlo Collodi", "Italian", "Sanandaj: Amyar, ISBN 9786008147190", "Children's novel", sub="Iranian Sorani")
+L("L-093", 2018, "99 muruy pershublaw", "99 Scattered Beads", "Helim Yusiv", "Kurmanji", "Sulaimani: Endeshe", "Novel",
+  route="Not interlingual", notes="Intra-Kurdish: a Kurmanji novel brought into Sorani.")
+L("L-094", 2018, "Ferdinand", "The Story of Ferdinand", "Munro Leaf", "English", "Karaj: Mang, ISBN 9786008912354", "Children's book", sub="Iranian Sorani")
+L("L-095", 2019, "Hic dostek cige le ciyakan", "No Friend but the Mountains", "Behrouz Boochani", "Persian",
+  "Kista: Kitab-i Arzan, ISBN 9789198561852", "Memoir",
+  notes="A Kurdish author who wrote in Persian, here in Sorani.")
+L("L-096", 2019, "Ciwar hawre", "The Four Friends (a Grimm tale)", "Brothers Grimm", "German", "Baneh: Mang, ISBN 9786008912187", "Children's book", sub="Iranian Sorani")
+# --- 2021-2023
+L("L-097", 2021, "Shewish be chirche guti Anabel Li", "And the Night Whispered Annabel Lee", "Bruno K. Oijer", "Swedish",
+  "Goteborg: Xaney kitebi Jwan, ISBN 9789198668506", "Poetry")
+L("L-098", 2021, "Hezardalani cindokan", "Labyrinth of the Jinn", "Hesene Mete", "Kurmanji", "Saqqez: Xani, ISBN 9786226274739", "Novel",
+  route="Not interlingual", sub="Iranian Sorani", notes="Intra-Kurdish: a Kurmanji novel brought into Sorani.")
+L("L-099", 2021, "Mirishke resheke", "The Black Hen", "Antony Pogorelsky", "Russian", "Sulaimani, ISBN 9789198300383", "Children's story")
+L("L-100", 2021, "Dari bireweri", "The Memory Tree", "Britta Teckentrup", "English / German", "Sanandaj: Madyar, ISBN 9786226525985", "Children's book", sub="Iranian Sorani")
+L("L-101", 2022, "Zerdexeney ebedi", "The Eternal Smile", "Par Lagerkvist", "Swedish", "Stockholm: Kepir, ISBN 9789198708837", "Novella")
+L("L-102", 2023, "Lafawe behariyekan", "Torrents of Spring", "Ivan Turgenev", "Russian", "Alingsas: 49 Books, ISBN 9789189734746", "Novel")
+L("L-103", 2023, "Xwawendekan tinun", "The Gods Are Athirst", "Anatole France", "French", "Sulaimani: Sardam, ISBN 9789922689845", "Novel")
+L("L-104", 2023, "Xoshewistiy piroz u napak le jiyani Frida Kaloda", "Sacred and Profane Love in the Life of Frida Kahlo", "Claudia Schaefer", "English",
+  "Sulaimani: Sardam, ISBN 9789922714103", "Biography")
+L("L-105", 2023, "Chepkek chiroki ciwan", "A Bunch of Lovely Stories", "Vladimir Suteev", "Russian", "Alingsas, ISBN 9789189734579", "Children's stories")
+L("L-106", 2023, "Wilateki taze le ber pencerekemda", "A New Land Outside My Window", "Theodor Kallifatides", "Swedish",
+  "Stockholm: Kepir, ISBN 9789198708820", "Essay")
+L("L-107", 2023, "Ew wilatey ke niye", "The Land That Is Not", "Edith Sodergran", "Swedish", "Stockholm: Kepir, ISBN 9789198708806", "Poetry")
+
+# --- out of Sorani, also from Libris
+R("L-O01", "out", 1986, "1986", "firm", "Tarar och konst: dikter (Tears and Art: poems)", NOTR, "Swedish",
+  src="Abdulla Goran, poems", sub="Sulaimani", script="Latin", form="Book, Spanga: Azad, ISBN 9178105854", typ="Poetry",
+  ev="STRONG", best=LIBRIS, basis="catalogue record",
+  notes="A Goran selection in Swedish, three years before Sherko Bekas's Sma speglar (1989) - so the earliest Sorani poetry book in Swedish found so far.", **LL)
+R("L-O02", "out", 1985, "1985", "firm", "Amsal va hikam-i kurdi (Kurdish Proverbs and Sayings)", "Qader Fattahi Qazi", "Persian",
+  src="Kurdish proverbs", sub="Mukri", script="Persian", form="Book, Tabriz: University of Tabriz", typ="Proverbs",
+  ev="STRONG", best=LIBRIS, basis="catalogue record", route="Direct",
+  notes="By the compiler of the Tabriz ballad editions of 1966-1976.", **LL)
+
+# --- leads from Sorani-language press reports
+R("S-A02", "into", 2016, "2016-2019", "approximate", "Jan Dost's novels in Sorani, translated by Sebah Ismail (five by 2019)",
+  "Sebah Ismail", "Arabic", src="Jan Dost, novels", route=UNK,
+  routewhy="The report describes Sebah Ismail as a translator from Arabic, and Jan Dost writes in Arabic as well as Kurmanji; which text each translation follows is not stated.",
+  form="Book: five titles by 2019, Sulaimani presses", typ="AGGREGATE: one author, one translator",
+  best="Rudaw (Sorani), 24 May 2019", link="https://rudaw.net/sorani/opinion/culture_and_literature/24052019", linktext="Rudaw, 24 May 2019",
+  notes="In May 2019 he was at work on The Petersburg Manuscript, his fifth; six of Jan Dost's ten novels were then in Sorani.")
+R("S-A03", "into", 1988, "1988 onward", "firm", "Rizgar Shekhani's translations of Swedish literature", "Rizgar Shekhani", "Swedish",
+  src="Swedish literature", route="Direct", sub="Hewleri", form="Book: many titles over thirty years",
+  typ="AGGREGATE: one translator's output", best="Rudaw English, 27 June 2018",
+  link="https://www.rudaw.net/english/culture/270620181-amp", linktext="Rudaw, 27 June 2018",
+  notes="He began in 1988 and received a Swedish Academy award in 2018 for thirty years of translating Swedish literature into Kurdish.")
+R("S-O25", "out", UNDATED, "undated", "weak", "Niha Kecek Nistimana Min e (Now a Girl Is My Homeland), Kurmanji version", "Mesud Zilan",
+  "Kurmanji", src="Sherko Bekas", route="Not interlingual", sub="Sulaimani", script="Latin", form="Book, Sulaimani",
+  typ="Poetry", best="Bianet (Kurdish)", notes="Intra-Kurdish: Sorani into Kurmanji. The report gives no year.")
+
 (HERE / "research.json").write_text(json.dumps(ROWS, ensure_ascii=False, indent=1))
 dated = sum(r["year"] != UNDATED for r in ROWS)
 print(len(ROWS), "research rows;", dated, "dated,", len(ROWS) - dated, "undated;",
