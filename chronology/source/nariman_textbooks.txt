@@ -1,0 +1,202 @@
+# Nariman's school-textbook section (nos 2448 on): entries that carry a translator credit.
+# no|year|Kurdish title|English title|translators|place, press, pages|flag
+# flag: sheet = years 1927-1930, already covered by the compiler's own sheet rows; dup:<id> = same book as another row
+2456|1927|قرائت بۆ پۆلی دووەمی سەرەتایی|Reading, 2nd primary class|Sayid Nuri Barzinji and Sayid Fattah Barzinji|Baghdad: Furat press, 59 pp.|sheet
+2457|1951|خوێندنەوەی کوردی بۆ پۆلی دووەمی سەرەتایی|Kurdish Reader, 2nd primary class|Rashid Najib|Baghdad, 138 pp.|
+2458|1962|خوێندنەوەی کوردی بۆ پۆلی دووەمی سەرەتایی|Kurdish Reader, 2nd primary class|Ghafur Mala Ali, Rashid Mala Ali and Bahjat Saeed Kaban|Baghdad, 94 pp.; 24 printings|
+2459|1952|حساب و پێوان بۆ پۆلی دووەمی سەرەتایی|Arithmetic and Measurement, 2nd primary class|Ramzi Qazzaz|Baghdad, 112 pp.|
+2460|1972|ماتماتیکی نوێ بۆ پۆلی دووەمی سەرەتایی|New Mathematics, 2nd primary class|Burhan Naqshbandi, Jamil Bahaaddin, Abdulrazzaq Bimar and Aziz Rahim|Baghdad: al-Sharq al-Awsat press, 151 pp.|
+2461|1978|بیرکاری بۆ پۆلی دووەمی سەرەتایی|Mathematics, 2nd primary class|Ahmad Najmaddin, Kamil Rashid Fattah and Nuri Ali Amin|Baghdad, 144 pp.|
+2462|1976|ژیان ناسی (ژیانداری)|Life Science|a committee (not named)|144 pp.|
+2463|1928|قرائت بۆ پۆلی سێیەمی سەرەتایی|Reading, 3rd primary class|Nuri Barzinji and Fattah Barzinji|Baghdad: Furat press, 90 pp.|sheet
+2464|1950|خوێندنەوەی کوردی بۆ پۆلی سێیەمی سەرەتایی|Kurdish Reader, 3rd primary class|Abdulkhaliq Qutb|Baghdad: Dar al-Qudsi press, 205 pp.|
+2465|1961|خوێندنەوەی کوردی بۆ پۆلی سێیەمی سەرەتایی|Kurdish Reader, 3rd primary class|Abdulkarim Qadir, Tahir Ahmad Hawezi and Maruf Abdullah|Baghdad, 90 pp.|
+2466|1972|خوێندنەوەی کوردی بۆ پۆلی سێیەمی سەرەتایی|Kurdish Reader, 3rd primary class|Abu Zayd Mustafa Sindi, Kamil Basir, Nasrin Fakhri, Shukur Mustafa and Said Nakam|Baghdad: Irshad press, 131 pp.; 12 printings|
+2467|1951|حساب و پێوان بۆ پۆلی سێیەم|Arithmetic and Measurement, 3rd primary class|Rashid Najib|Baghdad, 142 pp.; 18 printings|
+2468|9999|ماتماتیکی نوێ بۆ پۆلی سێیەم|New Mathematics, 3rd primary class|Jamal Abdul, Jamal Ibrahim and Abdullah Media|Baghdad: Sa'dun press, 192 pp.|
+2469|1978|بیرکاری بۆ پۆلی سێیەم|Mathematics, 3rd primary class|Muhammad Piroz Rustam, Iqbal Mirza Ahmad, Afrasiab Rashid Karim and Ali Ahmad Amin|Baghdad: al-Mu'assasa al-Iraqiya press, 136 pp.|
+2471|1928|دروس التاریخ|Lessons in History|Nuri Barzinji and Fattah Barzinji|Baghdad: Furat press, 113 pp.|sheet
+2472|1930|دروس التاریخ بۆ پۆلی سێیەم|Lessons in History, 3rd primary class|Nuri Barzinji, Fattah Barzinji and Saeed Sidqi|Baghdad: Najah press, 88 pp.|sheet
+2473|1942|مێژوو بۆ پۆلی سێیەم|History, 3rd primary class|A. B. Hawri, Jalal Muhammad and A. W. Nuri|Sulaimani: Zhin press, 48 pp.|
+2474|1954|مێژوو بۆ پۆلی سێیەم|History, 3rd primary class|Salih Saeed|Baghdad, 100 pp.|
+2475|1938|سەرەتای جغرافیا بۆ پۆلی سێیەم|Elementary Geography, 3rd primary class|A. W. Nuri|Baghdad: Suryan press, 68 pp.|
+2476|1928|خوێندنەوەی کوردی بۆ پۆلی چوارەمی سەرەتایی|Kurdish Reader, 4th primary class|Sayid Nuri Barzinji and Sayid Fattah Barzinji|Baghdad: Furat press, 78 pp.|sheet
+2477|1952|خوێندنەوەی کوردی بۆ پۆلی چوارەم|Kurdish Reader, 4th primary class|Naji Abbas|Baghdad, 224 pp.|
+2478|1961|خوێندنەوەی کوردی|Kurdish Reader, 4th primary class|Muhammad Salih Aziz, Muhammad Tofiq Aziz and Yunis Tofiq|Baghdad, 130 pp.|
+2479|1971|خوێندنەوەی کوردی بۆ پۆلی چوارەم|Kurdish Reader, 4th primary class|Jamal Baban, Abdulqadir Qazzaz and Muhyaddin Barzinji|Baghdad, 136 pp.|
+2480|1978|خوێندنەوەی بەسود بۆ پۆلی چوارەم|Useful Reading, 4th primary class|Abdullah Shali and Mustafa Nariman|Baghdad, 208 pp.|
+2481|1928|حساب بۆ پۆلی چوارەم|Arithmetic, 4th primary class|Nuri Barzinji and Fattah Barzinji|Baghdad: Najah press, 187 pp.|sheet
+2482|1929|هەندەسە بۆ پۆلی چوارەم|Geometry, 4th primary class|Ahmad Bahjat|Baghdad, 41 pp.|sheet
+2483|1952|حساب و پێوان بۆ پۆلی چوارەم|Arithmetic and Measurement, 4th primary class|Aziz Muhammad Qadir|Baghdad, 152 pp.|
+2484|1974|ماتماتیکی نوێ|New Mathematics, 4th primary class|Ali Ihsan Hakim, Mustafa Nariman and Nuri Ali Amin|Baghdad, 247 pp.|
+2485|1978|بیرکاری بۆ پۆلی چوارەم|Mathematics, 4th primary class|Muhammad Piroz Rustam, Ali Ahmad Amin, Iqbal Mirza Ahmad and Afrasiab Rashid Karim|Baghdad: al-Liwa' press, 176 pp.|
+2486|1954|ئایین و ڕەوشت و جوان کردنی بۆ پۆلی چوارەم|Religion and Morals, 4th primary class|Sheikh Muhammadi Khal|72 pp.|
+2487|1948|مێژووی وڵات و میللەتەکەت بۆ پۆلی چوارەم|History of Your Country and Nation, 4th primary class|Rashid Najib|Baghdad, 190 pp.|
+2488|1929|جوغرافیا بۆ پۆلی چوارەم|Geography, 4th primary class|Rafiq Hilmi|Baghdad: Furat press, 143 pp.|sheet
+2489|1954|جوغرافیای ئیبتدائی تازە|New Elementary Geography|Abdulrahman Nurjan|Baghdad: al-Liwa' press, 171 pp.|
+2490|1952|فرمانی نیشتمانی و ڕەوشتی|National and Moral Duties|Abdulqadir Qazzaz|Baghdad: As'ad press, 144 pp.|
+2491|1970|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی چوارەم|National and Social Education, 4th primary class|Aziz Ismail, Shukur Mustafa and Nuri Ali Amin|Baghdad, 196 pp.|
+2492|1969|پەروەردەی نیشتمانی و کۆمەڵایەتی|National and Social Education|Jamal Ghafur, Ghafur Mala Ali, Mustafa Salih Karim and Karim Zand|Baghdad, 160 pp.|
+2493|1984|پەروەردەی نیشتمانی بۆ پۆلی چوارەم|National Education, 4th primary class|Abdulkarim Muhammad Ahmad, Sidiq Sheikh Mahmud, Mahmud Haji Rahim and Faysal Mustafa Haji|Erbil: Ministry of Education press no. 2, 114 pp.|
+2494|1928|دروسی ئەشیا بۆ پۆلی چوارەم|Object Lessons, 4th primary class|Abdullah Aziz|Baghdad: Najah press, 104 pp.|sheet
+2495|1929|دروسی ئەشیا بۆ پۆلی چوارەم|Object Lessons, 4th primary class|A. W. Nuri|Baghdad: Najah press, 111 pp.|sheet
+2496|1938|کتێبی ئەشیا و مبادی طبیعیات|Object Lessons and the Elements of Natural Science|Rashid Najib|Baghdad: al-Fatat press, 198 pp.|
+2497|1948|دەرسی ئەشیا و مەبادی تەبیعەت|Object Lessons and the Elements of Nature|Abdulrahman Nurjan and Sheikh Hasan Ni'matullah|Baghdad, 153 pp.|
+2498|1951|تەندروستی بۆ مناڵان|Health for Children|Abdulwahid Nuri|Baghdad: Salman al-A'zami press, 39 pp.|
+2499|1959|سەرەتای زانینەکان و تەندروستی|Elements of Science and Health|Mahmud Ahmad and Adil Mustafa|Baghdad: al-Tamaddun press, 190 pp.|
+2500|1971|زانیاری و پەروەردەی تەندروستی|Science and Health Education|Mustafa Salih Karim, Muhammad Rashid Mahmud, Sidiq Sheikh Mahmud and Osman Ali Sheikh|Baghdad, 158 pp.|
+2501|1973|سەرەتای پەروەردەی کشتوکاڵ بۆ پۆلی چوارەمی سەرەتایی|Elements of Agricultural Education, 4th primary class|Jalal Shafiq, Abdulkarim Mahmud Shekhani and Kamal Ali Bapir|Baghdad, 120 pp.; 12 printings|
+2502|1946|ئایین و ڕوناک کردنەوەی بیر و هۆش بۆ پۆلی پێنجەمی سەرەتایی|Religion and the Enlightening of the Mind, 5th primary class|Fayiq Bekas|Baghdad, 95 pp.|
+2503|1971|خوێندنەوەی کوردی بۆ پۆلی پێنجەم|Kurdish Reader, 5th primary class|Abdullah Shali, Shukur Mustafa, Nuri Ali Amin, Abdulrahman Hejar, Abdulrazzaq Bimar and Abdulaziz Muhammad Shwan|Baghdad, 200 pp.|
+2504|1976|خوێندنەوەی بەسود بۆ پۆلی پێنجەم|Useful Reading, 5th primary class|Abdulrazzaq Bimar and Ahmad Salman Taqana|168 pp.|
+2505|1952|حساب و قیاسات|Arithmetic and Measures|Fuad Rashid|Baghdad: Dijla press, 299 pp.|
+2506|1959|ژمێرە و پێوان|Arithmetic and Measurement|Aziz Muhammad Qadir, Sherwan Ali Amin and Jamil Bahaaddin|Baghdad: Dar al-Tadamun press, 159 pp.|
+2507|1974|ریاضیاتی نوێ|New Mathematics, 5th primary class|Ahmad Najmaddin, Mustafa Ahmad Nariman and Nuri Ali Amin|Baghdad, 344 pp.|
+2508|1978|بیرکاری بۆ پۆلی پێنجەم|Mathematics, 5th primary class|Awrahman Husen Latif, Muhammad Amin Hasan and Muhammad Salih Saeed|Baghdad, 338 pp.|
+2509|1928|تاریخ بۆ صنفی پێنجەمی ئبتدائی|History, 5th primary class|Muhammad Zaki Amin|Baghdad: Furat press, 240 pp.|sheet
+2510|1948|مێژووی وڵات و میللەتەکەت لە دەوری زێڕیندا|History of Your Country and Nation in the Golden Age|Rashid Najib|Baghdad: Dijla press, 187 pp.|
+2511|9999|وانەی مێژوو|History Lessons|Shafiq Sabir, Giw Mukriyani and Omar Mustafa|Baghdad: Najah press, 161 pp.|
+2512|1971|سەرەتایەکی مێژووی عەرەب و ئیسلام|An Introduction to the History of the Arabs and Islam|Kamal Mazhar, Abdulrazzaq Bimar and Ahmad Abdulqadir|Baghdad, 174 pp.|
+2513|1984|مێژووی عەرەبی ئیسلامی|Arab Islamic History|Omar Sheikhullah, Ata Rashid, Nuri Abdullah and Tahir Mahmud Nadir|Baghdad: Dar Afaq Arabiya press, 100 pp.|
+2514|1949|جوغرافیای ئیبتدائی تازە بۆ پۆلی پێنجەم|New Elementary Geography, 5th primary class|Musa Samad|Baghdad, 92 pp.|
+2515|1961|جوغرافیەی عیراق|Geography of Iraq|Fazil Muhammad Irfan and Karim Muhammad Zandi|Baghdad, 94 pp.|
+2516|1972|جوغرافیای عیراق|Geography of Iraq|Abdullah Ismail Muhammad, Ali Abdullah Ali, Rafiq Tofiq Chalak and Muhammad Mala Qadir Ahmad|Baghdad, 156 pp.|
+2517|1983|جوغرافیای نیشتمانی عەرەب|Geography of the Arab Homeland|Anwar Fakhri, Abdulrahman Hama Sur and Nasraddin Muhyaddin|Baghdad: Dar al-Hurriya press, 96 pp.|
+2518|1929|دروسی ئەشیا بۆ پۆلی پێنجەم|Object Lessons, 5th primary class|Abdullah Aziz|Baghdad: Dar al-Salam press, 240 pp.|sheet
+2519|1950|ئەشیا و سەرەتای سروشت|Object Lessons and the Elements of Nature|Muhammad Ali Pizhdari|Baghdad: Najah press, 134 pp.|
+2520|1956|کتێبی صحە بۆ مناڵان|Health Book for Children|Abdulqadir Qazzaz|Baghdad: Najah press, 100 pp.|
+2521|1961|بنچینەی زانین و پەروەردەی تەندروستی|Foundations of Science and Health Education|Ahmad Ibrahim, Rashid Mala Ali and Shawkat Abdulrahman|Baghdad, 220 pp.|
+2522|1972|زانیاری و پەروەردەی تەندروستی|Science and Health Education|Shakir Fattah, Ahmad Hardi, Muhammad Salih Saeed and Aziz Ismail Shwan|Baghdad, 176 pp.; 14 printings|
+2523|1960|پەروەردەی نیشتمانی بۆ پۆلی پێنجەمی سەرەتایی|National Education, 5th primary class|Jamal Baban, Najmaddin Muhammad Mustafa and Shawkat Ghafur Baban|Baghdad: Irshad press, 126 pp.|
+2524|1963|پەروەردەی نیشتمانی و کۆمەڵایەتی|National and Social Education|Kawis Qaftan, Ramzi Qazzaz and Abdulkarim Saeed Dawlat|Baghdad, 104 pp.|
+2525|1971|پەروەردەی نیشتمانی و کۆمەڵایەتی|National and Social Education|Majid Ahmad Haddad, Karim Mustafa Sharaza, Masud Abdulqadir and Abdulkarim Saeed Dawlat|Baghdad: Government press, 175 pp.|
+2526|1984|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی پێنجەم|National and Social Education, 5th primary class|Hama Ali Husen, Osman Abubakr and Omar Mustafa Karim|Erbil: Ministry of Education press no. 2, 122 pp.|
+2528|1973|سەرەتای پەروەردەی کشتوکاڵ بۆ پۆلی پێنجەم|Elements of Agricultural Education, 5th primary class|Farhad Ahmad, Salah Rafiq, Kamal Ali Bapir and Abdulkarim Mahmud|Baghdad, 127 pp.|
+2529|1955|پەروەردەی ئاینی بۆ پۆلی شەشەمی سەرەتایی|Religious Education, 6th primary class|Abdullah Mustafa Naqshbandi|Baghdad: Najah press, 128 pp.; more than 20 printings|
+2530|1961|خوێندنەوەی کوردی بۆ پۆلی شەشەمی سەرەتایی|Kurdish Reader, 6th primary class|Abdullah Goran, Omar Karim Aziz, Rashid Muhammad Koyi and Abbas Ahmad|Dar al-Tadamun press, 226 pp.|
+2531|1972|خوێندنەوەی کوردی|Kurdish Reader, 6th primary class|Abdullah Shali, Abdulrahman Muhammad Hejar, Nuri Ali Amin, Shukur Mustafa, Abdulrazzaq Bimar and Aziz Shwan|256 pp.|
+2532|1978|خوێندنەوەی کوردی|Kurdish Reader, 6th primary class|Nuri Ali Amin and Muhammadi Mala Karim|Baghdad, 256 pp.|
+2534|1953|حساب و پێوان بۆ پۆلی شەشەمی سەرەتایی|Arithmetic and Measurement, 6th primary class|Rashid Najib|Baghdad: al-Zahra' press, 289 pp.|
+2535|1976|ریاضیات نوێ|New Mathematics, 6th primary class|Ali Ihsan Sabir Hakim, Ahmad Najmaddin Barzinji, Mustafa Nariman and Nuri Ali Amin|Baghdad: Furat press, 270 pp.|
+2536|1979|بیرکاری|Mathematics, 6th primary class|Abdulkarim Muhammad Barawi, Mahdi Ghafur Sharif and Abdulwahid Sabir Muhammad|Baghdad, 206 pp.|
+2538|1948|مێژووی ئیستای وڵات و نەتەوەکەت بۆ پۆلی شەشەمی سەرەتایی|The Present History of Your Country and Nation, 6th primary class|Rashid Najib|198 pp.|
+2539|1960|مێژووی نوێ|Modern History|Salih Qaftan and Abubakr Hawri|Baghdad: Dar al-Tadamun press, 208 pp.|
+2540|1971|مێژووی نوێ بۆ پۆلی شەشەم|Modern History, 6th primary class|Ahmad Ghafur, Mustafa Nariman and Abu Zayd Mustafa Sindi|Baghdad, 216 pp.|
+2541|1984|مێژووی نوێی نیشتمانی عەرەب|Modern History of the Arab Homeland|Muhammad Rashid Mahmud Saeed, Kamal Darwish and Rauf Muhammad Ahmad|Baghdad: Dar Afaq Arabiya press, 88 pp.|
+2542|1938|سەرەتای جوغرافیا بۆ پۆلی شەشەم|Elementary Geography, 6th primary class|A. W. Nuri|Baghdad: Suryan press, 56 pp.|dup:B-015
+2543|1953|جوغرافیای ئیبتدائی نوێ|New Elementary Geography|Mustafa Ni'matullah|Baghdad, 296 pp.|
+2544|1960|جوغرافیای کوردی|Geography in Kurdish|Sadiq Bahaaddin, Musa Samad, Amjad Nuraddin and Ramzi Qazzaz|Baghdad, 216 pp.|
+2545|1972|جوغرافیای نیشتمانی عەرەب|Geography of the Arab Homeland|Muhammadi Mala Karim, Muhammad Ali Abdullah Shawnim and Muhammad Rasul Hawar|Baghdad, 232 pp.|
+2546|1984|جوغرافیای وڵاتی عیراق|Geography of Iraq|Kamal Sabir, Jamal Rashid Arif, Izzat Abdullah Nasrullah and Sa'daddin Nasraddin|Baghdad: Dar al-Hurriya press, 119 pp.|
+2547|1953|پێویستی ڕەوشتی نیشتمانی بۆ پۆلی شەشەم|Moral and National Duties, 6th primary class|Rashid Najib|Baghdad: Shafiq press, 176 pp.|
+2548|1961|پەروەردەی نیشتمانی|National Education|Rafiq Fathullah and Jamal Ghafur|Baghdad: Dar al-Jumhuriya press, 128 pp.|
+2549|1971|پەروەردەی نیشتمانی بۆ پۆلی شەشەم|National Education, 6th primary class|Mustafa Ways Muhammad, Ibrahim Saeed, Khaz'al Rashid Yadgar, Jamil Bahaaddin and Jabbar Muhammad Jabbari|Baghdad, 143 pp.|
+2550|1983|پەروەردەی نیشتمانی|National Education|Kamal Muhammad Karim, Sajid Muhammad Ali and Abdullah Muhammad Amin|Erbil: Ministry of Education press, 99 pp.|
+2551|1952|ئەشیا بۆ پۆلی شەشەم|Object Lessons, 6th primary class|Rashid Najib|Baghdad: al-Tali'a press, 213 pp.|
+2552|1960|سەرەتای زانیاری و تەندروستی|Elements of Science and Health|Abdullah Ibrahim Sarraj, Osman Saeed and Nafi Fattah|Baghdad: As'ad press, 256 pp.|
+2553|1971|زانیاری و پەروەردەی تەندروستی|Science and Health Education|Rashid Mala Ali, Muhammad Ahmad Taha (Kamaran), Anwar Wasif and Faridun Ali Amin|Baghdad, 198 pp.; 15 printings|
+2554|1971|سەرەتای پەروەردەی کشتوکاڵ بۆ پۆلی شەشەم|Elements of Agricultural Education, 6th primary class|Farhad Ahmad Amin, Abdulkarim Mahmud, Salahaddin Rafiq Sarraj and Kamal Ali Bapir|Baghdad, 170 pp.|
+2560|1961|ژمارە فێربن، پەڕاوی یەکەم|Learn Numbers, book 1 (adult literacy course)|Muhammad Rashid Ahmad, Rashid Mala Ali, Yunis Tofiq and Osman Arif|Baghdad: Sa'di press, 68 pp.|
+2562|1961|ژمارە فێر ئەبین، پەڕاوی دووەم|We Learn Numbers, book 2 (adult literacy course)|Muhammad Rashid Ahmad, Rashid Mala Ali, Yunis Tofiq and Osman Arif|Baghdad: al-Rabita press, 96 pp.|
+2563|1975|حساب بۆ قەڵاچۆکردنی نەخوێندەواری، پلەی دووەم|Arithmetic for the Eradication of Illiteracy, level 2|Ahmad Najmaddin, Muhyaddin Barzinji and Ali Rashid|Baghdad: Salman al-A'zami press, 178 pp.|
+2564|1978|خوێندنەوەی کوردی بۆ هەڵمەتی نیشتمانی گشتی نەهێشتنی نەخوێندەواری، قۆناغی بنچینە|Kurdish Reader for the National Literacy Campaign, foundation stage|Karim Zand and Jamal Fattah|Baghdad: al-Ikhlas press, 151 pp.|
+2565|1979|کتێبی حساب بۆ هەڵمەتی نیشتمانی گشتی نەهێشتنی نەخوێندەواری، قۆناغی بنچینە|Arithmetic for the National Literacy Campaign, foundation stage|Kamil Rashid, Ahmad Najmaddin and Muhammad Rauf Nawa|Baghdad: al-Sharika al-Sharqiya press, 116 pp.|
+2567|1978|حساب بۆ قۆناغی تەواوبون|Arithmetic for the Completion Stage (literacy campaign)|Mustafa Nariman and Kamil Rashid Fattah|Baghdad: Ministry of Education press, 144 pp.|
+2569|1979|بیرکاری بۆ پۆلی چوارەمی قوتابخانە گەلییەکان|Mathematics, 4th class of the People's Schools|Ali Ihsan Sabir Hakim, Abdulrazzaq Bimar, Kamil Rashid Fattah and Ahmad Najmaddin|Baghdad, 136 pp.|
+2570|1979|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی چوارەم|National and Social Education, 4th class of the People's Schools|Mustafa Nariman, Aziz Qadir Ali, Nuri Ali Amin and Muhammadi Mala Karim|Baghdad: Dar al-Sayyad press, 151 pp.|
+2571|1979|زانستی و پەروەردەی تەندروستی بۆ پۆلی چوارەم|Science and Health Education, 4th class of the People's Schools|Ahmad Najmaddin, Ali Ihsan, Abdulrazzaq Bimar and Kamil Rashid|Baghdad: al-Mina' press, 150 pp.|
+2573|1979|بیرکاری بۆ پۆلی پێنجەم|Mathematics, 5th class of the People's Schools|Kamil Rashid, Ali Ihsan Sabir, Ahmad Najmaddin and Abdulrazzaq Bimar|Baghdad, 174 pp.|
+2574|1980|پەروەردەکردنی موسوڵمانانە|Islamic Upbringing|Muhammadi Mala Karim, Mustafa Nariman, Aziz Qadir and Nuri Ali Amin|Baghdad: Dar al-Hurriya press, 112 pp.|
+2575|1980|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی پێنجەم|National and Social Education, 5th class of the People's Schools|Aziz Qadir, Mustafa Nariman and Nuri Ali Amin|Baghdad: al-Mu'assasa al-Iraqiya press, 130 pp.|
+2577|1980|بیرکاری بۆ پۆلی شەشەم|Mathematics, 6th class of the People's Schools|Kamil Rashid, Ali Ihsan, Ahmad Najmaddin and Abdulrazzaq Bimar|Baghdad, 180 pp.|
+2578|1980|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی شەشەمی قوتابخانە گەلییەکان|National and Social Education, 6th class of the People's Schools|Mustafa Nariman, Aziz Qadir and Nuri Ali Amin|Baghdad, 135 pp.|
+2579|1970|پەروەردەی ئایینی بۆ پۆلی یەکەم|Religious Education, 1st intermediate class|Sheikh Muhammadi Khal, Nuri Abdullah, Rashid Mala Ali and Abu Zayd Sindi|Baghdad: Dar al-Jahiz press, 104 pp.|
+2581|1971|سەرەتای میکانیک بۆ پۆلی یەکەم|Elementary Mechanics, 1st intermediate class|Khidri Husen Dizayi, Anwar Sulayman, Najib Abdulrahman and Jamil Bahaaddin|Baghdad: Government press, 196 pp.|
+2582|1977|بیرکاری بۆ پۆلی یەکەمی ناوەندی|Mathematics, 1st intermediate class|Abdulwahid Sabir Muhammad, Jamal Muhammad Amin, Bahjat Saeed Kaban and Abdullah Raza|Baghdad: Government press, 258 pp.|
+2583|1971|مێژووی چاخە کۆنەکان بۆ پۆلی یەکەمی ناوەندی|History of Ancient Times, 1st intermediate class|Majid Asingar, Giw Mukriyani, Hama Karim Hawrami and Ahmad Osman|Baghdad, 239 pp.|
+2584|1983|مێژووی کۆنی نیشتمانی عەرەب بۆ پۆلی یەکەم|Ancient History of the Arab Homeland, 1st intermediate class|Osman Ali Qadir, Aziz Qadir Ali and Mustafa Nariman|Baghdad: Dar Afaq Arabiya press, 172 pp.|
+2585|1971|سەرەتای جوغرافیای گشتی بۆ پۆلی یەکەم|Elements of General Geography, 1st intermediate class|Sadiq Bahaaddin, Karim Mustafa Sharaza, Kamal Husen Ghambar and Haydar Hamza|Baghdad: Ministry of Education press, 148 pp.|
+2586|1983|سەرەتای جوغرافیای گشتی بۆ پۆلی یەکەم|Elements of General Geography, 1st intermediate class|Akram Qaradaghi, Abdullah Karim, Jamal Ali Amin and Hasan Karim Amin|Baghdad: Dar Afaq Arabiya press, 125 pp.|
+2587|1970|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی یەکەمی ناوەندی|National and Social Education, 1st intermediate class|Muhammad Hawez, Jamal Ghafur Maruf, Osman Ali Qadir and Abdulkarim Sheikh Muhammad Barawi|Baghdad: Salman al-A'zami press, 136 pp.|
+2588|1972|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی یەکەمی ناوەندی|National and Social Education, 1st intermediate class|Abdulrahman Hejar, Mustafa Nariman, Abdulrazzaq Bimar and Aziz Shwan|Baghdad: Government press, 192 pp.|
+2589|1983|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی یەکەمی ناوەندی|National and Social Education, 1st intermediate class|Abdullah Raza Qadir, Nuri Abdullah Salih, Jamal Ghafur and Ahmad Sheikh Tahir|Erbil: Ministry of Education press, 118 pp.|
+2590|1972|زانیارییە گشتییەکان بۆ پۆلی یەکەم|General Science, 1st intermediate class|Aziz Ahmad, Fazil Shawkat and Nuri Ali Amin|Baghdad: Ministry of Education press, 290 pp.; 12 printings|
+2591|1982|ماڵداری بۆ پۆلی یەکەمی ناوەندی کچان|Home Economics, 1st intermediate class (girls)|Bahjat Saeed Kaban, Mustafa Salih Karim, Dirakhshan Sheikh Jalal, Hasiba Ghani Shali and Sabriya Husen Nazim|Baghdad, 144 pp.|
+2592|1971|پەروەردەی ئایینی بۆ پۆلی دووەمی ناوەندی|Religious Education, 2nd intermediate class|Abdulkarim Mudarris|Baghdad, 106 pp.|
+2594|1972|زیندەوەرزانی و تەندروستی بۆ پۆلی دووەمی ناوەندی|Biology and Health, 2nd intermediate class|Fuad Izzat, Omar Karim Mama, Faridun Muhammad Faraj and Rauf Sheikh Salih|Baghdad, 256 pp.|
+2595|1983|ژیانزانی بۆ پۆلی دووەم|Biology, 2nd intermediate class|Fuad Izzat, Jamal Abdul, Abdulrahman Muhammad and Abdulkarim Mahmud Taha|Erbil: Ministry of Education press, 303 pp.|
+2596|1972|سەرەتای ئەندازە بۆ پۆلی دووەمی ناوەندی|Elementary Geometry, 2nd intermediate class|Fahmi Amin Aziz, Abdullah Media, Osman Ali Qadir and Jwamer Majid Salim|Baghdad, 138 pp.|
+2597|1982|بیرکاری (ئەندازە) بۆ پۆلی دووەمی ناوەندی|Mathematics (Geometry), 2nd intermediate class|Muhammad Amin Muhammad Hasan Arif, Jamal Muhammad Ali, Fahmi Amin, Afrasiab Rashid Karim, Abdullah Raza, Jalal Ali Muhammad and Omar Muhammad Amin|Erbil: Ministry of Education press, 102 pp.|
+2598|1972|جەبر بۆ پۆلی دووەمی ناوەندی|Algebra, 2nd intermediate class|Fatih Muhammad Amin and Abdulwahab Sarraj|Baghdad, 152 pp.|
+2599|1979|بیرکاری (جەبر) بۆ پۆلی دووەمی ناوەندی|Mathematics (Algebra), 2nd intermediate class|Sahib Muhammad Zaki, Farhad Ahmad Muhammad, Sirwan Nuri Aziz and Abdulkarim Mahmud Taha|Baghdad: Babil press, 195 pp.|
+2600|1972|فیزیک بۆ پۆلی دووەمی ناوەندی|Physics, 2nd intermediate class|Jamal Abdulkarim Fuad, Kamal Hamad Khoshnaw, Muhammad Amin Hasan and Omar Abdulrahim|Baghdad: Government press, 274 pp.|
+2601|1972|کیمیا بۆ پۆلی دووەمی ناوەندی|Chemistry, 2nd intermediate class|Kamal Jalal Gharib, Muhammad Arif Rauf and Aziz Ahmad Amin|Baghdad, 223 pp.|
+2602|1981|کیمیا بۆ پۆلی دووەمی ناوەندی|Chemistry, 2nd intermediate class|Jamal Abdulkarim, Kamal Hamad Khoshnaw, Muhammad Amin Hasan and Omar Abdulrahim|Baghdad, 226 pp.|
+2603|1972|مێژووی عەرەب و ئیسلام بۆ پۆلی دووەم|History of the Arabs and Islam, 2nd intermediate class|Abdulrahman Nurjan, Kamal Mazhar, Alaaddin Sajjadi and Said Nakam|Baghdad, 224 pp.|
+2604|1984|مێژووی عەرەبی ئیسلامی بۆ پۆلی دووەمی ناوەندی|Arab Islamic History, 2nd intermediate class|Bahjat Saeed Kaban, Ahmad Inayatullah and Nasrin Mustafa Mazhar|Baghdad: Dar Afaq Arabiya press, 136 pp.|
+2605|1972|جوغرافیای نیشتمانی عەرەب بۆ پۆلی دووەم|Geography of the Arab Homeland, 2nd intermediate class|Muhammad Hawez|Baghdad, 192 pp.|
+2606|1983|جوغرافیای نیشتمانی عەرەب بۆ پۆلی دووەمی ناوەندی|Geography of the Arab Homeland, 2nd intermediate class|Muhammad Hawez Ahmad, Ali Abdullah Sofi Muhammad, Muhammad Rauf Abdullah and Husen Qadir Qashani|Baghdad: Dar Afaq Arabiya press, 230 pp.|
+2607|1972|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی دووەمی ناوەندی|National and Social Education, 2nd intermediate class|Faridun Ali Amin, Kamal Mahmud Faraj, Jamal Baban and Shamal Arif|Baghdad, 126 pp.|
+2608|1984|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی دووەمی ناوەندی|National and Social Education, 2nd intermediate class|Ibrahim Namiq, Jalal Aziz Mahmud, Abdullah Majid and Yusuf Sham'un Yusuf|Erbil: Ministry of Education press, 88 pp.|
+2609|1977|ماڵداری بۆ پۆلی دووەمی ناوەندی کچان|Home Economics, 2nd intermediate class (girls)|Bahjat Saeed Kaban, Mustafa Salih Karim, Hasiba Ghani Shali, Dirakhshan Sheikh Jalal and Sabriya Husen Nazim|Baghdad, 132 pp.|
+2610|1973|پەروەردەی ئاینی بۆ پۆلی سێیەمی ناوەندی|Religious Education, 3rd intermediate class|Abdulkarim Mudarris|Baghdad, 107 pp.|
+2613|1973|زیندەوەرزانی و دروستی بۆ پۆلی سێیەمی ناوەندی|Biology and Health, 3rd intermediate class|Hikmat Tofiq Fikrat, Fuad Izzat, Tofiq Shafiq Rashid and Muhammad Salih Saeed|Baghdad: Ma'arif press, 318 pp.|
+2614|1982|مرۆڤ و تەندروستی|Man and Health|Jamal Abdul Muhammad, Abdulrahman Hama Chawish and Abdulkarim Mahmud|Baghdad: Dar al-Hurriya press, 228 pp.|
+2615|1973|سەرەتای ئەندازە (بیرکاری) بۆ پۆلی سێیەمی ناوەندی|Elementary Geometry, 3rd intermediate class|Jwamer Majid Salim, Ali Ihsan Hakim, Osman Ali Qadir and Dara Rashid Jawdat|Baghdad: Government press, 171 pp.|
+2616|1984|بیرکاری (ئەندازە) بۆ پۆلی سێیەمی ناوەندی|Mathematics (Geometry), 3rd intermediate class|Muhammad Piroz Rustam, Afrasiab Rashid Karim, Ali Ahmad Amin and Iqbal Mirza Ahmad|Baghdad: Amir press, 110 pp.|
+2617|1973|جەبر بۆ پۆلی سێیەمی ناوەندی|Algebra, 3rd intermediate class|Omar Arif, Fahmi Amin Aziz, Abdulwahab Sarraj and Rashid Mala Ali|Baghdad, 132 pp.|
+2618|1980|جەبر (بیرکاری) بۆ پۆلی سێیەمی ناوەندی|Algebra, 3rd intermediate class|Sahib Muhammad Zaki, Sirwan Nuri Aziz, Abdulwahid Ahmad Saeed, Farhad Ahmad Muhammad and Abdulkarim Mahmud Taha|Baghdad, 220 pp.|
+2619|1973|فیزیا بۆ پۆلی سێیەمی ناوەندی|Physics, 3rd intermediate class|Najdat Badi' Nuzhat, Sherwan Ali Amin, Sheikh Mahmud Barzinji and Nuri Arif|Baghdad, 324 pp.|
+2620|1973|کیمیا بۆ پۆلی سێیەمی ناوەندی|Chemistry, 3rd intermediate class|Ali Tofiq, Jamal Abdul, Abdullah Media and Fayiq Arif|Baghdad, 242 pp.|
+2621|1973|مێژووی نوێ بۆ پۆلی سێیەمی ناوەندی|Modern History, 3rd intermediate class|Kamal Mazhar Ahmad, Abdulrahman Hejar and Muhammad Ali Mahmud|Baghdad, 310 pp.|
+2622|1983|مێژووی نوێ بۆ پۆلی سێیەمی ناوەندی|Modern History, 3rd intermediate class|Simko Ahmad, Mustafa Salih Karim, Rauf Sabir Saeed and Muhammad Nuri Tofiq|Erbil: Ministry of Education press, 156 pp.|
+2623|1973|جوغرافیای عیراق و وڵاتانی دەرەوە بۆ پۆلی سێیەمی ناوەندی|Geography of Iraq and Foreign Countries, 3rd intermediate class|Musa Samad, Shukur Mustafa, Sadiq Bahaaddin and Muhammadi Mala Karim|Baghdad: Government press, 212 pp.|
+2624|1983|جوغرافیای وڵاتی عیراق و هەندێ لە دەوڵەتە دراوسێکانی بۆ پۆلی سێیەم|Geography of Iraq and Some of its Neighbours, 3rd intermediate class|Kamal Makurchi, Hasan Abbas Jaf, Rauf Ahmad Alani and Mustafa Muhammad Saeed|Erbil: Ministry of Education press, 168 pp.|
+2625|1973|پەروەردەی نیشتمانی و کۆمەڵایەتی بۆ پۆلی سێیەم|National and Social Education, 3rd intermediate class|Ahmad Osman Abubakr, Mustafa Nariman and Faridun Ali Amin|Baghdad, 140 pp.|
+2626|1983|پەروەردەی نیشتمانی بۆ پۆلی سێیەم|National Education, 3rd intermediate class|Shakir Fattah, Nazhad Ahmad Shawqi and Rahim Sulayman Ahmad|Erbil: Ministry of Education press, 110 pp.|
+2627|1974|ماڵداری بۆ پۆلی سێیەمی ناوەندی بۆ کچان|Home Economics, 3rd intermediate class (girls)|Bahjat Saeed Kaban, Hasiba Ghani Shali, Dirakhshan Sheikh Jalal, Mustafa Salih Karim and Sabriya Husen Nazim|Baghdad: al-Iraq press, 370 pp.|
+2628|1973|وانەکانی بەرگری میللی بۆ پلەی ناوەندی|Lessons in Civil Defence, intermediate level|Kaykawis Qaftan, Ahmad Hasan and Muhammad Abdulrahman|Baghdad, 86 pp.|
+2629|1974|جگەرە چ زیانێک بە ماڵ و تەندروستیت دەگەیەنێ، بۆ پلەی ناوەندی|The Harm Cigarettes Do to Your Purse and Health, intermediate level|Abdulrazzaq Bimar|Baghdad: Government press, 35 pp.|
+2630|1973|پەروەردەی ئاینی بۆ پۆلی چوارەمی گشتی ئامادەیی|Religious Education, 4th preparatory class|Izzaddin Mustafa Rasul and Alaaddin Sajjadi|Baghdad: Irshad press, 228 pp.|
+2633|1973|زیندەوەرزانی بۆ پۆلی چوارەمی ئامادەیی گشتی|Biology, 4th preparatory class|Fuad Izzat, Jamal Abdul, Abdulrahman Hama Chawish and Muhammad Nuri Tofiq|Baghdad, 343 pp.|
+2634|1971|بیرکاری بۆ پۆلی چوارەمی ئامادەیی گشتی|Mathematics, 4th preparatory class|Fahmi Amin Aziz, Omar Arif, Talib Muhammad Barzinji and Jamal Amin Mahmud|Baghdad, 214 pp.|
+2635|1974|خشتە بیرکارییەکان بۆ پۆلە ئامادەییەکانی گشتی|Mathematical Tables for the preparatory classes|Fahmi Amin Aziz, Omar Arif, Talib Muhammad Barzinji and Jamal Amin Mahmud|Baghdad, 64 pp.|
+2636|1974|فیزیا بۆ پۆلی چوارەمی ئامادەیی گشتی|Physics, 4th preparatory class|Sherwan Ali Amin, Nawzad Omar Muhyaddin, Nuri Arif and Jalal Mahmud Ali|Baghdad, 168 pp.|
+2637|1974|کیمیا بۆ پۆلی چوارەمی ئامادەیی گشتی|Chemistry, 4th preparatory class|Kamal Jalal Gharib, Jamal Abdul, Fuad Iskandar, Muhammad Hoshyar, Kamal Juma Husen, Shawkat Hamdi and Muhammad Rashid Mahmud|Baghdad, 310 pp.|
+2638|1974|مێژووی نوێی نیشتمانی عەرەب بۆ پۆلی چوارەمی ئامادەیی گشتی|Modern History of the Arab Homeland, 4th preparatory class|Kamal Mazhar and others|Baghdad, 448 pp.|
+2639|1983|مێژووی شارستانێتی عەرەبی ئیسلامی بۆ پۆلی چوارەمی ئامادەیی گشتی|History of Arab Islamic Civilisation, 4th preparatory class|Muhammad Salih Saeed, Kaykawis Yusuf, Muhammad Karim Rashid, Hoshyar Mustafa Khal and Fayiq Omar Tofiq|Baghdad, 328 pp.|
+2640|1974|جوغرافیای گشتی بۆ پۆلی چوارەمی ئامادەیی گشتی|General Geography, 4th preparatory class|Muhammad Hawez and others|Baghdad, 297 pp.|
+2641|1983|جوغرافیای گشتی بۆ پۆلی چوارەمی ئامادەیی گشتی|General Geography, 4th preparatory class|Faris Faqe Mahmud, Hakim Majid and Izzaddin Fayzi Abdullah|Erbil: Ministry of Education press, 224 pp.|
+2642|1979|ماڵداری و پەروەردەی خێزان بۆ پۆلی چوارەمی ئامادەیی گشتی|Home Economics and Family Education, 4th preparatory class|Muhammad Piroz Rustam, Kamil Majid Arif, Akhtar Fakhe Mahmud Shali, Nasrin Mustafa Mazhar, Muhammad Salih Saeed and Akram Muhammad Qaradaghi|Baghdad, 310 pp.|
+2643|1974|بنچینەی زانین و پەروەردەی تەندروستی بۆ پۆلی چوارەمی ئامادەیی گشتی|Foundations of Science and Health Education, 4th preparatory class|Mahmud Ahmad and Adil Mustafa|Baghdad, 168 pp.|
+2644|1982|پەروەردەی تەندروستی بۆ پۆلی چوارەمی ئامادەیی|Health Education, 4th preparatory class|Ismail Muhammad Khoshnaw, Fawzi Zaki, Faysal Mustafa Haji and Omar Bakr Ahmad|Erbil: Ministry of Education press, 134 pp.|
+2645|1983|وانەکانی بەرگری میللی بۆ پۆلی چوارەمی گشتی|Lessons in Civil Defence, 4th preparatory class|a committee (not named)|Baghdad, 88 pp.|
+2646|1974|پەروەردەی ئاینی بۆ پۆلی پێنجەمی ئامادەیی (وێژەیی و زانیاری)|Religious Education, 5th preparatory class (arts and science)|Sheikh Muhammadi Khal|Baghdad, 256 pp.|
+2649|1975|مێژووی نوێ بۆ پۆلی پێنجەمی ئامادەیی (وێژەیی)|Modern History, 5th preparatory class (arts)|Kamal Mazhar Ahmad, Kaykawis Nuri and Abdulrahman Muhammad Hejar|Baghdad, 422 pp.|
+2650|1983|مێژووی نوێ بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Modern History, 5th preparatory class (arts)|Muhammad Piroz Rustam, Majid Ibrahim, Osman Aziz and Anwar Ali Qadir|Baghdad, 494 pp.|
+2651|1976|جوغرافیای سروشتی بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Physical Geography, 5th preparatory class (arts)|Shakir Fattah, Karim Zand and Omar Mustafa Karim|Baghdad, 323 pp.|
+2652|1983|جوغرافیای سروشتی بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Physical Geography, 5th preparatory class (arts)|Jamal Rashid, Nuri Ali Amin and Faridun Ali Amin|Baghdad: Dar Afaq Arabiya press, 352 pp.|
+2653|1974|ئابوری بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Economics, 5th preparatory class (arts)|Samal Majid Faraj, Musa Abdulsamad and Abdulrazzaq Bimar|Baghdad: Irshad press, 88 pp.|
+2654|1976|ئابوری بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Economics, 5th preparatory class (arts)|Ahmad Muhammad Abdullah, Jamal Abdulghafur and Khasraw Mustafa Abdullah|Baghdad: As'ad press, 263 pp.|
+2655|1976|ڕووەک زانی بۆ پۆلی پێنجەمی ئامادەیی زانیاری|Botany, 5th preparatory class (science)|Jamal Abdulkarim Fuad, Fuad Izzat Mustafa, Muhammad Salih Saeed and Abdullah Ibrahim|Baghdad, 428 pp.|
+2656|1974|فیزیای نوێ بۆ پۆلی پێنجەمی ئامادەیی|Modern Physics, 5th preparatory class|Nuri Arif Muhammad Salih, Sherwan Ali Amin, Nawzad Omar Muhyaddin and Sidiq Mahmud Muhyaddin|Baghdad, 304 pp.|
+2657|1974|کیمیا بۆ پۆلی پێنجەمی ئامادەیی زانیاری|Chemistry, 5th preparatory class (science)|Kamal Jalal Gharib, Shawkat Hamdi, Fuad Iskandar, Jamal Abdul, Muhammad Hoshyar and Kamal Husen Abdullah|Baghdad, 304 pp.|
+2658|1974|سێ گۆشەکان بۆ پۆلی پێنجەمی ئامادەیی زانستی|Trigonometry, 5th preparatory class (science)|Khalis Jawad Maruf, Aziz Gardi and Khalid Omar Saeed|Baghdad, 240 pp.|
+2659|1974|جەبر بۆ پۆلی پێنجەمی ئامادەیی زانستی|Algebra, 5th preparatory class (science)|Omar Arif Mahmud, Fahmi Amin Aziz and Ali Ahmad Amin|Baghdad, 236 pp.; the year is printed as 1994 and read here as 1974|
+2660|1976|ماتماتیک (بیرکاری گشتی) بۆ پۆلی پێنجەمی ئامادەیی|General Mathematics, 5th preparatory class|Omar Arif, Jalal Mahmud Ali and Fahmi Amin Aziz|Baghdad, 154 pp.|
+2661|1980|پەروەردەی خێزان بۆ پۆلی پێنجەمی ئامادەیی بۆ کچان|Family Education, 5th preparatory class (girls)|a committee (not named)|Baghdad, 152 pp.|
+2662|1981|بنچینەی زانین و پەروەردەی تەندروستی بۆ پۆلی پێنجەمی ئامادەیی|Foundations of Science and Health Education, 5th preparatory class|Ismail Muhammad Khoshnaw, Fawzi Zaki, Omar Bakr and Soran Izzaddin Fayzi|Baghdad, 134 pp.|
+2663|1978|کۆمەڵناسی بۆ پۆلی پێنجەمی ئامادەیی وێژەیی|Sociology, 5th preparatory class (arts)|Muhammad Hawez, Shukur Mustafa and Izzaddin Fayzi|Baghdad, 194 pp.|
+2665|1982|بیرکاری گشتی بۆ پۆلی شەشەمی ئامادەیی وێژەیی|General Mathematics, 6th preparatory class (arts)|Muhammad Amin Hasan Arif, Abdulkarim Mahmud Taha and Omar Arif Mahmud|Erbil: Ministry of Education press, 220 pp.|
+2666|1976|ئابوری بۆ پۆلی شەشەمی ئامادەیی وێژەیی|Economics, 6th preparatory class (arts)|Ahmad Muhammad Abdullah, Khasraw Mustafa and Jamal Ghafur|Baghdad, 315 pp.|
+2667|1976|مێژووی شارستانێتی عەرەبی ئیسلامی بۆ پۆلی شەشەمی ئامادەیی|History of Arab Islamic Civilisation, 6th preparatory class|Shakir Fattah, Jalal Aziz Mahmud, Ghafur Rashid Daragha and Kaykawis Yusuf Abdullah|Baghdad: al-Ta'akhi press, 350 pp.|
+2668|1983|مێژووی نوێ و هاوچەرخی نیشتمانی عەرەب|Modern and Contemporary History of the Arab Homeland|Kamal Mazhar Ahmad, Rauf Osman, Mahmud Tofiq, Ahmad Hasan Hardi and Ihsan Abdulkarim Fuad|Baghdad: Dar Afaq Arabiya press, 408 pp.|
+2669|1975|جوغرافیای مرۆیی بۆ پۆلی شەشەمی ئامادەیی|Human Geography, 6th preparatory class|Nasrin Mustafa Mazhar, Zakiya Omar Sam Agha, Kamal Ghafur Makurchi and Muhammad Ahmad Taha|Baghdad: al-Ta'akhi press, 472 pp.|
+2670|1983|جوغرافیای مرۆیی بۆ پۆلی شەشەمی ئامادەیی|Human Geography, 6th preparatory class|Karim Zand, Khasraw Mustafa, Abdulkarim Mahmud Shekhani, Omar Maruf Barzinji and Hama Gharib Muhammad Qadir|Baghdad, 386 pp.|
+2671|1976|سەرەتای ئەندازەی شیکردنەوە بۆ پۆلی شەشەمی زانیاری|Elements of Analytic Geometry, 6th preparatory class (science)|Omar Arif Mahmud, Ali Shawnim, Abdulwahid Sabir and Jamal Jalal Muhammad Ali|Baghdad, 224 pp.|
+2672|1976|ئەندازەی بەرجەستە بۆ پۆلی شەشەمی زانیاری|Solid Geometry, 6th preparatory class (science)|Muhammad Amin Hasan, Muhammad Rashid Mahmud, Abdulwahid Sarraj and Jamal Amin Mahmud|Baghdad, 160 pp.|
+2673|1980|جیاکاری و تەواوکاری بۆ پۆلی شەشەمی ئامادەیی|Differential and Integral Calculus, 6th preparatory class|Sahib Muhammad Zaki, Omar Arif, Abdulkarim Mahmud Taha and Fahmi Amin Aziz|Baghdad, 152 pp.|
+2674|1981|تەنە ئەندازە بۆ پۆلی شەشەمی زانیاری|Solid Geometry, 6th preparatory class (science)|Fahmi Amin Aziz, Abdullah Raza and Abdulwahid Ahmad Sarraj|Baghdad, 157 pp.|
+2675|1976|گیانەوەرزانی بۆ پۆلی شەشەمی زانیاری|Zoology, 6th preparatory class (science)|Fuad Izzat, Akram Muhammad Qaradaghi, Faridun Muhammad Faraj and Muhammad Salih Saeed|Baghdad, 510 pp.|
+2676|1975|فیزیای کارەبا و بیناییزانی بۆ پۆلی شەشەمی زانیاری|Physics: Electricity and Optics, 6th preparatory class (science)|Nuri Arif Qaradaghi, Muhammad Arif Sulayman, Nawzad Omar Muhyaddin and Sidiq Mahmud Muhyaddin|Baghdad, 699 pp.|
+2677|1976|کیمیا بۆ پۆلی شەشەمی زانیاری|Chemistry, 6th preparatory class (science)|Kamal Jalal Gharib, Jalal Osman Ahmad, Jalil Abdullah and Faysal Mustafa Haji|Baghdad, 555 pp.|

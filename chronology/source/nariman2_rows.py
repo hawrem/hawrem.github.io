@@ -402,12 +402,18 @@ AGG("2279", 1973, "1973-1984", "دەربارەی بیروباوەڕی زوچە",
     "Embassy of Korea in Baghdad; Biri Nwe bookshop", "Probably Kim Il Sung (author not named by Nariman)", "Korean",
     "Booklets, Baghdad: al-Intisar and Zaman presses", "Foreign state political literature",
     "Nos 2247, 2279, 2280, 2281 and 2316: on the Juche idea, on consolidating the socialist system, on youth. Entered as one item.")
-R("N-2448", "into", 1970, "mostly 1970-1986; the earliest are from the 1920s and 1930s", "approximate",
-  "School textbooks translated for Kurdish schools (about 140 titles)", "Ministry of Education committees; several named translators per book", "Arabic",
-  ku="کتێبی قوتابخانە (وەرگێڕانی لیژنە)", src="Iraqi school textbooks", relay="", route="Not verified",
-  routewhy="Nariman credits each to translators ('wergerrani') without naming the source language; Arabic ministry textbooks are the likely source.",
-  script="Arabic", form="Books, mostly Baghdad", typ="School textbooks", ev="MEDIUM", best=NB("2448 onward"),
-  notes="Nariman's textbook section. The count comes from machine reading of the scan (137 entries with a translator credit, out of roughly 400), "
-        "not from reading each entry; the years could be read for only about half. The credited translators include Shakir Fattah, Ahmad Hardi and Kawis Qaftan. "
-        "Entered as one item until the section is read title by title.",
-  dialect=SOR, basis="printing dates, as listed by Nariman", pub="Book")
+# ---- school textbooks: read page by page, kept in nariman_textbooks.txt, shown on the timeline as one stop
+TB_GROUP = "School textbooks translated for Kurdish schools"
+_tb = [l.rstrip("\n").split("|") for l in (HERE / "nariman_textbooks.txt").read_text(encoding="utf-8").splitlines()
+       if l.strip() and not l.startswith("#")]
+for _no, _yr, _ku, _en, _who, _pl, _flag in _tb:
+    if _flag:            # 1927-1930 books already in the compiler's sheet, or the same book as another row
+        continue
+    _und = _yr == "9999"
+    R("N-%s" % _no, "into", UNDATED if _und else int(_yr), "undated" if _und else _yr, "weak" if _und else "firm", _en, _who, UNK,
+      ku=_ku, src="Iraqi school textbook (author not named by Nariman)", relay="", route="Not verified",
+      routewhy="Nariman credits the book to translators without naming the source language; an Arabic ministry textbook is the likely source.",
+      script="Arabic", form="Book, " + _pl, typ="School textbook", ev="STRONG", best=NB(_no),
+      notes="Nariman prints no year." if _und else "", dialect=SOR, basis="printing, as listed by Nariman", pub="Book")
+    ROWS[-1]["group"] = TB_GROUP
+print("textbooks: %d with a translator credit, %d entered" % (len(_tb), sum(1 for r in ROWS if r.get("group") == TB_GROUP)))

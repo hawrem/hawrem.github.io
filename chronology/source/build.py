@@ -102,7 +102,9 @@ def venue_of(e):
 # group periodical entries that share a venue
 venue_members = {}
 for e in data:
-    if pubtype(e) == "Journal or magazine":
+    if e.get("group"):                      # an explicit group (e.g. the school textbooks) is one stop on the line
+        venue_members.setdefault("grp:" + e["group"].lower(), {"name": e["group"], "items": [], "unit": "titles"})["items"].append(e)
+    elif pubtype(e) == "Journal or magazine":
         name, key = venue_of(e)
         if key:
             venue_members.setdefault(key, {"name": name, "items": []})["items"].append(e)
@@ -118,7 +120,7 @@ for e in data:
     rows.append({"kind": "single", "year": int(e["year"]), "items": [e]})
 for key, g in groups.items():
     items = sorted(g["items"], key=lambda x: int(x["year"]))
-    rows.append({"kind": "venue", "year": int(items[0]["year"]), "name": g["name"], "items": items})
+    rows.append({"kind": "venue", "year": int(items[0]["year"]), "name": g["name"], "items": items, "unit": g.get("unit", "pieces")})
 rows.sort(key=lambda r: (r["year"], r["kind"] == "venue", r["items"][0]["n"]))
 
 def line_for(e):
@@ -152,7 +154,7 @@ for r in rows:
         ys = [int(x["year"]) for x in r["items"]]
         ys = [y for y in ys if y != 9999] or ys
         span = f'{min(ys)}&#8211;{max(ys)}' if min(ys) != max(ys) else str(min(ys))
-        label = (f'<strong>{esc(r["name"])}</strong> &#8212; {len(r["items"])} pieces, {span}')
+        label = (f'<strong>{esc(r["name"])}</strong> &#8212; {len(r["items"])} {r["unit"]}, {span}')
         dial = sorted({dialect_of(x) for x in r["items"] if dialect_of(x)})
         dirs = sorted({x["dir"] for x in r["items"]})
         confs = sorted({conf_class(x["conf"]) for x in r["items"]})
@@ -199,6 +201,8 @@ records = {}
 for e in data:
     rec = {"dir": "Into Kurdish" if e["dir"] == "into" else "Out of Kurdish",
            "pub": pubtype(e), "fields": []}
+    if e.get("group"):
+        rec["group"] = 1
     if e.get("link"):
         rec["link"] = e["link"]
         rec["linktext"] = e.get("linktext") or e["link"]
@@ -347,7 +351,7 @@ __CARDS__
   <p class="empty hidden" id="empty">No entries match these filters.</p>
 </main>
 <footer>
-  <p>Entries after 1990 cover Central Kurdish only. History and geography books are listed in full to 2010, from Bwar Nureddin&#8217;s bibliography, and books of every subject to 1986 from Nariman&#8217;s; for other subjects after 1986 the post-1991 publishing boom in Sulaimani and Erbil is far from fully listed. Entries with no attested date are gathered under &#8220;Undated&#8221; at the foot of the line rather than given a guessed year. Dates given as ranges are placed at the earliest year. Where several pieces appeared in the same magazine, newspaper or journal, the run is shown as one stop on the line; open it to see each piece.</p>
+  <p>Entries after 1990 cover Central Kurdish only. History and geography books are listed in full to 2010, from Bwar Nureddin&#8217;s bibliography, and books of every subject to 1986 from Nariman&#8217;s; for other subjects after 1986 the post-1991 publishing boom in Sulaimani and Erbil is far from fully listed. Entries with no attested date are gathered under &#8220;Undated&#8221; at the foot of the line rather than given a guessed year. Dates given as ranges are placed at the earliest year. Where several pieces appeared in the same magazine, newspaper or journal, the run is shown as one stop on the line; open it to see each piece. The school textbooks translated for Kurdish schools are shown the same way.</p>
 </footer>
 <script id="records" type="application/json">__RECORDS__</script>
 <script>
@@ -401,7 +405,7 @@ __CARDS__
     var html='<div class="panel" role="dialog" aria-modal="true" aria-label="Entry details">'
       + '<button class="close" type="button" aria-label="Close">&times;</button>'
       + '<h2>'+esc(heading)+'</h2>'
-      + '<p class="kicker">'+esc(recs.length>1 ? recs.length+' pieces' : (recs[0]?recs[0].dir:''))
+      + '<p class="kicker">'+esc(recs.length>1 ? recs.length+(recs[0].group ? ' titles' : ' pieces') : (recs[0]?recs[0].dir:''))
       + (recs.length>1 ? '' : (recs[0]? ' &middot; '+esc(recs[0].pub):'')) +'</p>';
     recs.forEach(function(r){
       html += '<div class="rec"><dl>';
