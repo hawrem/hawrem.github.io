@@ -893,6 +893,7 @@ N(1408, 1958, "Yadi goristaneke", "Memories of the Graveyard (probably The House
   "Baghdad: Liwa' press, 112 pp., for the Gelawezh bookshop, Sulaimani", "Novel",
   notes="The earliest Dostoevsky in Sorani found, made from an Arabic version.")
 
+exec((HERE / "nariman2_rows.py").read_text(encoding="utf-8"))
 exec((HERE / "bwar_rows.py").read_text(encoding="utf-8"))
 
 (HERE / "research.json").write_text(json.dumps(ROWS, ensure_ascii=False, indent=1))
