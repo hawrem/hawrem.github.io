@@ -724,6 +724,175 @@ R("S-O25", "out", UNDATED, "undated", "weak", "Niha Kecek Nistimana Min e (Now a
   "Kurmanji", src="Sherko Bekas", route="Not interlingual", sub="Sulaimani", script="Latin", form="Book, Sulaimani",
   typ="Poetry", best="Bianet (Kurdish)", notes="Intra-Kurdish: Sorani into Kurmanji. The report gives no year.")
 
+
+# ============================================================================
+# SWEEP 4 (27 Dec 2026): Mustafa Nariman, Bibliyografyay du sed sali kitebi kurdi
+# 1787-1986 (Baghdad, 1988) - the two sections given over to translation:
+# "Translated poetry" (nos 1143-1178) and "Translated stories" (nos 1346-1408).
+# Read from a scan supplied by the compiler. Nariman marks each with /w/ (werger),
+# often with the language translated FROM - which is the relay, not always the original.
+# ============================================================================
+KMJ = "Kurmanji (Northern)"
+def NB(no): return ("Nariman, Bibliyografyay du sed sali kitebi kurdi 1787-1986 (Baghdad, 1988), no. %s" % no)
+
+def N(no, year, ku, en, src, orig, frm, translator, form, typ, *, dialect=SOR, notes="", ev="STRONG",
+      conf="firm", date=None, sub="", script="Arabic"):
+    # frm = the language Nariman says it was translated from ("" if he does not say)
+    if not frm:
+        route, relay, why = UNK, "", "Nariman gives no source language."
+    elif frm.lower() in orig.lower():
+        route, relay, why = "Direct", "", "Nariman: translated from %s." % frm
+    else:
+        route, relay, why = "Indirect - intermediary stated", frm, "Nariman: translated from %s; the original is %s." % (frm, orig)
+    R("N-%s" % no, "into", year, date or str(year), conf, en, translator, orig, ku=ku, src=src, relay=relay,
+      route=route, routewhy=why, sub=sub, script=script, form="Book, " + form, typ=typ, ev=ev, best=NB(no),
+      notes=notes, dialect=dialect, basis="printing, as listed by Nariman")
+
+# ---- translated poetry, nos 1143-1178
+N(1143, 1934, "Anus", "Anush", "Hovhannes Tumanyan (probable; author not named)", "Armenian", "Armenian", "R. Drambyan",
+  "Yerevan, 64 pp.", "Poetry", dialect=KMJ, script="Latin (Soviet)", notes="Author supplied from the title; Nariman names only the source language.", ev="MEDIUM")
+N(1144, 1958, "Ersalan be kurdi", "Arsalan in Kurdish", "Amir Arsalan (Persian romance)", "Persian", "", "Faqi Muhammadi Zhazhleyi",
+  "Baghdad: Salman al-A'zami press, 140 pp.", "Verse romance")
+N(1145, 1983, "Elyadey Odise", "The Iliad and the Odyssey", "Homer", "Greek", "Arabic", "Shakir Fattah", "Baghdad, 74 pp.", "Epic (abridged)")
+N(1146, 1956, "Emir Ersalan", "Amir Arsalan", "Amir Arsalan (Persian romance)", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 88 pp.", "Verse romance", notes="Second edition Erbil 1968.")
+N(1147, 1979, "Besek le diwani Firdewsi", "Part of the Divan of Ferdowsi", "Ferdowsi", "Persian", "Persian", "Sabir Gird-Azabani",
+  "Sulaimani: Raparin press, 124 pp.", "Poetry")
+N(1148, 1979, "Celaledin Romi u sirudi ney", "Jalal al-Din Rumi and the Song of the Reed", "Rumi", "Persian", "", "Ahmad Taqana",
+  "Baghdad: Ala' press, 54 pp.", "Poetry")
+N(1149, 1953, "Xursidi Xawer", "Khurshid-i Khawar", "Persian romance", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 54 pp.", "Verse romance", notes="Later editions Kirkuk 1973 and Baghdad 1984.")
+N(1151, 1939, "Carinen Xeyam", "The Quatrains of Khayyam", "Omar Khayyam", "Persian", "", "Kamuran Bedirxan",
+  "Damascus: Taraqqi press, 23 pp.", "Poetry", dialect=KMJ, script="Latin", notes="A separate booklet, after the quatrains printed in Hawar in 1933.")
+N(1152, 1979, "Cwar xistiyekani Xeyam", "The Quatrains of Khayyam", "Omar Khayyam", "Persian", "", "Sidiq Borekeyi",
+  "Tehran, 64 pp.", "Poetry", sub="Iranian Sorani")
+N(1153, 1969, "Cwarinekani ...", "Quatrains (poet's name not legible in the scan)", "not legible", "not stated", "", "Sheikh Salam",
+  "Baghdad: Salman al-A'zami press, 44 pp.", "Poetry", ev="MEDIUM", notes="The poet's name could not be read with confidence.")
+N(1154, 1969, "Rubaiyati Baba Tahir", "The Quatrains of Baba Tahir", "Baba Tahir", "Luri", "Luri", "Muhammad Badri",
+  "Baghdad, 76 pp., with the Teachers' Union", "Poetry", notes="Nariman gives the source as Luri.")
+N(1155, 1955, "Rostem u Birzo", "Rustam and Burzu", "Shahnama cycle", "Persian", "", "Fatih Fattah Dolan",
+  "Baghdad: al-Ma'rifa press, 123 pp.", "Verse romance")
+N(1156, 1958, "Rostem u Cihangir", "Rustam and Jahangir", "Shahnama cycle", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 120 pp.", "Verse romance")
+N(1157, 1955, "Rostem u Zorab", "Rustam and Sohrab", "Ferdowsi, Shahnama", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 120 pp.", "Verse romance", notes="Reprinted Sulaimani 1977 and Baghdad 1979.")
+N(1158, 1958, "Seri pisile u misk", "The War of the Cat and the Mouse", "Obeid Zakani (probable; not named)", "Persian", "", "Ahmad Shukri",
+  "Kirkuk: Shimal press, 20 pp.", "Verse satire", ev="MEDIUM", notes="An earlier Sorani version than Ahmad Qazi's of 1982.")
+N(1159, 1956, "Sexi Sen'an", "Sheikh San'an", "Attar, Mantiq al-Tayr (story)", "Persian", "", "Abdulsalam Haydari",
+  "Kirkuk: Taraqi press, 36 pp.", "Verse tale", notes="Reprinted Baghdad 1973 and 1986.")
+N(1160, 1957, "Sirin u Xesrew", "Shirin and Khusraw", "Nizami tradition", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 176 pp.", "Verse romance", notes="Second edition Erbil 1963.")
+N(1161, 1956, "Sirin u Ferhad", "Shirin and Farhad", "Persian romance", "Persian", "", "Ali Bapir Agha",
+  "Kirkuk: Taraqi press, 80 pp.", "Verse romance", notes="Reprinted Baghdad 1972 and 1979.")
+N(1162, 1951, "Umer Xeyam be kurdi", "Omar Khayyam in Kurdish", "Omar Khayyam", "Persian", "", "Sheikh Salam",
+  "Baghdad: Ma'arif press, 231 pp.", "Poetry", notes="The earliest book-length Sorani Khayyam found; reprinted Sulaimani 1967 and 1981.")
+N(1163, 1957, "Kogay huner", "The Store of Art, from Sa'di's Karima", "Sa'di (attrib.), Karima", "Persian", "Persian", "Abdulrahman Salami",
+  "Kirkuk: Taraqi press, 31 pp.", "Didactic verse")
+N(1164, 1969, "Gulistan", "The Gulistan", "Sa'di", "Persian", "", "Mustafa Haji Mala Rasul",
+  "Baghdad: Nujum press, 202 pp., for the Teachers' Union", "Prose and verse")
+N(1165, 1957, "Gulistani Sexi Se'di", "The Gulistan of Sa'di", "Sa'di", "Persian", "", "Muhammad Fida",
+  "Kirkuk: Taraqi press, 200 pp.", "Prose and verse", notes="The first of four Sorani Gulistans listed by Nariman (1957, 1968, 1969, 1978).")
+N(1166, 1968, "Gulistani Se'di", "The Gulistan of Sa'di", "Sa'di", "Persian", "", "Zaki Ahmad Henari",
+  "Baghdad: Salman al-A'zami press, 303 pp.", "Prose and verse")
+N(1167, 1978, "Guli Gulistan", "Flowers of the Gulistan", "Sa'di", "Persian", "", "Ata Muhammad",
+  "Sulaimani: Kamaran press, 48 pp.", "Selections")
+N(1168, 1969, "Giyani Se'di", "The Spirit of Sa'di", "Sa'di", "Persian", "", "Ali Bapir Agha", "Sulaimani: Kamaran press, 46 pp.", "Selections")
+N(1169, 1960, "Gencine", "Treasure, from the quatrains of Baba Tahir", "Baba Tahir", "Luri", "", "Ahmad Dilzar",
+  "Baghdad: Wafa' press", "Poetry", notes="Second edition 1979.")
+N(1170, 1950, "Leyle u Mecnun", "Layla and Majnun", "Nizami tradition", "Persian", "", "Ali Bapir Agha",
+  "Baghdad: Ma'arif press, 52 pp.", "Verse romance", notes="Reprinted Kirkuk 1978.")
+N(1171, 1969, "Leyle u Mecnun", "Layla and Majnun", "Nizami tradition", "Persian", "", "Kani", "Erbil: Kurdistan press, 65 pp.", "Verse romance")
+N(1172, 1969, "Leyl u Mecnun", "Layla and Majnun", "Nizami tradition", "Persian", "", "Mala Faraj Salih Shakib",
+  "Sulaimani: Raparin press, 138 pp.", "Verse romance")
+N(1173, 1952, "Menice u Bejen", "Manija and Bizhan", "Ferdowsi, Shahnama", "Persian", "", "Fatih Fattah Dolan",
+  "Baghdad: Ma'arif press, 97 pp.", "Verse romance")
+N(1174, 1936, "Nivisikare siwri Ermeniya", "Writers of Soviet Armenia", "Soviet Armenian writers", "Armenian", "", "Haji Jndi",
+  "Yerevan, 144 pp.", "Anthology", dialect=KMJ, script="Latin (Soviet)")
+N(1175, 1980, "Nustuy beryaran (reading uncertain)", "A verse work from Persian (title not read with confidence)", "not named", "Persian", "Persian",
+  "Nizhad Aziz Surme", "Baghdad: Dar al-Risala, 108 pp.", "Poetry", ev="MEDIUM")
+N(1176, 1959, "Hisyar bun", "Awakening", "not named", "Azerbaijani", "Azerbaijani", "Ali Abdulrahman (Memedov)",
+  "Yerevan, 221 pp.", "Poetry", dialect=KMJ, script="Cyrillic")
+N(1177, 1986, "Helbesten bijarte", "Selected Poems", "not named", "Russian", "Russian", "Husen Rehber (reading uncertain)",
+  "Baghdad: Ala' press, 80 pp.", "Poetry", dialect=KMJ, ev="MEDIUM", notes="A Kurmanji (Badini) title printed in Baghdad.")
+N(1178, 1955, "Yusif u Zilexa", "Yusuf and Zulaykha", "Jami tradition", "Persian", "", "Muhammad Baha (Dana)",
+  "Kirkuk: Taraqi press, 124 pp.", "Verse romance", notes="Second edition 1980.")
+
+# ---- translated stories, nos 1346-1408
+N(1346, 1980, "Ax.. ax.. Eferiqa", "Oh, Africa", "not named", "not stated", "Arabic", "Najm Abdullah", "Sulaimani, 92 pp.", "Fiction")
+N(1347, 1960, "Afreteki cawsin", "A Blue-Eyed Woman", "not named", "not stated", "Arabic", "Karim Barawi",
+  "Baghdad: Irshad press, 40 pp., with the Teachers' Union", "Fiction")
+N(1348, 1979, "Awene", "The Mirror", "Rumi", "Persian", "", "Muhammadi Shilmashi", "Baghdad: As'ad press, 174 pp.", "Tales", notes="Second edition 1981.")
+N(1349, 1984, "Odisey Homiros", "Homer's Odyssey", "Homer", "Greek", "Arabic", "signed with initials only", "Sulaimani: Newres press, 73 pp.", "Epic (retelling)")
+N(1350, 1985, "Oldoz", "Ulduz", "Samad Behrangi", "Persian", "Arabic", "Gharib Pishdari", "Baghdad: Dar al-Jahiz, 158 pp.", "Children's fiction",
+  notes="A Persian book reaching Sorani through Arabic.")
+N(1351, 1984, "Efsaney xosewisti", "The Legend of Love", "Samad Behrangi (probable; not named)", "Persian", "", "Rebwar Siwayli", "Baghdad, 32 pp.", "Children's fiction",
+  ev="MEDIUM", notes="Nariman also lists a 1983 Sulaimani printing of 30 pp. in the children's section (no. 1416).")
+N(1352, 1973, "Ew piyawey werey bipirse", "The Man Who Dared to Ask (title translated here)", "not named", "not stated", "Arabic", "Jalal Taqi",
+  "Sulaimani: Raparin press, 196 pp.", "Fiction")
+N(1353, 1985, "Brayim Zebok", "Zubuk", "Aziz Nesin", "Turkish", "", "Sa'id Yahya Khattat", "Baghdad: Dar Afaq, 223 pp.", "Novel")
+N(1354, 1979, "Berazewan", "The Swineherd", "Hans Christian Andersen (probable; not named)", "Danish", "", "Aziz Gardi", "Baghdad: Hawadith press, 72 pp.", "Children's story", ev="MEDIUM")
+N(1355, 1979, "Bireweriyekani durxraweyek", "Memoirs of an Exile", "Aziz Nesin", "Turkish", "", "Abdullah Hasanzadeh", "Baghdad: As'ad press, 170 pp.", "Memoir")
+N(1356, 1986, "Tole", "Revenge", "not named", "not stated", "English", "name given in abbreviated form", "Baghdad: Dar al-Hurriya, 134 pp.", "Fiction")
+N(1357, 1984, "Tunel", "The Tunnel", "Maxim Gorky", "Russian", "English", "Hiwa Omar Ahmad", "Sarkawtin press, 140 pp.", "Fiction")
+N(1358, 1979, "Padasti kotayi sal", "The Year-End Bonus", "Aziz Nesin", "Turkish", "Turkish", "Muhammad Hasan Rozhbayani", "Erbil: Sharawani press, 96 pp.", "Short stories")
+N(1360, 1937, "Pilene Kafkasi", "A Prisoner in the Caucasus", "Leo Tolstoy", "Russian", "Russian", "Qacaxe Mirad", "Yerevan, 58 pp.", "Story",
+  dialect=KMJ, script="Latin (Soviet)")
+N(1361, 1984, "Petaseke", "A story (title not identified)", "not named", "not stated", "", "Mustafa Salih Karim", "Baghdad: Dar al-Hurriya, 127 pp.", "Fiction")
+N(1362, 1982, "Piremerd u zerya", "The Old Man and the Sea", "Ernest Hemingway", "English", "Arabic", "Sherko Bekas",
+  "Baghdad: al-Mu'assasa press, 135 pp.", "Novella",
+  notes="Settles what the earlier research could only report from biographical notes: Bekas's Hemingway was printed in 1982, and from the Arabic.")
+N(1363, 1985, "Piyawi carenus", "The Man of Destiny", "George Bernard Shaw", "English", "Arabic", "Shakir Fattah", "Baghdad: As'ad press, 32 pp.", "Play")
+N(1364, 1981, "Cemile", "Jamila", "Chingiz Aitmatov", "Russian / Kyrgyz", "Arabic", "Jawhar Kirmanj", "Erbil: Sharawani press, 80 pp.", "Novella")
+N(1365, 1986, "Haci Axa", "Haji Agha", "Sadeq Hedayat", "Persian", "", "Abdulqadir Dabbaghi", "Baghdad: Hawadith press, 224 pp.", "Novel")
+N(1366, 1953, "Hekayeti diz u qazi", "The Tale of the Thief and the Judge", "not named", "not stated", "", "none named", "Baghdad: Zahra' press, 40 pp.", "Tale",
+  notes="Nariman notes that no translator is given. Reprinted 1985.")
+N(1367, 1954, "Hekayeti Zadic", "Zadig", "Voltaire", "French", "Arabic", "Muhammad Ali Kurdi", "Baghdad: Ma'arif press, 188 pp.", "Philosophical tale",
+  notes="The earliest Voltaire in Sorani found.")
+N(1368, 1984, "Xosewisti jiyan", "Love of Life", "not named", "not stated", "", "Muhammad Badri", "Baghdad: Hawadith press, 72 pp.", "Fiction")
+N(1369, 1971, "Xewi tirsnak", "A Frightening Dream", "not named", "not stated", "Arabic", "Faraydun Kaka", "Sulaimani: Raparin press, 76 pp.", "Fiction")
+N(1370, 1980, "Carenusi ademizad", "The Fate of a Man", "Mikhail Sholokhov", "Russian", "Russian", "Awrahmani Haji Marif", "Baghdad: Hawadith press, 78 pp.", "Story",
+  notes="One of the few pre-1990 Sorani translations Nariman marks as made straight from Russian.")
+N(1371, 1979, "Carenusi laweki herzekar u serek", "The Fate of a Youth and a Lion (title translated here)", "not named", "not stated", "", "Sabir Gird-Azabani", "Sulaimani: Raparin press, 16 pp.", "Tale", ev="MEDIUM")
+N(1372, 1961, "Cira u kesti Nuh", "The Lamp and Noah's Ark (title translated here)", "not named", "not stated", "Arabic", "Ahmad Aziz Ali", "Baghdad: Wafa' press, 160 pp.", "Fiction", ev="MEDIUM")
+N(1373, 1985, "Cirokekani Entoni Cexof", "The Stories of Anton Chekhov", "Anton Chekhov", "Russian", "Arabic", "Rauf Bigerd", "Baghdad: Dar al-Jamahir, 140 pp.", "Short stories")
+N(1374, 1985, "Cirokekani Behreng", "The Stories of Behrangi", "Samad Behrangi", "Persian", "", "Gushad Hama Sa'id", "Baghdad: Dar al-Hurriya, 116 pp.", "Children's stories")
+N(1377, 1984, "Ciroki Markopolo", "The Story of Marco Polo", "not named", "not stated", "", "Baba Ali Barzinji", "Sulaimani: Newres press, 30 pp.", "Children's book")
+N(1378, 1942, "Dildarani Vinsiya", "The Lovers of Venice", "not named", "not stated", "", "Jamali Brayim Agha", "Sulaimani: Zhiyan press, 30 pp.", "Fiction",
+  notes="Printed at Piremerd's press in the same year as Kemancejen.")
+N(1379, 1981, "Rasputin", "Rasputin", "not named", "not stated", "", "Omar Muhammad Ahmad", "Baghdad: Hawadith press, 231 pp.", "Biography / fiction")
+N(1380, 1973, "Rega u ban", "Road and Roof (title translated here)", "not named", "not stated", "", "Nizhad Aziz Surme", "Baghdad, 144 pp.", "Fiction", ev="MEDIUM")
+N(1381, 1936, "Simanto Xece Zere", "a tale (title as printed)", "not named", "not stated", "", "Casime Celil and R. Drambyan", "Yerevan, 32 pp.", "Tale", dialect=KMJ, script="Latin (Soviet)", ev="MEDIUM")
+N(1382, 1985, "Sinuqi poste", "The Post Box", "not named", "not stated", "Arabic", "Muhammad Abdulrahman Zangana", "Baghdad: Dar al-Jahiz, 32 pp.", "Fiction")
+N(1383, 1934, "Sura seferete", "a tale (title as printed)", "not named", "not stated", "", "Casime Celil", "Yerevan, 24 pp.", "Tale", dialect=KMJ, script="Latin (Soviet)", ev="MEDIUM")
+N(1385, 1959, "Sorisi gwey bendereke", "The Revolt at the Harbour (title translated here)", "not named", "not stated", "Arabic", "Muharram Muhammad Amin", "Sulaimani: Kamaran press, 40 pp.", "Fiction", ev="MEDIUM")
+N(1386, 1937, "Tales of Pushkin (Kurdish title not read with confidence)", "Tales by Pushkin", "Alexander Pushkin", "Russian", "Russian", "R. Drambyan", "Yerevan, 138 pp.", "Tales",
+  dialect=KMJ, script="Latin (Soviet)", ev="MEDIUM", conf="approximate", date="1930s (the year is not clear in the scan)")
+N(1387, 1955, "Emoye Kurmanc", "a tale (title as printed)", "not named", "not stated", "", "Haji Jndi", "Yerevan, 68 pp.", "Tale", dialect=KMJ, script="Cyrillic", ev="MEDIUM")
+N(1388, 1979, "Quring", "A tale by Hans Christian Andersen (Kurdish title: Quring)", "Hans Christian Andersen", "Danish", "English", "Aziz Gardi", "Baghdad: Hawadith press, 58 pp.", "Children's story",
+  notes="The Stockholm printing of 1988 held by the Swedish national library is a reissue of this.")
+N(1389, 1985, "Kilik brawekan", "The Ones with Cut Tails (title translated here)", "Aziz Nesin", "Turkish", "", "Himdadi Husen", "Baghdad: Hawadith press, 224 pp.", "Fiction")
+N(1390, 1954, "Koroxli", "Koroghlu", "Azerbaijani epic", "Azerbaijani", "Azerbaijani", "Haji Jndi", "Yerevan, 24 pp.", "Epic tale", dialect=KMJ, script="Cyrillic")
+N(1391, 1970, "Kelile u Dimne", "Kalila and Dimna", "Ibn al-Muqaffa'", "Arabic", "Arabic", "Omar Tawfiq", "Sulaimani: Kamaran press, 208 pp., with the Teachers' Union", "Fables",
+  notes="Second edition Baghdad 1979. Thirty-one years before the Aras edition of 2001.")
+N(1394, 1979, "Gulbijerek le ciroki begane", "A Selection of Foreign Stories", "various", "various", "Arabic", "Najm Abdullah", "Sulaimani: Kamaran press, 196 pp.", "Short stories")
+N(1396, 1983, "Lut u Kirewe", "The Nose and The Blizzard (as titled; attributed to Pushkin)", "Alexander Pushkin (as given by Nariman)", "Russian", "Russian", "Awrahmani Haji Marif", "Baghdad: Ala' press, 72 pp.", "Stories",
+  notes="Nariman attributes both to Pushkin; The Nose is Gogol's.")
+N(1397, 1958, "Le rey xebat", "On the Path of Struggle", "not named", "not stated", "Arabic", "Jalal Betushi", "Baghdad: Liwa' press, 55 pp.", "Fiction")
+N(1398, 1958, "Le regay wilatda", "For the Sake of the Homeland", "Mustafa Lutfi al-Manfaluti", "Arabic", "Arabic", "Najmaddin Haji Mala Rasul", "Kirkuk: Shimal press, 92 pp.", "Fiction")
+N(1399, 1982, "Le naw giyandaranda", "Among the Animals", "not named", "not stated", "English", "Aziz Gardi", "Baghdad: Hawadith press, 420 pp.", "Non-fiction / stories")
+N(1400, 1980, "Mirov wirya debetewe", "Man Awakens (title translated here)", "Aziz Nesin", "Turkish", "", "Abdullah Babakr", "Sulaimani: Raparin press, 114 pp.", "Fiction")
+N(1401, 1982, "Mirwari", "The Pearl", "John Steinbeck", "English", "English", "Haji Ahmad", "Baghdad, 124 pp.", "Novella")
+N(1402, 1981, "Mirove tirsnakekan", "The Frightening People (title translated here)", "Yasin Rifa'iyya", "Arabic", "Arabic", "Ahmad Muhammad Ablakhi and Tanya Ghafur Daragha", "Baghdad: Hawadith press, 91 pp.", "Fiction")
+N(1403, 1986, "Milwankey elmas", "The Diamond Necklace", "Guy de Maupassant", "French", "English", "Ali Fattah Dizayi", "Baghdad: Ala' press, 263 pp.", "Short stories")
+N(1404, 1982, "Mir", "The Prince (as listed, under the name Kamal Mazhar)", "listed under Kamal Mazhar", "not stated", "", "Husen Arif", "Baghdad: Semiramis press, 260 pp.", "not clear", ev="MEDIUM",
+  notes="The entry is ambiguous: it is not clear from Nariman whether Kamal Mazhar is the author of an Arabic original.")
+N(1405, 1986, "Hoyek bo mirdin hoyek bo jiyan", "A Reason to Die, a Reason to Live", "Muhyiddin Zangana", "Arabic", "Arabic", "Ghafur Salih", "Baghdad: Dar al-Hurriya, 134 pp.", "Fiction",
+  notes="A Kurdish author who wrote in Arabic, translated into Sorani.")
+N(1406, 1977, "Helbijarde", "Selections", "Aziz Nesin", "Turkish", "Arabic", "Sherzad Abdulrahman", "Erbil: Sharawani press, 32 pp.", "Short stories")
+N(1408, 1958, "Yadi goristaneke", "Memories of the Graveyard (probably The House of the Dead)", "Fyodor Dostoevsky", "Russian", "Arabic", "Muharram Muhammad Amin",
+  "Baghdad: Liwa' press, 112 pp., for the Gelawezh bookshop, Sulaimani", "Novel",
+  notes="The earliest Dostoevsky in Sorani found, made from an Arabic version.")
+
 (HERE / "research.json").write_text(json.dumps(ROWS, ensure_ascii=False, indent=1))
 dated = sum(r["year"] != UNDATED for r in ROWS)
 print(len(ROWS), "research rows;", dated, "dated,", len(ROWS) - dated, "undated;",

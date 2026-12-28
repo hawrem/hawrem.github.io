@@ -25,11 +25,13 @@
  },
  "68": {
   "srclang": "Russian (author writes in Russian)",
-  "relay": "English (per Dastan Galali)",
+  "relay": "English (Nariman no. 1384; also Galali)",
   "route": "Indirect - intermediary stated",
   "routewhy": "Galali's account of Gardi's career has this first book translated through English.",
-  "ev": "MEDIUM",
-  "notes_append": "Research pass, Dec 2026: route now recorded as a relay through English, on Galali's account."
+  "ev": "STRONG",
+  "notes_append": "Research pass, Dec 2026: route now recorded as a relay through English, on Galali's account. Nariman (no. 1384) gives the Kurdish title Se Nigar, the author as Balakaev, Sulaimani (not Baghdad) as the place, and English as the language translated from.",
+  "ku": "Se Nigar",
+  "form": "Print: Sulaimani, Raparin press, 1976, 63 pp., with the Kurdish Academy's support"
  },
  "70": {
   "notes_append": "Research pass, Dec 2026: a later complete edition is described as 6 volumes, 3,360 pp. (some sets 7 volumes), prepared by Muhammad Ali Qaradaghi."
@@ -101,5 +103,40 @@
   "srclang": "Arabic (probable)",
   "ev": "MEDIUM",
   "notes": "A Kurdish author from Syria brought into Sorani. The translator works from Arabic, so the Arabic text is the likely source; not stated outright."
+ },
+ "52": {
+  "notes_append": "Nariman's bibliography (nos 1392-93) lists it as translated from Turkish, Sulaimani, Zhiyan press, 1942, in two volumes of 127 and 86 pp., with a second edition in Baghdad in 1979 - independent support for the 1942 date."
+ },
+ "59": {
+  "notes_append": "Nariman (no. 1359) records it as translated from English, Baghdad, Liwa' press, 80 pp.",
+  "form": "Print: Baghdad, Liwa' press, 80 pp."
+ },
+ "57": {
+  "notes_append": "Nariman (no. 1407): Baghdad, Ma'arif press, 107 pp."
+ },
+ "65": {
+  "notes_append": "Nariman (no. 1150) lists Hejar's Khayyam as printed in Beirut by Itani in 1968, 102 pp. - so the 1968 printing treated above as unconfirmed is on record, and the entry now sits at 1968 with Mahabad 1973 as a later issue.",
+  "year": "1968",
+  "date": "1968 (Beirut); reissued Mahabad 1973",
+  "form": "Print: Beirut, Itani, 1968, 102 pp.; Mahabad, Seyedian, 1973",
+  "basis": "printing (Nariman no. 1150)"
+ },
+ "R-I18": {
+  "year": "1979",
+  "date": "1979 (vol. 1); 1986 (vol. 2)",
+  "conf": "firm",
+  "ku": "Ciroki ber agirdan",
+  "en": "Fireside Tales (Grimms' Fairy Tales)",
+  "relay": "English",
+  "route": "Indirect - intermediary stated",
+  "routewhy": "Nariman: translated from English.",
+  "form": "Book, Baghdad: Hawadith press, 334 pp.; vol. 2 Dar al-Jamahir, 205 pp.",
+  "ev": "STRONG",
+  "bestsrc": "Nariman, Bibliyografyay du sed sali kitebi kurdi 1787-1986, nos 1375-76",
+  "notes": "Dated from Nariman; earlier recorded here as undated."
+ },
+ "L-002": {
+  "notes_append": "This is a reissue: Nariman (no. 1388) lists Aziz Gardi's translation from English, Baghdad 1979.",
+  "translator": "Aziz Gardi (per Nariman)"
  }
 }
