@@ -5,7 +5,7 @@
 # The PDF's text layer is in a legacy Kurdish font (private-use glyph codes, in
 # visual order). It was decoded with a glyph map read off the embedded font, and
 # the result checked against the rendered pages. The volume has 573 numbered
-# entries; 280 carry a translator line ("wergerrani le ...ewe"). Fields that come
+# entries; 285 carry a translator line ("wergerrani le ...ewe"). Fields that come
 # straight from the book (Kurdish title, press, city, deposit number, year,
 # pages) are in bwar_parsed.json. The English titles, the Latin spellings of the
 # names and the original languages of relayed works are supplied here.
@@ -121,6 +121,8 @@ B(28, "History of the Kurds and Kurdistan", "Arshak Safrastian, Kurds and Kurdis
 B(29, "Kurdistan: the Retreat of the Ten Thousand Greeks, 401 BC", "Xenophon, Anabasis", "Greek", P, "Hasan Fahmi Jaf")
 B(33, "The Castle of Dimdim and the Khan of the Golden Hand", "Author given by Bwar as Oskar Mann (name in Latin letters)", P, P, "Aziz Ibrahimi", "Folk epic (bayt)",
   ev="MEDIUM", sub="Mukri (Mahabad press)", notes="Bwar: 'translated from Persian and prepared by' Aziz Ibrahimi; published by the Seyedian bookshop. Bwar does not explain how a Persian text relates to Mann's own Kurdish recording of the Dimdim bayt.")
+B(37, "The Kurds: their Racial and Historical Ties", "Rashid Yasami", P, P, "Qani' (the poet) and Karim Zand", also=(458,),
+  notes="Bwar words the 1969 edition as 'translated, with adaptation' and names the language, Persian, only for the 2009 reissue.")
 B(42, "Kurds and Kurdistan", "Muhammad Salih Qaradaghi", EN, EN, "Anwar Nasir Qaradaghi")
 B(45, "The Wars of Alexander of Macedon", "Plutarch", "Greek", RU, "Jalal Taqi")
 B(46, "Some Views", "Qanate Kurdo (K. K. Kurdoev)", "", "", "Awrahmani Haji Marif", "Kurdology",
@@ -208,8 +210,10 @@ B(219, "A Return to the Beginnings of Islam", "Kurt Frischler", DE, P, "Hamay Ha
 B(221, "History of the Racial Origin of the Kurds", "Ihsan Nuri Pasha", P, P, "Wirya Qani", notes="A second Kurdish translation; the first is Hama Karim Arif's of 1998.")
 B(223, "A History of Civilisation", "Isaac Asimov and Frank White", EN, P, "Hamid Gawhari", notes="Bwar: translated from Persian and compared with the English.")
 B(225, "Basile Nikitine and Kurdology, vol. 1", "Basile Nikitine", FR, FR, "Najati Abdullah", "Kurdology", notes="With the translator's introduction and notes.")
+B(227, "The Meeting of the Kurds and the Alans in the Land of Bab and Sharwan", "Jamal Rashid Ahmad", A, A, "Asos Muhammad Rashid Mala Qadir")
 B(231, "Social Glimpses of the Modern History of Iraq, vol. 1", "Ali al-Wardi", A, A, "Diler Mirza", notes="Published by the Directorate of the Translation House.")
 B(232, "Some Kurdish History", "Compiled by Muhammad Salih Faris", "", "", "Nihad Sadullah", dialect=KMJ, sub="Badini", notes="Bwar marks the source language with a question mark.")
+B(235, "Twelve Centuries of Silence: a Note on the Foundations of Iranian History", "Naser Pourpirar", P, P, "Hama Sidiq Mirza")
 B(236, "The Unknown Kurdish Heroes", "Habibullah Tabani", P, P, "Wirya Qani")
 B(238, "Tyrants of History: Tamerlane", "Cothburn O'Neal (name read from the Kurdish spelling)", EN, A, "Sheikh Ali Sheikh Muhammad Banna", ev="MEDIUM")
 B(239, "The Emirate System in Kurdistan: its Rise and Fall", "Saad Bashir Iskandar", A, A, "Jawhar Kirmanj", also=(451,))
@@ -260,6 +264,7 @@ B(332, "The Story of Civilization, vol. 1 of the Kurdish edition", "Will Durant"
   notes="Bwar marks the source language with a question mark.")
 B(334, "Intelligence in the Age of Saladin the Ayyubid", "Nabaz Majid Amin", A, A, "Kamal Ghambar")
 B(338, "The Assyrian Empire", "Don Nardo", EN, P, "Yadgar Hama Gharib")
+B(341, "The Origins of the Kurds and Some Kurdological Articles, vol. 1", "Vladimir Minorsky", FR, FR, "Najati Abdullah", "Kurdology")
 B(346, "The Ottoman State: the Causes of its Rise and Fall", "Ali Muhammad al-Sallabi", A, A, "Ahmad Abdulrahman Ahmad and Nihad Jalal")
 B(347, "Two Centuries of Silence", "Abdolhossein Zarrinkoub", P, P, "Musay Mamadarash and Rebaz Mustafa")
 B(349, "The Ayyubid Army in the Age of Saladin", "Muhsin Muhammad Husayn", A, A, "Othman Ali Qadir")
@@ -306,9 +311,10 @@ B(444, "Orientalists through the Centuries", "Abdulhamid Salih Hamdan", A, A, "I
 B(445, "The Origins of British Influence in Mesopotamia", "Zaki Saleh", EN, EN, "Kamil Muhammad Qaradaghi")
 B(452, "The Civilisation of the Hurrians", "Gernot Wilhelm", DE, A, "Aram Jalal Hasan Hamawandi", via="Faruq Ismail")
 B(453, "The Ottomans: from the Founding of the State to the Coup against the Caliphate", "Muhammad Suhayl Taqqush", A, A, "Nariman Khoshnaw and Mustafa Sayid Mina", also=(454,))
-B(458, "The Kurds: their Racial and Historical Ties", "Rashid Yasami", P, P, "Qani'i Bilimat and Karim Zand")
 B(464, "Kurdistan in the Mongol Age, 1220-1335", "Abdullah Alyaway", A, A, "Sattar Shekhani")
 B(469, "A Short History of the Chaldean Church", "Louis Sako", A, A, "Jamil Isa")
+B(471, "Isfahani's Travel Account of Ushnu, Urmia and Rawanduz", "Abd al-Razzaq Isfahani", P, P, "Zahir Muhammad Rashid", TRV,
+  notes="Bwar also names a German translation by Maximilian Bittner. Preface and revision by Mamosta Jafar. The entry number is not readable in the PDF text layer and is taken from its place between nos 470 and 472.")
 B(472, "Poujoulat's Travels to Kurdistan, 1837", "Baptistin Poujoulat", FR, FR, "Najati Abdullah", TRV)
 B(474, "Manifesto of the Democratic Civilisation, book one", "Abdullah Ocalan", T, T, "Luqman Abdullah", "Political thought", also=(564,))
 B(478, "History of the Ayyubids and Mamluks", "Ahmad Mukhtar al-Abbadi", A, A, "Nihad Jalal Habibullah")

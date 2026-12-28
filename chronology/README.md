@@ -12,7 +12,7 @@ Harem Abdalla Majeed.
   - `sheet_into.json`, `sheet_out.json` — exports of the two chronology tabs
   - `research_rows.py` → `research.json` — rows added from the December 2026
     research pass on Central Kurdish
-  - `bwar_rows.py`, `bwar_parsed.json` — 202 rows from Bwar Nureddin's bibliography of
+  - `bwar_rows.py`, `bwar_parsed.json` — 206 rows from Bwar Nureddin's bibliography of
     Kurdish books, vol. 1 (history and geography, 1925–2010); `bwar_decode.py` is the
     glyph map used to read that PDF's legacy-font text layer
   - `overrides.json` — corrections applied on top of the sheet (e.g. the
