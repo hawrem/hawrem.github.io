@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Holmes Map Reading List</title>
+<style>
+:root{--ink:#1b1a18;--soft:#4a4742;--faint:#6d685f;--paper:#fcfbf8;--card:#fff;--rule:#cfc9bd;--accent:#1f4e52;--tint:#e7efee;--high:#b4431f;--later:#1f4e52;--low:#a8a297;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--ink:#e9e5de;--soft:#b5afa5;--faint:#9a948a;--paper:#15171a;--card:#1b1e22;--rule:#3b4046;--accent:#7fb3b6;--tint:#1d2629;--high:#e98a63;--later:#7fb3b6;--low:#6c6860}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+main{max-width:1180px;margin:0 auto;padding:36px 20px 90px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}.sub{color:var(--soft);margin:0 0 20px;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;font:14px var(--sans);margin-bottom:8px}
+.prog b{font-size:1.35rem;font-variant-numeric:tabular-nums}.prog.h b{color:var(--high)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button,.st button,.x{font:13px var(--sans);padding:7px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:4px;cursor:pointer}
+.seg button[aria-pressed=true],.st button[aria-pressed=true]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+button:focus-visible{outline:2px solid var(--high);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font:13px var(--sans);color:var(--soft);margin:12px 0 28px}.key span{display:flex;align-items:center;gap:6px}
+.d{width:12px;height:12px;border-radius:50%;border:2px solid var(--c);display:inline-block;flex:none}.d.read{background:var(--c)}.d.reading{background:linear-gradient(90deg,var(--c) 50%,transparent 50%)}
+.d.ru{outline:2px solid var(--later);outline-offset:2px;margin:0 3px}.high{--c:var(--high)}.later{--c:var(--later)}.low{--c:var(--low)}
+.node{display:block;width:max-content;margin:0 auto;padding:8px 18px;border:1px solid var(--accent);background:var(--tint);font-weight:600;border-radius:4px;text-align:center}
+.v{width:1px;height:20px;background:var(--rule);margin:0 auto}
+.top{display:grid;grid-template-columns:2fr 1fr;gap:0 26px;position:relative}
+.top>div,.pure>div{position:relative;padding-top:20px}
+.top>div:before,.pure>div:before{content:"";position:absolute;top:0;height:20px;left:50%;border-left:1px solid var(--rule)}
+.top>div:after,.pure>div:after{content:"";position:absolute;top:0;border-top:1px solid var(--rule)}
+.top>div:first-child:after,.pure>div:first-child:after{left:50%;right:-13px}.top>div:last-child:after,.pure>div:last-child:after{right:50%;left:-13px}
+.pure{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+.br{margin:16px 0 0;padding-left:14px;border-left:1px solid var(--rule)}
+.g{font:600 12px var(--sans);color:var(--faint);margin:16px 0 6px}.g:first-child{margin-top:0}
+.leaf{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:9px 11px;margin:0 0 7px;color:var(--ink);font:inherit;font-size:.96rem;line-height:1.3;cursor:pointer;position:relative}
+.leaf:hover,.leaf[aria-expanded=true]{border-color:var(--accent);background:var(--tint)}
+.leaf:before,.none:before{content:"";position:absolute;left:-15px;top:19px;width:14px;border-top:1px solid var(--rule)}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}.dim{opacity:.16}
+.none{position:relative;border:1px dashed var(--rule);border-radius:4px;padding:7px 11px;margin:0 0 7px;color:var(--faint);font-size:.92rem}
+dialog{width:min(640px,94vw);max-height:88vh;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);padding:0}dialog::backdrop{background:rgba(0,0,0,.45)}
+.hd{position:sticky;top:0;background:var(--paper);padding:18px 20px 12px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;align-items:start}.hd h2{margin:0;font-size:1.25rem}
+.src{padding:14px 20px;border-bottom:1px solid var(--rule)}.src p{margin:0}.src .m{font:13px var(--sans);color:var(--faint);margin:3px 0 9px;display:flex;gap:7px;align-items:center}.src .nt{margin-top:9px;color:var(--soft)}
+.st{display:flex;gap:6px;flex-wrap:wrap}.foot{font:13px/1.55 var(--sans);color:var(--faint);max-width:70ch;margin-top:36px}
+@media(max-width:860px){.top,.pure{grid-template-columns:1fr}.top>div:after,.pure>div:after{display:none}h1{font-size:1.6rem}}
+</style></head><body><main>
+<h1>The Holmes map, as a reading list</h1>
+<p class="sub">The comprehensive-exam sources placed on James Holmes's map of translation studies. Each circle is one source. Open a subfield to see its sources and mark what has been read.</p>
+<div class="bar"><div class="prog h"><b id="ph"></b> comps sources read</div><div class="prog"><b id="pa"></b> of the whole list</div>
+<div class="seg" role="group" aria-label="Show"><button data-f="all">All</button><button data-f="high">Comps</button><button data-f="reuse">Reusable for dissertation</button><button data-f="later">Dissertation</button><button data-f="low">Left out</button></div></div>
+<div class="key"><span><i class="d high"></i>Comps</span><span><i class="d high ru"></i>Comps, reusable for the dissertation</span><span><i class="d later"></i>Dissertation, after comps</span><span><i class="d low"></i>Left out</span><span><i class="d high"></i>Not read</span><span><i class="d high reading"></i>Reading</span><span><i class="d high read"></i>Read</span></div>
+<div id="map"></div>
+<p class="foot">Theme headings follow the 2024/25 reading list. Dashed boxes are branches Holmes drew that the list leaves empty. “Function-oriented” is Holmes's own branch, but the list does not use the name; grouping those themes under it is a reading of the list. Marks you tap are kept in this browser only until they are added to the site itself. <button class="x" id="cp" hidden>Copy my changes</button></p>
+</main><dialog id="dlg" aria-labelledby="dt"></dialog>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+var S=JSON.parse(document.getElementById('data').textContent),K='holmes-comps',L={},F='all';
+try{L=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function st(s){return L[s.n]||s.status}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var N={gen:'General theory',medium:'Medium-restricted: audiovisual and localization',lit:'Literary and cultural',news:'News translation',sci:'Scientific and technical',acad:'Academic and scholarly',text:'Text-type restricted',dir:'Directionality',dts:'Conceptualizing descriptive studies',sys:'Systems, sociology, globalization',hist:'Historical studies',gender:'Gender and sexuality',postcol:'Postcolonial and decolonial',race:'Race and ethnicity',product:'Product-oriented',process:'Process-oriented and cognition',train:'Translator training',edit:'Editing, revision, post-editing',policy:'Translation policy and accessibility',cat:'Computer-assisted translation',mt:'Machine translation and AI',work:'Workplace studies',crit:'Translation criticism'};
+function vis(s){return F=='all'||F==s.priority||(F=='reuse'&&s.reusable)}
+function dot(s){return '<i class="d '+s.priority+' '+st(s)+(s.reusable?' ru':'')+(vis(s)?'':' dim')+'"></i>'}
+function leaf(c){var x=S.filter(function(s){return s.theme==c}),r=x.filter(function(s){return st(s)=='read'}).length;
+return '<button class="leaf" data-c="'+c+'" aria-label="'+N[c]+', '+x.length+' sources, '+r+' read">'+N[c]+'<span class="dots">'+x.map(dot).join('')+'</span></button>'}
+function br(a){return '<div class="br">'+a.map(function(x){return x[0]=='#'?'<div class="g">'+x.slice(1)+'</div>':x[0]=='-'?'<div class="none">'+x.slice(1)+'</div>':leaf(x)}).join('')+'</div>'}
+function draw(){
+document.getElementById('map').innerHTML='<span class="node">Translation studies</span><div class="v"></div><div class="top"><div><span class="node">Pure</span><div class="v"></div><div class="pure"><div><span class="node">Theoretical</span>'+br(['gen','#Partial theories, by area','lit','news','sci','acad','#Partial theories, other restrictions','medium','text','dir','-Rank-restricted','-Time-restricted','-Problem-restricted'])+'</div><div><span class="node">Descriptive</span>'+br(['dts','product','process','#Function-oriented','sys','hist','gender','postcol','race'])+'</div></div></div><div><span class="node">Applied</span>'+br(['train','#Translation aids','cat','mt','#Policy and criticism','policy','crit','#Added since Holmes','edit','work'])+'</div></div>';
+function c(p){var x=S.filter(function(s){return !p||s.priority==p});return x.filter(function(s){return st(s)=='read'}).length+' / '+x.length}
+ph.textContent=c('high');pa.textContent=c();
+document.querySelectorAll('[data-f]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f==F)});
+cp.hidden=!Object.keys(L).length}
+var P={high:'Comps',later:'Dissertation, after comps',low:'Left out'},ph=document.getElementById('ph'),pa=document.getElementById('pa'),cp=document.getElementById('cp'),D=document.getElementById('dlg'),C;
+function panel(){var o={high:0,later:1,low:2},x=S.filter(function(s){return s.theme==C&&vis(s)});
+D.innerHTML='<div class="hd"><h2 id="dt">'+N[C]+'</h2><button class="x" data-x>Close</button></div>'+(x.length?x.map(function(s){return '<div class="src"><p><strong>'+esc(s.author)+'</strong> ('+s.year+'). '+esc(s.title)+'</p><p class="m">'+dot(s)+'No. '+s.n+' · '+P[s.priority]+(s.reusable?', reusable for the dissertation':'')+'</p><div class="st" role="group" aria-label="Status">'+[['unread','Not read'],['reading','Reading'],['read','Read']].map(function(v){return '<button data-n="'+s.n+'" data-v="'+v[0]+'" aria-pressed="'+(st(s)==v[0])+'">'+v[1]+'</button>'}).join('')+'</div>'+(s.note?'<p class="nt">'+esc(s.note)+'</p>':'')+'</div>'}).join(''):'<div class="src">No sources of this kind here.</div>')}
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(e.target==D){D.close();return}if(!b)return;
+if(b.dataset.c){C=b.dataset.c;panel();D.showModal();D.scrollTop=0}
+else if(b.dataset.f){F=b.dataset.f;draw()}
+else if('x' in b.dataset)D.close();
+else if(b.dataset.v){var s=S.find(function(q){return q.n==b.dataset.n});if(b.dataset.v==s.status)delete L[s.n];else L[s.n]=b.dataset.v;try{localStorage.setItem(K,JSON.stringify(L))}catch(z){}var t=D.scrollTop,q='[data-n="'+b.dataset.n+'"][data-v="'+b.dataset.v+'"]';panel();draw();D.scrollTop=t;D.querySelector(q).focus()}
+else if(b.id=='cp'){var m=Object.keys(L).map(function(k){return k+': '+L[k]}).join(', ');if(navigator.clipboard)navigator.clipboard.writeText(m).then(function(){cp.textContent='Copied'},function(){prompt('Copy:',m)});else prompt('Copy:',m)}});
+draw();
+</script></body></html>
