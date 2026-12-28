@@ -177,5 +177,135 @@
  },
  "74": {
   "notes_append": "Nariman's bibliography (no. 1584) lists 'Three Tragedies of Lorca', translated from English, Baghdad, 1984, 197 pp."
+ },
+ "N-1730": {
+  "notes_append": "Checked: Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945) names the author, Ruben Pasha, and says it was translated from the Armenian; Nariman says from Turkish. The two disagree on the source language.",
+  "src": "Ruben Pasha",
+  "ev": "STRONG",
+  "route": "Not verified",
+  "routewhy": "Edmonds: from Armenian. Nariman: from Turkish. Not settled."
+ },
+ "N-1753": {
+  "notes_append": "Checked: author from Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945).",
+  "src": "Ahmet Agaoglu (Aghaoghlu Ahmad)",
+  "srclang": "Turkish",
+  "otherlang": "Turkish",
+  "route": "Direct",
+  "routewhy": "Nariman: translated from Turkish; Edmonds names the Turkish author."
+ },
+ "N-2178": {
+  "notes_append": "Checked: author and press from Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945).",
+  "src": "Dr Nusrat al-Shalji",
+  "form": "Book, Sulaimani: Jiyan press, 24 pp."
+ },
+ "N-1378": {
+  "notes_append": "Checked: Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945) lists it under 1939 (Jiyan press), 'translated by J. SH.'; Nariman dates it 1942."
+ },
+ "N-2318": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 444, names Stalin and Arabic.",
+  "src": "J. V. Stalin",
+  "ev": "STRONG",
+  "srclang": "Russian",
+  "otherlang": "Russian",
+  "relay": "Arabic",
+  "route": "Indirect - intermediary stated",
+  "routewhy": "Zheen index: translated from Arabic; the original is in Russian."
+ },
+ "N-2268": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 439, names Mao and Arabic.",
+  "src": "Mao Zedong",
+  "ev": "STRONG",
+  "srclang": "Chinese",
+  "otherlang": "Chinese",
+  "relay": "Arabic",
+  "route": "Indirect - intermediary stated",
+  "routewhy": "Zheen index: translated from Arabic; the original is in Chinese."
+ },
+ "N-2343": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 482, names Lenin and gives the full title, 'Some Critical Remarks on the National Question'.",
+  "src": "V. I. Lenin",
+  "srclang": "Russian",
+  "otherlang": "Russian",
+  "ev": "STRONG",
+  "en": "Some Critical Remarks on the National Question"
+ },
+ "N-2327": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 829, says translated from Arabic; it names no original author, so Lenin remains probable.",
+  "relay": "Arabic",
+  "route": "Indirect - intermediary probable",
+  "routewhy": "Zheen index: translated from Arabic; the author is probably Lenin."
+ },
+ "N-1153": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 675, gives the poet's name and Persian as the source.",
+  "en": "The Quatrains of Nakha'i",
+  "src": "Husayn Qudsi-Nakha'i",
+  "ku": "چوارینەکانی نەخەعی",
+  "srclang": "Persian",
+  "otherlang": "Persian",
+  "route": "Direct",
+  "routewhy": "Zheen index: translated from Persian.",
+  "ev": "STRONG"
+ },
+ "N-1385": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 409, names the author and gives the translator as Jihan Omar; Nariman names Muharram Muhammad Amin. The translator is not settled.",
+  "src": "Alexandru Sahia",
+  "srclang": "Romanian",
+  "otherlang": "Romanian"
+ },
+ "N-1851": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 449, says it is from a writing by 'Sigal'.",
+  "src": "'Sigal' (as named in the Zheen index)"
+ },
+ "N-2271": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 445, says it is from a writing by 'Sigal'.",
+  "src": "'Sigal' (as named in the Zheen index)"
+ },
+ "N-2295": {
+  "notes_append": "Checked: Zheen Foundation library index of Kurdish books 1787-1975, no. 751, notes that the real translators were Nawshirwan Mustafa and Ibrahim Ahmad.",
+  "translator": "Dara Nuri (pen-name; really Nawshirwan Mustafa and Ibrahim Ahmad, per the Zheen index)"
+ },
+ "N-1745": {
+  "notes_append": "Checked: Aziz Mostafaei's bibliography of Kurdish books in Iran lists it as Mahabad: Sayidiyan, 1359 (1980), two volumes, author's name garbled as 'Jones, Elkton', which fits William Eagleton Jr.",
+  "src": "William Eagleton",
+  "srclang": "English",
+  "otherlang": "English"
+ },
+ "N-1723": {
+  "notes_append": "Looked up in the Zheen Foundation library index of Kurdish books 1787-1975, no. 289: listed, but with no original author named, so the attribution here is still a guess."
+ },
+ "N-2332": {
+  "notes_append": "Looked up in the Zheen Foundation library index of Kurdish books 1787-1975, no. 447: listed, but with no original author named, so the attribution here is still a guess."
+ },
+ "N-1158": {
+  "notes_append": "Looked up in the Zheen Foundation library index of Kurdish books 1787-1975, no. 323: listed, but with no original author named, so the attribution here is still a guess."
+ },
+ "N-555": {
+  "notes_append": "Looked up in the Zheen Foundation library index of Kurdish books 1787-1975, no. 957: listed, but with no original author named, so the attribution here is still a guess."
+ },
+ "N-84": {
+  "notes_append": "Looked up in the Zheen Foundation library index of Kurdish books 1787-1975, no. 905: listed, but with no original author named, so the attribution here is still a guess."
+ },
+ "33": {
+  "notes_append": "Matched to Nariman's bibliography by page count: vol. 1 = no. 2456 (59 pp., 1927) and vol. 2 = no. 2463 (90 pp., dated 1928 there), both translated by Nuri and Fattah Barzinji.",
+  "translator": "Sayid Nuri Barzinji and Sayid Fattah Barzinji"
+ },
+ "34": {
+  "notes_append": "Matched to Nariman's bibliography by page count: Arithmetic = 2481 (187 pp.) and Lessons in History = 2471 (113 pp.), Nuri and Fattah Barzinji; Object Lessons 1-2 = 2494 (104 pp.) and 2518 (240 pp., dated 1929 there), Abdullah Aziz; General History = 2509 (240 pp.), Muhammad Zaki Amin; Reader 3 = probably 2476 (78 pp. there, 76 here), the Barzinjis. The religious instruction book has no match.",
+  "translator": "Nuri and Fattah Barzinji; Abdullah Aziz; Muhammad Zaki Amin (per Nariman)"
+ },
+ "36": {
+  "notes_append": "Matched to Nariman's bibliography by page count: no. 2488 (143 pp.).",
+  "translator": "Rafiq Hilmi"
+ },
+ "37": {
+  "notes_append": "Probably Nariman's no. 2495 (111 pp., 1929), translated by A. W. Nuri; no page count to confirm it.",
+  "translator": "A. W. Nuri (probable)"
+ },
+ "38": {
+  "notes_append": "Nariman's no. 2482 (1929) is a geometry by Ahmad Bahjat, but with 41 pp. against 122 here, so it may be a different book."
+ },
+ "40": {
+  "notes_append": "Matched to Nariman's bibliography by page count: no. 2472 (88 pp.).",
+  "translator": "Nuri Barzinji, Fattah Barzinji and Saeed Sidqi"
  }
 }

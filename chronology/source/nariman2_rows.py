@@ -417,3 +417,8 @@ for _no, _yr, _ku, _en, _who, _pl, _flag in _tb:
       notes="Nariman prints no year." if _und else "", dialect=SOR, basis="printing, as listed by Nariman", pub="Book")
     ROWS[-1]["group"] = TB_GROUP
 print("textbooks: %d with a translator credit, %d entered" % (len(_tb), sum(1 for r in ROWS if r.get("group") == TB_GROUP)))
+
+R("E-II-1935", "into", 1935, "1935", "firm", "The Burda Ode in Kurdish verse", "Mulla Mustafa Safwat", "Arabic", ku="Honrawey Kurdi le Durrey Burde",
+  src="al-Busiri, Qasidat al-Burda", route="Direct", routewhy="Edmonds: verse translations from the Arabic.", form="Book, Sulaimani: Jiyan press", typ="Religious poetry", ev="STRONG",
+  best="Edmonds, 'A Bibliography of Southern Kurdish, 1937-1944' (1945), additions to Part II", basis="printing, as listed by Edmonds",
+  notes="Earlier than the three Burda versions of 1972-1973 in Nariman.")
